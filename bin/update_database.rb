@@ -1,99 +1,95 @@
 #!/usr/bin/env ruby
 
 require 'tmpdir'
-require 'fileutils'
-require 'stringio'
+require 'open3'
 require 'time'
-require_relative "helpers"
-require_relative "../core/database"
+require_relative 'helpers'
+require_relative '../core/database'
 
-Dir.mktmpdir do |tmp_direcory|
-  FileUtils.cd tmp_direcory do
-    database_export_url = "https://www.worldcubeassociation.org/wst/wca-developer-database-dump.zip"
-    zip_filename = "wca-developer-database-dump.zip"
-    filename = "wca-developer-database-dump.sql"
-    config = Database::DATABASE_CONFIG
-    mysql_with_credentials = "mysql --user=#{config["username"]} --password=#{config["password"]}"
-    filter_out_mysql_warning = '2>&1 | grep -v "[Warning] Using a password on the command line interface can be insecure."'
+$stdout.sync = true
 
-    Helpers.timed_task("Downloading #{database_export_url}") { `wget --quiet #{database_export_url}` }
-    Helpers.timed_task("Unzipping #{zip_filename}") { `unzip #{zip_filename}` }
-    Helpers.timed_task("Importing #{filename} into #{config["database"]}") do
-      `#{mysql_with_credentials} -e "DROP DATABASE IF EXISTS #{config["database"]}" #{filter_out_mysql_warning}`
-      `#{mysql_with_credentials} -e "CREATE DATABASE #{config["database"]}" #{filter_out_mysql_warning}`
-
-      table_sqls = {}
-
-      # The export file is gigabytes in size, so we don't want to operate
-      # on the whole contents in the memory. Instead, we read it line by
-      # line and effectively build exports for individual tables, only
-      # the ones we care about.
-      File.open(filename, "r") do |file|
-        lines = []
-        header = nil
-        current_table_name = nil
-
-        # The export comes from MariaDB and the first line is
-        #
-        #   /*!999999\- enable the sandbox mode */
-        #
-        # MySQL does not recognise this command, so we always skip this
-        # line. See https://mariadb.org/mariadb-dump-file-compatibility-change
-        file.readline
-
-        until file.eof? do
-          line = file.readline
-
-          table_begin_match = line.match(/-- Table structure for table `(.*?)`/)
-
-          if table_begin_match
-            table_name = table_begin_match[1]
-
-            if header.nil?
-              header = lines.join("\n")
-            elsif current_table_name
-              table_sqls[current_table_name] = header + "\n" + lines.join("\n")
-              current_table_name = nil
-            end
-
-            if Database::REQUIRED_TABLES.include?(table_name)
-              current_table_name = table_name
-            end
-
-            lines = []
-          end
-
-          lines.push(line)
-        end
-      end
-
-      Database::REQUIRED_TABLES.each do |table_name|
-        puts "  - Importing table #{table_name}"
-        table_sql = table_sqls[table_name]
-        # Get rid of indexes within the table definition in favour of index creations after all the INSERT statements.
-        index_creations = ""
-        table_sql.gsub!(/,\s*KEY (.\w+.) (\([^)]*\))/m) do
-          index_creations += "CREATE INDEX #{$1} ON #{table_name} #{$2};\n"
-          ""
-        end
-        table_sql += index_creations
-        # Custom indices.
-        table_sql += Database::INDICES.join("\n")
-        table_filename = "#{table_name}.sql"
-        File.open(table_filename, 'wb') do |file|
-          body_io = StringIO.new(table_sql)
-          until body_io.eof?
-            file.write(body_io.read(100 * 1024 * 1024)) # Write 100 MB chunks at a time to avoid Errno::EINVAL
-          end
-        end
-
-        `#{mysql_with_credentials} #{config["database"]} < #{table_filename} #{filter_out_mysql_warning}`
-      end
-    end
-
-    # Store the export timestamp
-    export_timestamp = File.mtime(filename)
-    store_metadata_sql = "CREATE TABLE wca_statistics_metadata (field varchar(255), value varchar(255)); INSERT INTO wca_statistics_metadata (field, value) VALUES ('export_timestamp', '#{export_timestamp.iso8601}')"
-    `#{mysql_with_credentials} #{config["database"]} -e "#{store_metadata_sql}" #{filter_out_mysql_warning}`
+# Leave the stream at the start of the next table.
+def read_section(dump)
+  dump.each_line do |line|
+    return $1 if line =~ /\A-- Table structure for table `([^`]+)`/
+    yield line
   end
+  nil
+end
+
+def load_table(dump, mysql, indexes)
+  read_section(dump) do |line|
+    if line.start_with?('CREATE TABLE ')
+      columns = [line]
+      dump.each_line do |definition|
+        if definition =~ /\A  (KEY `[^`]+` .+?)(?:,)?\r?\n\z/
+          indexes << "ADD #{$1}"
+        elsif definition.start_with?(')')
+          mysql.write(columns.join.sub(/,\s*\z/, "\n"), definition)
+          break
+        else
+          columns << definition
+        end
+      end
+    else
+      mysql.write(line)
+    end
+  end
+end
+
+Dir.mktmpdir do |dir|
+  archive = File.join(dir, 'wca-developer-database-dump.zip')
+  filename = 'wca-developer-database-dump.sql'
+  url = "https://www.worldcubeassociation.org/wst/#{File.basename(archive)}"
+  config = Database::DATABASE_CONFIG
+  database = config.fetch('database')
+  mysql = [{ 'MYSQL_PWD' => config['password'] }, 'mysql', "--user=#{config.fetch('username')}"]
+
+  Helpers.timed_task("Downloading #{url}") { system('wget', '-q', '-O', archive, url, exception: true) }
+  listing, status = Open3.capture2('unzip', '-Z', '-T', archive, filename)
+  raise 'Cannot read export timestamp' unless status.success?
+  timestamp = Time.strptime(listing[/\b\d{8}\.\d{6}\b/], '%Y%m%d.%H%M%S').iso8601
+
+  system(*mysql, '-e', "DROP DATABASE IF EXISTS `#{database}`; CREATE DATABASE `#{database}`", exception: true)
+  mysql << database
+  missing = Database::REQUIRED_TABLES.dup
+  IO.popen(['unzip', '-p', archive, filename], 'rb') do |dump|
+    header = +''.b
+    table = read_section(dump) do |line|
+      # MySQL does not support the MariaDB sandbox command.
+      header << line unless line.start_with?('/*!999999\\-')
+    end
+    while table
+      unless missing.delete(table)
+        table = read_section(dump) { }
+        next
+      end
+
+      indexes = []
+      next_table = nil
+      Helpers.timed_task("Loading #{table}") do
+        IO.popen(mysql, 'wb') do |input|
+          input.write(header)
+          next_table = load_table(dump, input, indexes)
+        end
+        raise "MySQL failed while loading #{table}" unless $?.success?
+      end
+      if table == 'results'
+        indexes << 'ADD INDEX index_results_on_competition_id_person_id (competition_id, person_id)'
+      end
+      unless indexes.empty?
+        Helpers.timed_task("Building indexes on #{table}") do
+          system(*mysql, '-e', "SET foreign_key_checks=0; ALTER TABLE `#{table}` #{indexes.join(', ')}", exception: true)
+        end
+      end
+      table = next_table
+    end
+  end
+  raise 'Cannot read the SQL dump' unless $?.success?
+  raise "Missing tables: #{missing.join(', ')}" unless missing.empty?
+
+  system(*mysql, '-e', <<~SQL, exception: true)
+    CREATE TABLE wca_statistics_metadata (field varchar(255), value varchar(255));
+    INSERT INTO wca_statistics_metadata VALUES ('export_timestamp', '#{timestamp}');
+  SQL
 end

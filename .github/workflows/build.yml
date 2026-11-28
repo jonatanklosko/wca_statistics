@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - master
+      - stream-database-import
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
@@ -21,8 +22,20 @@ jobs:
           ruby-version: '4.0'
           bundler-cache: true
       - name: Build pages
-        run: bin/ci.sh
+        env:
+          FULL_BUILD: ${{ github.event_name != 'push' || github.ref_name == 'stream-database-import' }}
+        run: |
+          if [[ "$GITHUB_REF_NAME" == "stream-database-import" ]]; then
+            while true; do
+              df -h / | tail -1
+              free -h | head -2
+              sleep 60
+            done &
+            trap 'kill "$!"' EXIT
+          fi
+          bin/ci.sh
       - name: Deploy
+        if: github.ref == 'refs/heads/master'
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}

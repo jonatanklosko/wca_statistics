@@ -22,8 +22,9 @@ def load_table(dump, mysql, indexes)
     if line.start_with?('CREATE TABLE ')
       columns = [line]
       dump.each_line do |definition|
-        if definition =~ /\A  (KEY `[^`]+` .+?)(?:,)?\r?\n\z/
-          indexes << "ADD #{$1}"
+        # Add foreign keys with their indexes so MySQL does not build an index during the load.
+        if definition.start_with?('  KEY ', '  UNIQUE KEY ', '  CONSTRAINT ')
+          indexes << "ADD #{definition.strip.delete_suffix(',')}"
         elsif definition.start_with?(')')
           mysql.write(columns.join.sub(/,\s*\z/, "\n"), definition)
           break

@@ -16,8 +16,8 @@ class WorldRecordsByPerson < Statistic
           person_id,
           SUM((IF(regional_single_record = 'WR', 1, 0) + IF(regional_average_record = 'WR', 1, 0))) wrs_count
         FROM results
+        WHERE regional_single_record = 'WR' OR regional_average_record = 'WR'
         GROUP BY person_id
-        HAVING wrs_count > 0
       ) AS wrs_count_by_person
       JOIN persons person ON person.wca_id = person_id AND sub_id = 1
       ORDER BY wrs_count DESC, person.name

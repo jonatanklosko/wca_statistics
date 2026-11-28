@@ -3,6 +3,8 @@ require_relative "../core/events"
 require_relative "../core/solve_time"
 
 class MovingAverage < GroupedStatistic
+  include Statistic::StreamingQuery
+
   def initialize
     @title = "Moving average"
     @note = <<-NOTE
@@ -34,15 +36,15 @@ class MovingAverage < GroupedStatistic
   end
 
   def transform(query_results)
+    averages_by_event = Hash.new { |events, id| events[id] = {} }
+    query_results.each do |row|
+      (averages_by_event[row["event_id"]][row["person_link"]] ||= []) << row["average"]
+    end
+
     Events::ALL.map do |event_id, event_name|
-      results = query_results
-        .select { |result| result["event_id"] == event_id }
-        .group_by { |result| result["person_link"] }
-        .select { |person_link, results| results.length >= 5 } # Arbitrarily remove people with less than 5 averages, as there is not enough data to base on.
-        .map do |person_link, results|
-          average = moving_average(results.map { |result| result["average"] })
-          [average, person_link]
-        end
+      results = averages_by_event[event_id]
+        .select { |person_link, averages| averages.length >= 5 }
+        .map { |person_link, averages| [moving_average(averages), person_link] }
         .sort_by! { |average, person_link| average }
         .first(50)
         .map do |average, person_link|

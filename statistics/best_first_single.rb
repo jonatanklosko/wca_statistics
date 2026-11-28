@@ -1,12 +1,9 @@
-require_relative "../core/grouped_statistic"
-require_relative "../core/events"
-require_relative "../core/solve_time"
+require_relative "./abstract/best_first"
 
-class BestFirstSingle < GroupedStatistic
+class BestFirstSingle < BestFirst
   def initialize
-    @title = "Best first single"
+    super(:single)
     @note = "In other words, it's the best first time done when participating for the first time in the given event."
-    @table_header = { "First single" => :right, "Person": :left }
   end
 
   def query
@@ -14,7 +11,7 @@ class BestFirstSingle < GroupedStatistic
       SELECT
         event_id,
         CONCAT('[', person.name, '](https://www.worldcubeassociation.org/persons/', person.wca_id, ')') person_link,
-        ra.value single
+        ra.value
       FROM results
       JOIN persons person ON person.wca_id = person_id AND person.sub_id = 1
       JOIN competitions competition ON competition.id = competition_id
@@ -22,22 +19,5 @@ class BestFirstSingle < GroupedStatistic
       JOIN result_attempts ra ON ra.result_id = results.id AND ra.attempt_number = 1
       ORDER BY competition.start_date, round_type.rank
     SQL
-  end
-
-  def transform(query_results)
-    Events::ALL.map do |event_id, event_name|
-      results = query_results
-        .select { |result| result["event_id"] == event_id }
-        .group_by { |result| result["person_link"] }
-        .map { |person_link, results| results.first }
-        .select { |result| result["single"] > 0 }
-        .sort_by! { |result| result["single"] }
-        .first(10)
-        .map! do |result|
-          single_solve_time = SolveTime.new(event_id, :single, result["single"]).clock_format
-          [single_solve_time, result["person_link"]]
-        end
-      [event_name, results]
-    end
   end
 end

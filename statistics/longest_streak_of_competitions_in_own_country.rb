@@ -1,3 +1,4 @@
+require "set"
 require_relative "../core/statistic"
 
 class LongestStreakOfCompetitionsInOwnCountry < Statistic
@@ -32,7 +33,7 @@ class LongestStreakOfCompetitionsInOwnCountry < Statistic
         longest_streak_by_person = Hash.new { |hash, key| hash[key] = { count: 0 } }
         current_streak_by_person = {}
         results.group_by { |result| result["competition_link"] }.each do |competition_link, results|
-          people = results.map! do |result|
+          people = results.to_set do |result|
             result["person_link"].tap do |person|
               current_streak_by_person[person] ||= { count: 0, first_competition: competition_link, country: country }
             end
@@ -41,9 +42,9 @@ class LongestStreakOfCompetitionsInOwnCountry < Statistic
             if people.include?(person)
               current_streak[:count] += 1
               longest_streak_by_person[person] = [longest_streak_by_person[person], current_streak].max_by { |streak| streak[:count] }
-            elsif current_streak
+            else
               current_streak[:last_competition] = competition_link
-              current_streak_by_person[person] = nil
+              current_streak_by_person.delete(person)
             end
           end
         end

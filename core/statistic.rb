@@ -2,6 +2,13 @@ require "time"
 require_relative "database"
 
 class Statistic
+  # Use this for transforms that read the query result once.
+  module StreamingQuery
+    def query_results
+      Database.client.query(query, stream: true, cache_rows: false)
+    end
+  end
+
   attr_reader :title
 
   def query

@@ -16,8 +16,8 @@ class WorldRecordsByCountry < Statistic
           country_id,
           SUM((IF(regional_single_record = 'WR', 1, 0) + IF(regional_average_record = 'WR', 1, 0))) wrs_count
         FROM results
+        WHERE regional_single_record = 'WR' OR regional_average_record = 'WR'
         GROUP BY country_id
-        HAVING wrs_count > 0
       ) AS wrs_count_by_country
       JOIN countries country ON country.id = country_id
       ORDER BY wrs_count DESC, country.name

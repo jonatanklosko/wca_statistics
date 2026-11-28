@@ -10,20 +10,22 @@ on:
 jobs:
   main:
     runs-on: ubuntu-latest
+    env:
+      FULL_BUILD: ${{ github.event_name != 'push' || github.ref_name == 'stream-database-import' }}
     steps:
       - uses: actions/checkout@v6
         with:
           # We need the previous commit to determine which stats source changed
           fetch-depth: 2
-      - name: Activate MySQL # as per https://github.com/actions/virtual-environments/blob/main/images/linux/Ubuntu2004-README.md#mysql
-        run: sudo systemctl start mysql.service
+      - name: Start MySQL
+        run: |
+          printf '[mysqld]\nskip-log-bin\ninnodb_buffer_pool_size=2G\n' | sudo tee /etc/mysql/mysql.conf.d/zz-statistics.cnf
+          sudo systemctl restart mysql.service
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '4.0'
           bundler-cache: true
-      - name: Build pages
-        env:
-          FULL_BUILD: ${{ github.event_name != 'push' || github.ref_name == 'stream-database-import' }}
+      - name: Import database
         run: |
           if [[ "$GITHUB_REF_NAME" == "stream-database-import" ]]; then
             while true; do
@@ -33,7 +35,9 @@ jobs:
             done &
             trap 'kill "$!"' EXIT
           fi
-          bin/ci.sh
+          bin/ci.sh import
+      - name: Build pages
+        run: bin/ci.sh build
       - name: Deploy
         if: github.ref == 'refs/heads/master'
         uses: peaceiris/actions-gh-pages@v3

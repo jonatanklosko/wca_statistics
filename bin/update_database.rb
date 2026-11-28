@@ -74,9 +74,6 @@ Dir.mktmpdir do |dir|
         end
         raise "MySQL failed while loading #{table}" unless $?.success?
       end
-      if table == 'results'
-        indexes << 'ADD INDEX index_results_on_competition_id_person_id (competition_id, person_id)'
-      end
       unless indexes.empty?
         Helpers.timed_task("Building indexes on #{table}") do
           system(*mysql, '-e', "SET foreign_key_checks=0; ALTER TABLE `#{table}` #{indexes.join(', ')}", exception: true)

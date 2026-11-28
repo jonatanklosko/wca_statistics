@@ -1,7 +1,7 @@
 ## Smallest difference between a single and an average
 
 *Note: FMC is ignored because values are integers, thus it's likely to get the same single and average.*
-*Updated on 10 November 2026*
+*Updated on 28 November 2026*
 
 
 ### Rubik's Cube
@@ -70,6 +70,7 @@
 | ---: | :--- | ---: | ---: | :--- |
 | 0.01 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | 1:46.52 | 1:46.53 | [6x6 Still in a Madison Park 2024](https://www.worldcubeassociation.org/competitions/6x6StillinaMadisonPark2024/results/by_person#2013JOHN10) |
 | 0.01 | [Ahmet Çınar Ablak](https://www.worldcubeassociation.org/persons/2018ABLA01) | 1:56.22 | 1:56.23 | [Edukent Weekend 2022](https://www.worldcubeassociation.org/competitions/EdukentWeekend2022/results/by_person#2018ABLA01) |
+| 0.03 | [Jacob Joshi](https://www.worldcubeassociation.org/persons/2021JOSH01) | 2:27.43 | 2:27.46 | [Melbourne Cube Days 2026](https://www.worldcubeassociation.org/competitions/MelbourneCubeDays2026/results/by_person#2021JOSH01) |
 | 0.04 | [Jascha Bakarinow](https://www.worldcubeassociation.org/persons/2009BAKA01) | 1:57.09 | 1:57.13 | [German Big Cube Open 2018](https://www.worldcubeassociation.org/competitions/GermanBigCubeOpen2018/results/by_person#2009BAKA01) |
 | 0.04 | [Olivier Vos](https://www.worldcubeassociation.org/persons/2016VOSO01) | 2:00.78 | 2:00.82 | [Rhein-Sieg Open 2026](https://www.worldcubeassociation.org/competitions/RheinSiegOpen2026/results/by_person#2016VOSO01) |
 | 0.04 | [Aleksander Sołonczak](https://www.worldcubeassociation.org/persons/2022SOLO01) | 2:02.10 | 2:02.14 | [Cube4fun Tylmanowa Autumn 2025](https://www.worldcubeassociation.org/competitions/Cube4funTylmanowaAutumn2025/results/by_person#2022SOLO01) |
@@ -77,7 +78,6 @@
 | 0.04 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) | 2:28.29 | 2:28.33 | [Manchester 7x7 Day 2025](https://www.worldcubeassociation.org/competitions/Manchester7x7Day2025/results/by_person#2011SZAT01) |
 | 0.04 | [Camdon Jose Zimbron](https://www.worldcubeassociation.org/persons/2024ZIMB01) | 2:39.51 | 2:39.55 | [Ohio State Summer Mini 2026](https://www.worldcubeassociation.org/competitions/OhioStateSummerMini2026/results/by_person#2024ZIMB01) |
 | 0.04 | [Trishan Reddy Katamreddy](https://www.worldcubeassociation.org/persons/2023KATA05) | 3:56.67 | 3:56.71 | [Temple Qualifier 2026](https://www.worldcubeassociation.org/competitions/TempleQualifier2026/results/by_person#2023KATA05) |
-| 0.05 | [Jayden McNeill](https://www.worldcubeassociation.org/persons/2012MCNE01) | 2:03.37 | 2:03.42 | [CubingUSA Nationals 2018](https://www.worldcubeassociation.org/competitions/CubingUSANationals2018/results/by_person#2012MCNE01) |
 
 ### 7x7x7 Cube
 

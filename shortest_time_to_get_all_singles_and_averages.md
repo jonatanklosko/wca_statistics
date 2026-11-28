@@ -1,7 +1,7 @@
 ## Shortest time to get all singles and averages
 
 *Note: Only current official events are taken into account.*
-*Updated on 10 November 2026*
+*Updated on 28 November 2026*
 
 | Days | Person |
 | ---: | :--- |
@@ -154,6 +154,7 @@
 | 3760 | [Luis Gabriel Magadia](https://www.worldcubeassociation.org/persons/2014MAGA04) |
 | 3830 | [Carson Claud](https://www.worldcubeassociation.org/persons/2015CLAU02) |
 | 3850 | [Yunqi Ouyang (欧阳韵奇)](https://www.worldcubeassociation.org/persons/2007YUNQ01) |
+| 3851 | [Xiangjie Li (李祥杰)](https://www.worldcubeassociation.org/persons/2016LIXI04) |
 | 3878 | [Simone Bentlage](https://www.worldcubeassociation.org/persons/2014OHLE01) |
 | 3913 | [William Phommaha](https://www.worldcubeassociation.org/persons/2015PHOM01) |
 | 3935 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) |
@@ -166,6 +167,7 @@
 | 4369 | [Luis Sinhue Medina Salas](https://www.worldcubeassociation.org/persons/2014SALA15) |
 | 4410 | [Gabriele Bacchieri](https://www.worldcubeassociation.org/persons/2014BACC01) |
 | 4466 | [Shiori Yanai](https://www.worldcubeassociation.org/persons/2013SATO01) |
+| 4569 | [Marlon de V. Marques](https://www.worldcubeassociation.org/persons/2014MARQ02) |
 | 4578 | [Taku Yanai (矢内拓)](https://www.worldcubeassociation.org/persons/2012YANA01) |
 | 4592 | [Andrei Răzvan Ionel](https://www.worldcubeassociation.org/persons/2012IONE01) |
 | 4677 | [Lanshi Zhang (张岚石)](https://www.worldcubeassociation.org/persons/2013ZHAN41) |

@@ -1,6 +1,6 @@
 ## Most visited continents
 
-*Updated on 10 November 2026*
+*Updated on 28 November 2026*
 
 | Continents | Person |
 | ---: | :--- |
@@ -181,6 +181,7 @@
 | 4 | [Rui Reis](https://www.worldcubeassociation.org/persons/2015REIS02) |
 | 4 | [Aamir Saifee](https://www.worldcubeassociation.org/persons/2015SAIF01) |
 | 4 | [Nicolás Sánchez](https://www.worldcubeassociation.org/persons/2015SANC11) |
+| 4 | [Fabian Settelen](https://www.worldcubeassociation.org/persons/2015SETT01) |
 | 4 | [Nikhil Soares](https://www.worldcubeassociation.org/persons/2015SOAR01) |
 | 4 | [Jason Vindvamara](https://www.worldcubeassociation.org/persons/2015VIND01) |
 | 4 | [Fiona Wang](https://www.worldcubeassociation.org/persons/2015WANF02) |
@@ -198,6 +199,7 @@
 | 4 | [Marie Vincent](https://www.worldcubeassociation.org/persons/2016VINC01) |
 | 4 | [Addison Heffernan](https://www.worldcubeassociation.org/persons/2016HEFF01) |
 | 4 | [Emmet Hobbs](https://www.worldcubeassociation.org/persons/2016HOBB01) |
+| 4 | [Oliver Wheat](https://www.worldcubeassociation.org/persons/2016WHEA01) |
 | 4 | [Hitoki Kidahashi (木田橋仁毅)](https://www.worldcubeassociation.org/persons/2016KIDA02) |
 | 4 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 4 | [Tyler Williams](https://www.worldcubeassociation.org/persons/2017WILL05) |

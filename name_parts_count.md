@@ -1,18 +1,18 @@
 ## Name parts count
 
 *Note: Local names within parentheses are ignored.*
-*Updated on 10 November 2026*
+*Updated on 28 November 2026*
 
 | Parts | People | Countries of origin |
 | :--: | ---: | :--- |
-| 1 | 508 | India *(27.76 %)*, Indonesia *(20.28 %)*, United States *(10.43 %)*, China *(5.71 %)*, Canada *(2.95 %)* |
-| 2 | 220707 | United States *(25.52 %)*, China *(13.60 %)*, India *(7.35 %)*, Australia *(5.03 %)*, Canada *(4.51 %)* |
-| 3 | 51075 | United States *(12.05 %)*, India *(9.32 %)*, Spain *(8.19 %)*, Brazil *(7.16 %)*, Philippines *(5.59 %)* |
-| 4 | 26025 | Brazil *(14.46 %)*, Colombia *(12.74 %)*, Peru *(9.54 %)*, Mexico *(9.49 %)*, Philippines *(7.43 %)* |
-| 5 | 3424 | Brazil *(53.62 %)*, Malaysia *(11.65 %)*, Philippines *(5.70 %)*, Peru *(4.79 %)*, Spain *(2.95 %)* |
-| 6 | 729 | Brazil *(42.39 %)*, Malaysia *(32.51 %)*, Mexico *(4.25 %)*, Peru *(4.12 %)*, Spain *(1.51 %)* |
-| 7 | 85 | Brazil *(44.71 %)*, Malaysia *(37.65 %)*, Portugal *(8.24 %)*, Egypt *(2.35 %)*, Spain *(1.18 %)* |
-| 8 | 11 | Brazil *(36.36 %)*, Malaysia *(27.27 %)*, Dominican Republic *(9.09 %)*, Egypt *(9.09 %)*, Angola *(9.09 %)* |
+| 1 | 509 | India *(27.70 %)*, Indonesia *(20.24 %)*, United States *(10.41 %)*, China *(5.70 %)*, Canada *(2.95 %)* |
+| 2 | 221860 | United States *(25.53 %)*, China *(13.59 %)*, India *(7.33 %)*, Australia *(5.06 %)*, Canada *(4.52 %)* |
+| 3 | 51463 | United States *(12.01 %)*, India *(9.27 %)*, Spain *(8.17 %)*, Brazil *(7.15 %)*, Philippines *(5.68 %)* |
+| 4 | 26360 | Brazil *(14.34 %)*, Colombia *(12.59 %)*, Mexico *(9.43 %)*, Peru *(9.42 %)*, Philippines *(7.55 %)* |
+| 5 | 3449 | Brazil *(53.41 %)*, Malaysia *(11.74 %)*, Philippines *(5.83 %)*, Peru *(4.76 %)*, Spain *(2.93 %)* |
+| 6 | 739 | Brazil *(41.95 %)*, Malaysia *(33.02 %)*, Mexico *(4.19 %)*, Peru *(4.06 %)*, Spain *(1.49 %)* |
+| 7 | 87 | Brazil *(43.68 %)*, Malaysia *(39.08 %)*, Portugal *(8.05 %)*, Egypt *(2.30 %)*, Spain *(1.15 %)* |
+| 8 | 12 | Brazil *(33.33 %)*, Malaysia *(33.33 %)*, Dominican Republic *(8.33 %)*, Egypt *(8.33 %)*, Angola *(8.33 %)* |
 | 9 | 1 | Malaysia *(100.00 %)* |
 | 10 | 1 | Malaysia *(100.00 %)* |
 | 11 | 1 | Malaysia *(100.00 %)* |

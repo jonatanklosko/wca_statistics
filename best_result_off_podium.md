@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 10 November 2026*
+*Updated on 28 November 2026*
 
 
 ### Rubik's Cube
@@ -194,10 +194,10 @@
 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 1.39 | **1.93** | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/all#eskewb_f) | 6 |
 | [Ash Black](https://www.worldcubeassociation.org/persons/2017BLAC06) | 1.79 | **2.06** | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/all#eskewb_f) | 7 |
 | [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 1.61 | **2.09** | [Polish Championship 2024](https://www.worldcubeassociation.org/competitions/PolishChampionship2024/results/all#eskewb_f) | 4 |
+| [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 1.61 | **2.12** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026/results/all#eskewb_f) | 4 |
 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | 1.40 | **2.16** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#eskewb_f) | 5 |
+| [Tomasz Pietruszka](https://www.worldcubeassociation.org/persons/2021PIET01) | 1.50 | **2.17** | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026/results/all#eskewb_f) | 5 |
 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 1.97 | **2.18** | [Żory Open 2026](https://www.worldcubeassociation.org/competitions/ZoryOpen2026/results/all#eskewb_f) | 4 |
-| [William Lavoie](https://www.worldcubeassociation.org/persons/2023LAVO01) | 1.70 | **2.20** | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026/results/all#eskewb_f) | 4 |
-| [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) | 1.70 | **2.21** | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026/results/all#eskewb_f) | 5 |
 
 ### Square-1
 

@@ -1,7 +1,7 @@
 ## Shortest time to get all singles
 
 *Note: Only current official events are taken into account.*
-*Updated on 10 November 2026*
+*Updated on 28 November 2026*
 
 | Days | Person |
 | ---: | :--- |
@@ -267,7 +267,7 @@
 | 1065 | [Jakob Kogler](https://www.worldcubeassociation.org/persons/2011KOGL01) |
 | 1071 | [Patrick Kern](https://www.worldcubeassociation.org/persons/2011KERN02) |
 | 1078 | [Corey Sakowski](https://www.worldcubeassociation.org/persons/2011SAKO01) |
-| 1078 | [Rachel Tucker](https://www.worldcubeassociation.org/persons/2023TUCK04) |
+| 1078 | [Phoebe Tucker](https://www.worldcubeassociation.org/persons/2023TUCK04) |
 | 1084 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 1085 | [Cale Schoon](https://www.worldcubeassociation.org/persons/2014SCHO02) |
 | 1085 | [Pranav Veera](https://www.worldcubeassociation.org/persons/2015VEER01) |
@@ -285,6 +285,7 @@
 | 1133 | [Igor Wojciech Wawrzynski](https://www.worldcubeassociation.org/persons/2019WAWR01) |
 | 1140 | [Jack McDougall](https://www.worldcubeassociation.org/persons/2020MCDO01) |
 | 1141 | [Gabriel Radosz](https://www.worldcubeassociation.org/persons/2022RADO03) |
+| 1141 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
 | 1147 | [Tom Nelson](https://www.worldcubeassociation.org/persons/2013NELS01) |
 | 1147 | [Ryan Fong](https://www.worldcubeassociation.org/persons/2019FONG04) |
 | 1155 | [Paris Dorn](https://www.worldcubeassociation.org/persons/2015DORN02) |
@@ -708,6 +709,7 @@
 | 3129 | [Levin Houghton](https://www.worldcubeassociation.org/persons/2016HOUG01) |
 | 3129 | [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) |
 | 3135 | [Ordway Persyn](https://www.worldcubeassociation.org/persons/2016PERS01) |
+| 3143 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) |
 | 3144 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
 | 3144 | [Christian Naguio](https://www.worldcubeassociation.org/persons/2016NAGU02) |
 | 3149 | [Tyler Robinson](https://www.worldcubeassociation.org/persons/2015ROBI04) |
@@ -782,6 +784,7 @@
 | 3782 | [Kevin Arturo Huamán Ruiz](https://www.worldcubeassociation.org/persons/2014RUIZ10) |
 | 3787 | [Gabriele Bacchieri](https://www.worldcubeassociation.org/persons/2014BACC01) |
 | 3795 | [Elian Beguec](https://www.worldcubeassociation.org/persons/2014BEGU01) |
+| 3864 | [Szabolcs Szántai](https://www.worldcubeassociation.org/persons/2016SZAN01) |
 | 3892 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 3912 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
 | 3933 | [Jihu Mun (문지후)](https://www.worldcubeassociation.org/persons/2014MUNJ02) |

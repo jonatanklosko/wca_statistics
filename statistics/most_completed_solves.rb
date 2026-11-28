@@ -1,6 +1,8 @@
 require_relative "../core/grouped_statistic"
 
 class MostCompletedSolves < GroupedStatistic
+  include Statistic::StreamingQuery
+
   def initialize
     @title = "Most completed solves"
     @table_header = { "" => :left, "Solves" => :right, "Attempts" => :right }
@@ -35,25 +37,32 @@ class MostCompletedSolves < GroupedStatistic
   end
 
   def transform(query_results)
-    {
+    fields = {
       "Competition" => "competition_link",
       "Person" => "person_link",
       "Country" => "country",
       "Continent" => "continent",
       "Year" => "year",
       "Event" => "event"
-    }.map do |group_name, group_field|
-      count_by_group = query_results
-        .group_by { |result| result[group_field] }
-        .map do |group_value, results|
-          completed_count = results.sum { |result| result["completed_count"] }
-          attempts_count = completed_count + results.sum { |result| result["dnfs_count"] } # Completed and DNFs.
-          [group_value, completed_count, attempts_count]
-        end
+    }
+    totals = fields.values.to_h { |field| [field, {}] }
+    query_results.each do |row|
+      completed = row["completed_count"]
+      attempts = completed + row["dnfs_count"]
+      totals.each do |field, groups|
+        counts = groups[row[field]] ||= [0, 0]
+        counts[0] += completed
+        counts[1] += attempts
+      end
+    end
+
+    fields.map do |group_name, field|
+      rows = totals[field]
+        .map { |value, (completed, attempts)| [value, completed, attempts] }
         .sort_by! { |group_value, completed_count, attempts_count| [-completed_count, attempts_count, group_value] }
         .first(20)
         .map! { |group_value, completed_count, attempts_count| [group_value, "**#{completed_count}**", attempts_count] }
-      [group_name, count_by_group]
+      [group_name, rows]
     end
   end
 end

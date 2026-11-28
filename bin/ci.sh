@@ -4,6 +4,10 @@ set -e
 
 changed_statistic_files=$(git diff --name-only "$GITHUB_SHA~1..$GITHUB_SHA" -- 'statistics/**' ':!statistics/index.rb')
 
+if [[ "$changed_statistic_files" == *statistics/abstract/* ]]; then
+  FULL_BUILD=true
+fi
+
 if [[ "$FULL_BUILD" != "true" && "$changed_statistic_files" == "" ]]; then
   echo "There is nothing to compute."
   exit 0

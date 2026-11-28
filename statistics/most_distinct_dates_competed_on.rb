@@ -19,8 +19,11 @@ class MostDistinctDatesCompetedOn < Statistic
           person_id,
           GROUP_CONCAT(DISTINCT competition_date ORDER BY competition_date ASC SEPARATOR ',') dates_list
         FROM (
-          SELECT results.person_id, DATE_FORMAT(competition_dates.competition_date, '%m/%d') competition_date
-          FROM results
+          SELECT attendance.person_id, DATE_FORMAT(competition_dates.competition_date, '%m/%d') competition_date
+          FROM (
+            SELECT DISTINCT competition_id, person_id
+            FROM results
+          ) attendance
           JOIN (
             SELECT
               competitions.id AS competition_id,
@@ -30,7 +33,7 @@ class MostDistinctDatesCompetedOn < Statistic
               SELECT 0 AS num UNION ALL SELECT 1 UNION ALL SELECT 2 UNION ALL SELECT 3 UNION ALL SELECT 4 UNION ALL SELECT 5 UNION ALL SELECT 6 UNION ALL SELECT 7 UNION ALL SELECT 8 UNION ALL SELECT 9
             ) AS nums
             WHERE DATE_ADD(competitions.start_date, INTERVAL nums.num DAY) <= competitions.end_date
-          ) AS competition_dates ON competition_dates.competition_id = results.competition_id
+          ) AS competition_dates ON competition_dates.competition_id = attendance.competition_id
         ) AS competitions_dates
         GROUP BY person_id
         HAVING attended_dates >= 100

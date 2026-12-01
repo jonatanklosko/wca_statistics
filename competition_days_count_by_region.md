@@ -1,22 +1,22 @@
 ## Competition days count by region
 
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19177 |
+| 1.45 | World | 19190 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6232 |
-| 1.48 | Oceania | 831 |
-| 1.45 | South America | 2446 |
-| 1.40 | Asia | 3869 |
+| 1.71 | Europe | 6236 |
+| 1.48 | Oceania | 832 |
+| 1.45 | South America | 2448 |
+| 1.40 | Asia | 3875 |
 | 1.31 | Africa | 264 |
 | 1.21 | North America | 5535 |
 
@@ -35,11 +35,11 @@
 | 1.91 | France | 425 |
 | 1.91 | Turkey | 141 |
 | 1.89 | Palestine | 9 |
-| 1.86 | Kazakhstan | 84 |
+| 1.85 | Kazakhstan | 86 |
 | 1.84 | Serbia | 32 |
-| 1.84 | Finland | 208 |
+| 1.84 | Finland | 209 |
 | 1.83 | Thailand | 114 |
-| 1.83 | Spain | 557 |
+| 1.83 | Spain | 558 |
 | 1.82 | Slovenia | 49 |
 | 1.81 | Austria | 43 |
 | 1.81 | Norway | 192 |
@@ -56,7 +56,7 @@
 | 1.75 | Czech Republic | 119 |
 | 1.74 | Guatemala | 74 |
 | 1.74 | Ukraine | 163 |
-| 1.70 | Poland | 692 |
+| 1.70 | Poland | 693 |
 | 1.67 | Madagascar | 6 |
 | 1.65 | Argentina | 146 |
 | 1.65 | Italy | 306 |
@@ -76,15 +76,15 @@
 | 1.56 | Andorra | 9 |
 | 1.55 | Denmark | 262 |
 | 1.53 | Greece | 58 |
-| 1.53 | India | 816 |
+| 1.53 | India | 819 |
 | 1.53 | Bolivia | 194 |
 | 1.52 | Malaysia | 143 |
 | 1.52 | South Africa | 124 |
 | 1.50 | Laos | 2 |
 | 1.50 | Montenegro | 8 |
-| 1.49 | Sweden | 443 |
-| 1.47 | Peru | 274 |
-| 1.45 | Australia | 638 |
+| 1.49 | Sweden | 444 |
+| 1.48 | Peru | 275 |
+| 1.45 | Australia | 639 |
 | 1.43 | Vietnam | 84 |
 | 1.42 | Costa Rica | 36 |
 | 1.41 | Israel | 88 |
@@ -104,10 +104,10 @@
 | 1.30 | Jordan | 30 |
 | 1.28 | Portugal | 80 |
 | 1.27 | El Salvador | 44 |
-| 1.27 | Hong Kong, China | 33 |
 | 1.27 | Uruguay | 66 |
 | 1.27 | Philippines | 451 |
-| 1.26 | Colombia | 588 |
+| 1.26 | Hong Kong, China | 34 |
+| 1.26 | Colombia | 589 |
 | 1.25 | Pakistan | 4 |
 | 1.25 | Chile | 179 |
 | 1.24 | Venezuela | 111 |

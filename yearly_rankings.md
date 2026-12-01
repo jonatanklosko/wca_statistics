@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -105,9 +105,9 @@
 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | **31.62** | China | [Beijing Winter 2026](https://www.worldcubeassociation.org/competitions/BeijingWinter2026) | 43.24, 39.95, 40.50, 37.26, 31.62 |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **31.95** | Vietnam | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 31.95, 33.48, 41.16, 35.32, 35.49 |
 | [Henry Lichner](https://www.worldcubeassociation.org/persons/2018LICH05) | **31.98** | United States | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 39.35, 31.98, 44.37, 39.41, 39.52 |
+| [Danny Morgan](https://www.worldcubeassociation.org/persons/2019MORG10) | **33.50** | United Kingdom | [Leicestershire Autumn 2026](https://www.worldcubeassociation.org/competitions/LeicestershireAutumn2026) | 42.52, 33.50, 52.92, 40.92, 40.83 |
 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | **33.82** | Malaysia | [MYHM UoSM Final Cube Open 2026](https://www.worldcubeassociation.org/competitions/MYHMUoSMFinalCubeOpen2026) | 37.69, 43.25, 33.82, 47.08, 46.60 |
 | [Andrew Feng](https://www.worldcubeassociation.org/persons/2020FENG02) | **34.53** | New Zealand | [Dualling in Milford 2026](https://www.worldcubeassociation.org/competitions/DuallinginMilford2026) | 48.51, 45.56, 34.53, 36.02, 41.29 |
-| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **34.82** | Singapore | [Odd July Singapore 2026](https://www.worldcubeassociation.org/competitions/OddJulySingapore2026) | 38.20, 38.56, 48.92, 34.82, 43.44 |
 
 ### 5x5x5 Cube - Average
 
@@ -421,8 +421,8 @@
 | [Maksym Wingert](https://www.worldcubeassociation.org/persons/2024WING02) | **5.59** | Poland | [GLS Gdańsk VII 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskVII2026) | 5.52, 5.83, 5.43, 5.39, 6.97 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **5.63** | Poland | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 5.41, 6.79, 6.16, 5.33, 5.14 |
 | [Max Siauw](https://www.worldcubeassociation.org/persons/2017SIAU02) | **5.66** | United States | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 5.30, 5.46, 6.37, 5.24, 6.21 |
+| [Liu Yik Yung (劉益融)](https://www.worldcubeassociation.org/persons/2023YUNG02) | **5.79** | Hong Kong, China | [Vltava Cube: November 2026](https://www.worldcubeassociation.org/competitions/VltavaCubeNovember2026) | 4.78, 8.00, 4.94, 6.08, 6.34 |
 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) | **5.85** | United States | [Oklahoma Championship 2026](https://www.worldcubeassociation.org/competitions/OklahomaChampionship2026) | 4.18, 6.46, 5.83, 6.20, 5.51 |
-| [Liu Yik Yung (劉益融)](https://www.worldcubeassociation.org/persons/2023YUNG02) | **5.89** | Hong Kong, China | [Żmigród Open 2026](https://www.worldcubeassociation.org/competitions/ZmigrodOpen2026) | 4.95, 6.82, 8.55, 5.68, 5.17 |
 
 ### 4x4x4 Blindfolded - Single
 
@@ -488,9 +488,9 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
+| [Andrew Tao](https://www.worldcubeassociation.org/persons/2022TAOA01) | **62/64 59:27** | United States | [Don't DNF Dallas 2026](https://www.worldcubeassociation.org/competitions/DontDNFDallas2026) | 62/64 59:27 |
 | [Ezra Hirschi](https://www.worldcubeassociation.org/persons/2019HIRS01) | **62/64 59:56** | Switzerland | [Kewbz UK BLD Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKBLDChampionship2026) | 49/58 53:51, 49/60 58:21, 62/64 59:56 |
 | [Graham Siggins](https://www.worldcubeassociation.org/persons/2016SIGG01) | **61/64 59:48** | United States | [UCSD PBQ 2026](https://www.worldcubeassociation.org/competitions/UCSDPBQ2026) | 61/64 59:48, 45/64 1:00:00 |
-| [Andrew Tao](https://www.worldcubeassociation.org/persons/2022TAOA01) | **60/63 58:36** | United States | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 54/63 1:00:00, 60/63 58:36 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **55/56 58:27** | Poland | [BrizZon Side Open IV 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenIV2026) | 32/51 58:51, 55/56 58:27 |
 | [Rowe Hessler](https://www.worldcubeassociation.org/persons/2007HESS01) | **61/68 58:32** | United States | [New York Multimate PBQ V 2026](https://www.worldcubeassociation.org/competitions/NewYorkMultimatePBQV2026) | 46/68 59:35, 60/68 57:59, 61/68 58:32 |
 | [Joshua Gao](https://www.worldcubeassociation.org/persons/2023GAOJ02) | **59/64 59:53** | United States | [Richardshhhon 2026](https://www.worldcubeassociation.org/competitions/Richardshhhon2026) | 59/64 59:53, 55/64 59:06, 55/64 59:21 |

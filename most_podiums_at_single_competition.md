@@ -1,6 +1,6 @@
 ## Most podiums at a single competition
 
-*Updated on 28 November 2026*
+*Updated on  1 December 2026*
 
 | Podiums | Person |
 | ---: | :--- |
@@ -1289,6 +1289,7 @@
 | 10 | [Daniel Escobar](https://www.worldcubeassociation.org/persons/2014ESCO02) | [Mazate Open 2016](https://www.worldcubeassociation.org/competitions/MazateOpen2016/results/podiums) |
 | 10 | [Oliver Fritz](https://www.worldcubeassociation.org/persons/2014FRIT02) | [Begastri Open 2024](https://www.worldcubeassociation.org/competitions/BegastriOpen2024/results/podiums) |
 | 10 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [GamMa Spring 2022](https://www.worldcubeassociation.org/competitions/GamMaSpring2022/results/podiums) |
+| 10 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [GuateMaya Open 2026](https://www.worldcubeassociation.org/competitions/GuateMayaOpen2026/results/podiums) |
 | 10 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [Monnem City Cubing 2018](https://www.worldcubeassociation.org/competitions/MonnemCityCubing2018/results/podiums) |
 | 10 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [Rahn Education Open 2025](https://www.worldcubeassociation.org/competitions/RahnEducationOpen2025/results/podiums) |
 | 10 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [Sébra Open 2016](https://www.worldcubeassociation.org/competitions/SebraOpen2016/results/podiums) |

@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -477,6 +477,7 @@
 | 10 | [Kyiv FMC Friends I 2024](https://www.worldcubeassociation.org/competitions/KyivFMCFriendsI2024) |
 | 10 | [Kyiv FMC Friends II 2023](https://www.worldcubeassociation.org/competitions/KyivFMCFriendsII2023) |
 | 10 | [La Florida 2025](https://www.worldcubeassociation.org/competitions/LaFlorida2025) |
+| 10 | [Larchmont Leftovers 2026](https://www.worldcubeassociation.org/competitions/LarchmontLeftovers2026) |
 | 10 | [Le Barcarès MB 2019](https://www.worldcubeassociation.org/competitions/LeBarcaresMB2019) |
 | 10 | [Lex Mini III 2024](https://www.worldcubeassociation.org/competitions/LexMiniIII2024) |
 | 10 | [Mazate Open 2015](https://www.worldcubeassociation.org/competitions/MazateOpen2015) |

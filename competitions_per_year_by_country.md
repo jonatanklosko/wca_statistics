@@ -1,16 +1,16 @@
 ## Competitions per year by country
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Competitions per year | Competitions | Years | Country |
 | ---: | ---: | ---: | :--- |
-| 183.37 | 4192 | 22.86 | United States |
-| 41.87 | 787 | 18.80 | India |
-| 40.83 | 783 | 19.18 | China |
+| 183.46 | 4194 | 22.86 | United States |
+| 41.92 | 788 | 18.80 | India |
+| 40.88 | 784 | 19.18 | China |
 | 39.13 | 743 | 18.99 | Brazil |
 | 36.92 | 573 | 15.52 | Colombia |
 | 34.55 | 582 | 16.84 | Australia |
-| 31.45 | 667 | 21.21 | Poland |
+| 31.54 | 669 | 21.21 | Poland |
 | 24.48 | 540 | 22.06 | Spain |
 | 22.72 | 529 | 23.28 | Canada |
 | 22.36 | 431 | 19.28 | Philippines |
@@ -46,7 +46,7 @@
 | 6.57 | 137 | 20.87 | Republic of Korea |
 | 6.52 | 151 | 23.15 | Netherlands |
 | 6.20 | 111 | 17.90 | Thailand |
-| 5.54 | 114 | 20.58 | Belgium |
+| 5.59 | 115 | 20.58 | Belgium |
 | 5.30 | 69 | 13.01 | Guatemala |
 | 5.27 | 64 | 12.15 | Uruguay |
 | 5.25 | 107 | 20.37 | Czech Republic |
@@ -63,9 +63,9 @@
 | 3.63 | 47 | 12.95 | Georgia |
 | 3.60 | 33 | 9.18 | Panama |
 | 3.57 | 33 | 9.23 | Costa Rica |
+| 3.55 | 28 | 7.89 | Kenya |
 | 3.43 | 57 | 16.61 | Greece |
 | 3.42 | 16 | 4.67 | Sri Lanka |
-| 3.42 | 27 | 7.89 | Kenya |
 | 3.40 | 30 | 8.81 | Bulgaria |
 | 3.39 | 31 | 9.14 | Uzbekistan |
 | 3.35 | 30 | 8.95 | Bangladesh |
@@ -100,24 +100,24 @@
 | 1.20 | 9 | 7.47 | Multiple Countries (World) |
 | 1.07 | 2 | 1.88 | Barbados |
 | 1.06 | 8 | 7.53 | Nigeria |
+| 1.00 | 2 | 1.99 | Multiple Countries (Oceania) |
 | 0.98 | 14 | 14.35 | Bosnia and Herzegovina |
 | 0.97 | 10 | 10.29 | Algeria |
 | 0.94 | 1 | 1.06 | Tonga |
 | 0.94 | 1 | 1.07 | Fiji |
 | 0.93 | 1 | 1.08 | Samoa |
 | 0.90 | 2 | 2.22 | Laos |
+| 0.84 | 8 | 9.50 | Montenegro |
 | 0.82 | 9 | 11.02 | Multiple Countries (Asia) |
 | 0.81 | 3 | 3.72 | Belize |
+| 0.80 | 6 | 7.51 | Madagascar |
 | 0.75 | 6 | 8.05 | North Macedonia |
-| 0.74 | 7 | 9.50 | Montenegro |
 | 0.73 | 9 | 12.26 | Andorra |
 | 0.67 | 6 | 8.91 | Mauritius |
-| 0.67 | 5 | 7.51 | Madagascar |
 | 0.66 | 6 | 9.14 | Multiple Countries (Americas) |
 | 0.58 | 6 | 10.27 | San Marino |
 | 0.57 | 4 | 7.01 | Malta |
 | 0.54 | 1 | 1.84 | Uganda |
-| 0.50 | 1 | 1.99 | Multiple Countries (Oceania) |
 | 0.50 | 4 | 8.07 | Luxembourg |
 | 0.46 | 4 | 8.64 | Albania |
 | 0.46 | 5 | 10.84 | Multiple Countries (South America) |

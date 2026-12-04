@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
@@ -31,19 +31,19 @@
 | 154 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
 | 150 | [Joseph Daniel Blas Sanchez](https://www.worldcubeassociation.org/persons/2016SANC08) |
 | 147 | [Paul Mahvi](https://www.worldcubeassociation.org/persons/2012MAHV01) |
+| 147 | [Szabolcs Szántai](https://www.worldcubeassociation.org/persons/2016SZAN01) |
 | 147 | [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) |
 | 146 | [Callum Hales-Jepp](https://www.worldcubeassociation.org/persons/2012HALE01) |
-| 145 | [Szabolcs Szántai](https://www.worldcubeassociation.org/persons/2016SZAN01) |
 | 145 | [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) |
 | 144 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 137 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 137 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) |
 | 136 | [Lucas Déglise](https://www.worldcubeassociation.org/persons/2015DEGL01) |
 | 134 | [Antto Pitkänen](https://www.worldcubeassociation.org/persons/2017PITK01) |
-| 133 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 133 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
-| 132 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) |
+| 133 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 132 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 132 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) |
 | 130 | [Blake Thompson](https://www.worldcubeassociation.org/persons/2010THOM03) |
 | 129 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
 | 129 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
@@ -75,9 +75,9 @@
 | 107 | [Ben Stokes](https://www.worldcubeassociation.org/persons/2018STOK01) |
 | 106 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) |
 | 105 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
-| 105 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) |
 | 105 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 105 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
+| 105 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) |
 | 104 | [Lev Golub (Лев Голуб)](https://www.worldcubeassociation.org/persons/2014HOLU01) |
 | 104 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 104 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) |
@@ -97,8 +97,8 @@
 | 99 | [Kevin Gerhardt](https://www.worldcubeassociation.org/persons/2013GERH01) |
 | 99 | [José David Castiblanco Marin](https://www.worldcubeassociation.org/persons/2012MARI04) |
 | 99 | [Shivam Bansal](https://www.worldcubeassociation.org/persons/2011BANS02) |
-| 98 | [David Vujasić](https://www.worldcubeassociation.org/persons/2015VUJA01) |
 | 98 | [Benjamin Gottschalk](https://www.worldcubeassociation.org/persons/2016GOTT01) |
+| 98 | [David Vujasić](https://www.worldcubeassociation.org/persons/2015VUJA01) |
 | 98 | [Jared Stinson](https://www.worldcubeassociation.org/persons/2014STIN01) |
 | 97 | [Stanley Chapel](https://www.worldcubeassociation.org/persons/2016CHAP04) |
 | 95 | [Livia Kleiner](https://www.worldcubeassociation.org/persons/2013KLEI03) |

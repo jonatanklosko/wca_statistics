@@ -1,6 +1,6 @@
 ## Most podiums at a single competition
 
-*Updated on  1 December 2026*
+*Updated on  4 December 2026*
 
 | Podiums | Person |
 | ---: | :--- |
@@ -963,6 +963,7 @@
 | 11 | [Hitesh Kumar Bhuwalka](https://www.worldcubeassociation.org/persons/2022BHUW01) | [Patna Cube Challenge 2026](https://www.worldcubeassociation.org/competitions/PatnaCubeChallenge2026/results/podiums) |
 | 11 | [Connor Johnson](https://www.worldcubeassociation.org/persons/2022JOHN14) | [Eyes Open Open - Ōtautahi 2025](https://www.worldcubeassociation.org/competitions/EyesOpenOpenOtautahi2025/results/podiums) |
 | 11 | [Grigor Shahverdyan](https://www.worldcubeassociation.org/persons/2022SHAH29) | [Weekend Madness in Yerevan 2024](https://www.worldcubeassociation.org/competitions/WeekendMadnessinYerevan2024/results/podiums) |
+| 11 | [Aleksandar D. Siljanoski (Александар Д. Сиљаноски)](https://www.worldcubeassociation.org/persons/2022SILJ01) | [Tivat Open 2026](https://www.worldcubeassociation.org/competitions/TivatOpen2026/results/podiums) |
 | 11 | [Ian Yazid Zavala](https://www.worldcubeassociation.org/persons/2023LOPE06) | [MalecOpen Mazatlán 2025](https://www.worldcubeassociation.org/competitions/MalecOpenMazatlan2025/results/podiums) |
 | 11 | [Tiago Morais](https://www.worldcubeassociation.org/persons/2023MORA20) | [Luso-Bussaco Open 2025](https://www.worldcubeassociation.org/competitions/LusoBussacoOpen2025/results/podiums) |
 | 11 | [Samuel Barbosa Pinheiro](https://www.worldcubeassociation.org/persons/2023PINH03) | [Tuparendi Open Quati 2025](https://www.worldcubeassociation.org/competitions/TuparendiOpenQuati2025/results/podiums) |

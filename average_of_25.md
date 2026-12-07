@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Rubik's Cube
@@ -23,7 +23,7 @@
 
 | Ao25 | Person | Times |
 | ---: | :--- | :--- |
-| 0.98 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.88, 1.66, 1.01, 0.93, 1.58, 0.78, 1.02, 1.35, 0.85, 0.73, 0.78, 1.26, 1.56, 0.92, 0.98, 0.81, 0.77, 1.08, 0.89, 0.89, 0.92, 0.93, 0.87, 1.12, 0.85 |
+| 0.95 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.85, 0.73, 0.78, 1.26, 1.56, 0.92, 0.98, 0.81, 0.77, 1.08, 0.89, 0.89, 0.92, 0.93, 0.87, 1.12, 0.85, 0.82, 1.60, 1.25, 0.98, 1.03, 1.03, 0.79, 0.92 |
 | 1.00 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | 1.08, 0.91, 1.10, 0.83, 1.26, 0.81, 0.99, 0.89, 1.01, 0.95, 1.21, 0.85, 0.98, 0.95, 1.42, 1.01, 1.56, 0.95, 0.93, 0.99, 0.82, 1.10, 1.55, 0.84, 0.71 |
 | 1.03 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | 1.02, 0.93, 0.94, 0.90, 0.81, 0.89, 1.31, 0.94, 1.36, 0.98, 1.12, 1.19, 0.75, 1.19, 1.44, 1.16, 0.68, 1.10, 0.98, 4.37, 0.89, 0.74, 0.75, 1.33, 1.18 |
 | 1.09 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | 1.11, 0.92, 1.26, 1.03, 0.74, 1.15, 0.82, 1.63, DNF, 1.03, 0.99, 1.04, 1.20, 1.49, 0.79, 1.30, 2.97, 0.91, 1.25, 1.01, 1.14, 0.68, 0.84, 1.02, 0.96 |
@@ -176,7 +176,7 @@
 | 2.42 | [Lachlan Gibson](https://www.worldcubeassociation.org/persons/2022GIBS04) | 2.48, 2.32, 2.40, 2.35, 3.16, 2.10, 2.49, 2.46, 2.51, 2.39, 2.27, 5.01, 2.75, 2.14, 6.07, 2.57, 2.43, 2.10, 2.20, 2.22, 2.26, 2.36, 2.65, 2.28, 1.82 |
 | 2.66 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.66, 2.14, 3.27, 2.75, 2.82, 2.46, 2.48, 2.35, 2.57, 2.68, 2.85, 2.70, 2.25, 2.61, DNF, 2.74, 2.64, 2.42, 3.00, 2.39, DNF, 2.77, 2.76, 2.74, 2.24 |
 | 2.68 | [Volodymyr Kapustianskyi](https://www.worldcubeassociation.org/persons/2022KAPU01) | 2.32, 2.34, 1.91, 3.76, 2.51, 2.57, 2.96, 2.09, 4.40, 2.84, 2.34, DNF, 2.03, 3.06, 3.10, 2.35, 2.40, 2.18, 3.71, 1.64, 2.37, 3.66, 3.27, 2.18, 2.34 |
-| 2.84 | [Alessandro Diomampo](https://www.worldcubeassociation.org/persons/2023DIOM01) | 2.09, 2.87, 4.18, 2.65, 2.78, 3.21, 2.79, 2.34, 2.29, 2.62, 3.07, 2.90, DNF, 1.87, 3.09, 2.95, 2.18, DNF, 2.78, 3.56, 2.64, 2.58, 3.02, 2.63, 2.41 |
+| 2.81 | [Alessandro Diomampo](https://www.worldcubeassociation.org/persons/2023DIOM01) | 2.40, 2.89, 2.44, 2.48, 2.27, 2.90, 2.05, 3.74, 2.66, 3.11, 3.18, DNF, 2.64, 2.59, 9.34, 2.35, 2.14, 5.55, 1.98, 2.19, 2.95, 3.21, 2.32, 2.48, 2.44 |
 | 2.86 | [Fiona Bao](https://www.worldcubeassociation.org/persons/2022BAOF01) | 2.41, 2.45, 2.32, DNF, 4.79, 3.42, 2.97, 3.14, 2.76, 4.25, 2.38, 2.68, 2.50, 2.44, 2.27, 2.08, 2.96, 2.90, 4.77, 2.38, 2.01, 2.16, 2.55, 3.89, 2.51 |
 | 2.88 | [Daniel Rimner](https://www.worldcubeassociation.org/persons/2023RIMN01) | 2.38, 2.30, 3.67, 2.41, 2.88, 2.79, 2.22, 3.67, 3.43, 2.81, 2.74, 2.49, 3.24, 2.95, 2.88, 5.00, 2.47, 3.14, 4.51, 2.63, 2.10, 3.16, 2.63, 2.68, 3.07 |
 | 2.94 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 2.75, 2.44, 2.40, DNF, 3.34, 2.74, 3.38, 2.42, 3.56, 3.01, 3.46, 2.01, 2.63, 2.73, 2.99, 4.46, 3.92, 3.25, 3.04, 2.71, 3.14, 2.54, 2.24, 1.74, 3.10 |

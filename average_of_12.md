@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Rubik's Cube
@@ -23,7 +23,7 @@
 
 | Ao12 | Person | Times |
 | ---: | :--- | :--- |
-| 0.91 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.92, 0.98, 0.81, 0.77, 1.08, 0.89, 0.89, 0.92, 0.93, 0.87, 1.12, 0.85 |
+| 0.90 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.98, 0.81, 0.77, 1.08, 0.89, 0.89, 0.92, 0.93, 0.87, 1.12, 0.85, 0.82 |
 | 0.97 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | 0.84, 0.76, 0.82, 0.84, 3.90, 1.22, 0.83, 1.09, 1.18, 1.04, 1.05, 0.71 |
 | 0.98 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | 0.86, 0.77, 0.82, 0.94, 3.19, 0.99, 0.94, 0.89, 1.33, 1.11, 0.88, 1.03 |
 | 1.02 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | 1.06, 4.65, 1.19, 0.86, 1.10, 0.78, 1.02, 1.04, 1.22, 0.89, 0.58, 1.02 |
@@ -132,12 +132,12 @@
 | 7.65 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | 6.31, 8.06, 7.99, 6.50, 7.00, 9.52, 10.33, 5.96, 7.81, 7.14, 8.15, 7.98 |
 | 8.21 | [Nicholas Archer](https://www.worldcubeassociation.org/persons/2020ARCH01) | 6.59, 8.79, 8.38, 8.10, 7.77, 8.28, 8.92, 8.28, 8.16, 8.66, 7.86, 7.77 |
 | 8.25 | [Eden Robinson-Rechavi](https://www.worldcubeassociation.org/persons/2022ROBI05) | 7.84, 8.33, 7.28, 8.07, 11.71, 8.82, 7.83, 8.60, 9.11, 8.00, 8.36, 7.53 |
+| 8.44 | [Ianis Costin Chele](https://www.worldcubeassociation.org/persons/2021CHEL01) | 8.16, 8.75, 8.21, 8.03, 8.80, 7.52, 8.52, 8.94, 9.29, 8.13, 10.47, 6.98 |
 | 8.46 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | 9.23, 8.71, 7.79, 9.06, 10.11, 8.09, 8.41, 7.64, 9.34, 8.20, 8.10, 6.87 |
 | 8.47 | [Dhruva Sai Meruva](https://www.worldcubeassociation.org/persons/2021MERU01) | 8.59, 8.94, 7.96, 9.07, 9.70, 9.01, 7.14, 8.26, 7.98, 9.76, 8.08, 7.05 |
 | 8.52 | [Dwyane Ramos](https://www.worldcubeassociation.org/persons/2019RAMO05) | 8.24, 7.07, 8.88, 10.02, 8.71, 10.24, 8.45, 6.76, 8.08, 8.51, 8.35, 8.85 |
 | 8.56 | [Igor Gładysz](https://www.worldcubeassociation.org/persons/2022GLAD01) | 8.14, 7.82, 7.53, 9.79, 8.62, 8.10, 12.43, 9.04, 8.25, 9.25, 8.47, 8.09 |
 | 8.68 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 8.43, 6.77, 10.12, 7.63, 9.46, 9.34, 9.04, 13.11, 9.30, 8.53, 8.17, 6.77 |
-| 8.73 | [Neo Cuares](https://www.worldcubeassociation.org/persons/2023CUAR03) | 7.71, 8.55, 8.21, 9.48, 9.48, 9.86, 6.50, 10.01, 11.76, 9.66, 7.03, 7.31 |
 
 ### Megaminx
 

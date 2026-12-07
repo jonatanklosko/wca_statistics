@@ -1,7 +1,7 @@
 ## Smallest difference between a single and an average
 
 *Note: FMC is ignored because values are integers, thus it's likely to get the same single and average.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Rubik's Cube
@@ -208,7 +208,7 @@
 | 1.01 | [Gabriele Bacchieri](https://www.worldcubeassociation.org/persons/2014BACC01) | 4:41.58 | 4:42.59 | [Nordic Swedish Championship 2026](https://www.worldcubeassociation.org/competitions/NordicSwedishChampionship2026/results/by_person#2014BACC01) |
 | 1.05 | [Abhijeet Ghodgaonkar (अभिजीत घोडगावकर)](https://www.worldcubeassociation.org/persons/2013GHOD01) | 3:21.39 | 3:22.44 | [Please Be Quiet DST 2023](https://www.worldcubeassociation.org/competitions/PleaseBeQuietDST2023/results/by_person#2013GHOD01) |
 | 1.07 | [Ryan Eckersley](https://www.worldcubeassociation.org/persons/2019ECKE02) | 1:35.70 | 1:36.77 | [Swisscubing Cup MB II 2026](https://www.worldcubeassociation.org/competitions/SwisscubingCupMBII2026/results/by_person#2019ECKE02) |
-| 1.45 | [Amy Smith](https://www.worldcubeassociation.org/persons/2019SMIT36) | 1:41.97 | 1:43.42 | [Jog Your Memory Joondalup 2025](https://www.worldcubeassociation.org/competitions/JogYourMemoryJoondalup2025/results/by_person#2019SMIT36) |
+| 1.45 | [AJ Smith](https://www.worldcubeassociation.org/persons/2019SMIT36) | 1:41.97 | 1:43.42 | [Jog Your Memory Joondalup 2025](https://www.worldcubeassociation.org/competitions/JogYourMemoryJoondalup2025/results/by_person#2019SMIT36) |
 | 1.62 | [Ezra Hirschi](https://www.worldcubeassociation.org/persons/2019HIRS01) | 1:34.29 | 1:35.91 | [Swisscubing Cup MB I 2024](https://www.worldcubeassociation.org/competitions/SwisscubingCupMentalBreakdow2024/results/by_person#2019HIRS01) |
 | 1.70 | [Ryan Eckersley](https://www.worldcubeassociation.org/persons/2019ECKE02) | 1:24.29 | 1:25.99 | [Glasgow BLD Evening Spring 2026](https://www.worldcubeassociation.org/competitions/GlasgowBlindEveningSpring2026/results/by_person#2019ECKE02) |
 | 1.71 | [Cale Schoon](https://www.worldcubeassociation.org/persons/2014SCHO02) | 2:00.90 | 2:02.61 | [CubingUSA Nationals 2019](https://www.worldcubeassociation.org/competitions/CubingUSANationals2019/results/by_person#2014SCHO02) |

@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### Rubik's Cube
@@ -17,7 +17,7 @@
 | 4.22 | [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | 4.11, 3.61, 4.55, 4.63, 4.00 |
 | 4.32 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 4.86, 3.84, 3.94, 4.43, 4.58 |
 | 4.36 | [Bofan Zhang (张博藩)](https://www.worldcubeassociation.org/persons/2021ZHAN01) | 4.86, 5.37, 3.39, 3.80, 4.43 |
-| 4.41 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 3.98, 5.11, 4.77, 3.82, 4.49 |
+| 4.39 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | 3.47, 6.44, 4.64, 3.67, 4.86 |
 
 ### 2x2x2 Cube
 
@@ -26,13 +26,13 @@
 | 0.83 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | 1.13, 0.69, 0.84, 0.82, 0.84 |
 | 0.83 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | 0.85, 0.79, 0.85, 1.99, 0.70 |
 | 0.86 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.81, 0.77, 1.08, 0.89, 0.89 |
-| 0.89 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | 1.15, 0.79, 0.91, 0.97, 0.71 |
+| 0.88 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | 1.10, 0.92, 0.79, 0.63, 0.94 |
+| 0.89 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | 0.72, 2.09, 0.92, 0.86, 0.89 |
 | 0.89 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 1.11, 0.89, 1.59, 0.65, 0.67 |
 | 0.90 | [Nigel Phang](https://www.worldcubeassociation.org/persons/2022PHAN03) | 0.80, 1.05, 1.17, 0.85, 0.72 |
 | 0.92 | [Ziyu Ye (叶梓渝)](https://www.worldcubeassociation.org/persons/2021YEZI01) | 1.26, 1.02, 0.81, 0.80, 0.92 |
 | 0.93 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | 0.74, 0.69, 1.32, 1.06, 0.98 |
 | 0.93 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) | 0.91, 1.39, 0.90, 0.94, 0.95 |
-| 0.95 | [William Lavoie](https://www.worldcubeassociation.org/persons/2023LAVO01) | 0.84, 1.10, 1.32, 0.84, 0.90 |
 
 ### 4x4x4 Cube
 
@@ -176,9 +176,9 @@
 | 2.11 | [Lachlan Gibson](https://www.worldcubeassociation.org/persons/2022GIBS04) | 2.08, 1.87, 2.21, 2.53, 2.03 |
 | 2.14 | [Brendyn Dunagan](https://www.worldcubeassociation.org/persons/2021DUNA01) | 2.43, 2.08, DNF, 1.92, 1.84 |
 | 2.15 | [Volodymyr Kapustianskyi](https://www.worldcubeassociation.org/persons/2022KAPU01) | 2.21, 2.07, 2.44, 2.10, 2.14 |
+| 2.23 | [Alessandro Diomampo](https://www.worldcubeassociation.org/persons/2023DIOM01) | 2.35, 2.14, 5.55, 1.98, 2.19 |
 | 2.29 | [Kyle Jones](https://www.worldcubeassociation.org/persons/2022JONE11) | 3.50, 2.11, 2.34, 2.32, 2.20 |
 | 2.36 | [Fiona Bao](https://www.worldcubeassociation.org/persons/2022BAOF01) | 4.77, 2.38, 2.01, 2.16, 2.55 |
-| 2.38 | [Alessandro Diomampo](https://www.worldcubeassociation.org/persons/2023DIOM01) | 2.35, 2.16, 6.45, 2.43, 2.35 |
 | 2.39 | [Ivan ThanhDanh Duong](https://www.worldcubeassociation.org/persons/2022DUON09) | 2.18, 2.47, 3.05, 2.51, 2.12 |
 | 2.40 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 2.19, 2.49, 3.67, 2.45, 2.27 |
 | 2.41 | [Eryk Kasperek](https://www.worldcubeassociation.org/persons/2021KASP01) | 2.33, 2.32, 2.25, 2.97, 2.58 |

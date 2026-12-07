@@ -1,24 +1,24 @@
 ## Competition days count by region
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19229 |
+| 1.45 | World | 19241 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6248 |
-| 1.48 | Oceania | 834 |
-| 1.45 | South America | 2450 |
-| 1.40 | Asia | 3880 |
+| 1.71 | Europe | 6253 |
+| 1.48 | Oceania | 836 |
+| 1.45 | South America | 2453 |
+| 1.40 | Asia | 3881 |
 | 1.31 | Africa | 267 |
-| 1.21 | North America | 5550 |
+| 1.21 | North America | 5551 |
 
 ### Countries
 
@@ -27,7 +27,7 @@
 | 2.06 | Uzbekistan | 31 |
 | 2.00 | Liechtenstein | 3 |
 | 2.00 | Saudi Arabia | 1 |
-| 1.95 | Germany | 325 |
+| 1.95 | Germany | 327 |
 | 1.94 | Iceland | 18 |
 | 1.93 | Belarus | 42 |
 | 1.92 | Kyrgyzstan | 13 |
@@ -37,8 +37,8 @@
 | 1.89 | Palestine | 9 |
 | 1.84 | Serbia | 32 |
 | 1.84 | Kazakhstan | 87 |
-| 1.83 | Finland | 211 |
 | 1.83 | Thailand | 114 |
+| 1.83 | Finland | 212 |
 | 1.83 | Spain | 559 |
 | 1.82 | Slovenia | 49 |
 | 1.81 | Austria | 43 |
@@ -72,7 +72,7 @@
 | 1.57 | North Macedonia | 7 |
 | 1.57 | San Marino | 7 |
 | 1.57 | Latvia | 58 |
-| 1.57 | New Zealand | 191 |
+| 1.56 | New Zealand | 192 |
 | 1.56 | Andorra | 9 |
 | 1.55 | Denmark | 262 |
 | 1.53 | Greece | 58 |
@@ -82,20 +82,20 @@
 | 1.51 | South Africa | 125 |
 | 1.50 | Laos | 2 |
 | 1.50 | Montenegro | 8 |
-| 1.49 | Sweden | 444 |
+| 1.49 | Sweden | 445 |
 | 1.48 | Peru | 275 |
-| 1.45 | Australia | 640 |
+| 1.45 | Australia | 641 |
 | 1.43 | Vietnam | 84 |
 | 1.42 | Costa Rica | 36 |
-| 1.41 | Israel | 88 |
+| 1.40 | Israel | 89 |
 | 1.39 | Estonia | 76 |
 | 1.38 | Chinese Taipei | 179 |
 | 1.38 | Nigeria | 8 |
 | 1.36 | Bahrain | 11 |
 | 1.36 | Romania | 161 |
-| 1.36 | Ecuador | 78 |
 | 1.36 | Kuwait | 14 |
 | 1.36 | Paraguay | 45 |
+| 1.35 | Ecuador | 79 |
 | 1.35 | Republic of Korea | 141 |
 | 1.33 | Belize | 3 |
 | 1.33 | Ghana | 3 |
@@ -107,7 +107,7 @@
 | 1.27 | Uruguay | 67 |
 | 1.27 | Philippines | 452 |
 | 1.26 | Hong Kong, China | 34 |
-| 1.26 | Colombia | 589 |
+| 1.26 | Colombia | 591 |
 | 1.25 | Pakistan | 4 |
 | 1.25 | Chile | 179 |
 | 1.24 | Venezuela | 111 |
@@ -115,11 +115,11 @@
 | 1.23 | Panama | 35 |
 | 1.22 | United Arab Emirates | 23 |
 | 1.21 | Egypt | 14 |
-| 1.21 | Singapore | 127 |
+| 1.21 | Singapore | 128 |
 | 1.19 | Morocco | 16 |
 | 1.17 | Japan | 289 |
 | 1.17 | Tunisia | 24 |
-| 1.16 | United States | 4444 |
+| 1.16 | United States | 4445 |
 | 1.16 | Canada | 554 |
 | 1.15 | Armenia | 13 |
 | 1.15 | Azerbaijan | 59 |

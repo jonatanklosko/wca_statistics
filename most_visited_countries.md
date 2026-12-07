@@ -1,6 +1,6 @@
 ## Most visited countries
 
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Countries | Person |
 | ---: | :--- |
@@ -26,18 +26,18 @@
 | 31 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 30 | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) |
 | 29 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
-| 27 | [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01) |
+| 27 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
 | 27 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
 | 27 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
-| 27 | [Zoé de Moffarts](https://www.worldcubeassociation.org/persons/2010MOFF02) |
+| 27 | [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01) |
 | 27 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
+| 27 | [Zoé de Moffarts](https://www.worldcubeassociation.org/persons/2010MOFF02) |
 | 26 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
-| 26 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
 | 26 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
 | 26 | [Ivan Lew Yi Wen (刘义文)](https://www.worldcubeassociation.org/persons/2012WENI01) |
-| 25 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |
-| 25 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
 | 25 | [Feliks Zemdegs](https://www.worldcubeassociation.org/persons/2009ZEMD01) |
+| 25 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
+| 25 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |
 | 25 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 25 | [Leon Schmidtchen](https://www.worldcubeassociation.org/persons/2010SCHM01) |
 | 25 | [Roman Sokolovskyi](https://www.worldcubeassociation.org/persons/2021SOKO03) |
@@ -46,10 +46,10 @@
 | 24 | [Olivér Perge](https://www.worldcubeassociation.org/persons/2007PERG01) |
 | 24 | [Matteo Dummar](https://www.worldcubeassociation.org/persons/2017DUMM01) |
 | 24 | [Linus Buck](https://www.worldcubeassociation.org/persons/2016BUCK01) |
-| 23 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
-| 23 | [Yi-Fan Wu (吳亦凡)](https://www.worldcubeassociation.org/persons/2010WUIF01) |
-| 23 | [Yuxuan Huang (黄宇轩)](https://www.worldcubeassociation.org/persons/2015HUAN32) |
 | 23 | [Arkadiusz Abramowski](https://www.worldcubeassociation.org/persons/2014ABRA01) |
+| 23 | [Yuxuan Huang (黄宇轩)](https://www.worldcubeassociation.org/persons/2015HUAN32) |
+| 23 | [Yi-Fan Wu (吳亦凡)](https://www.worldcubeassociation.org/persons/2010WUIF01) |
+| 23 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 23 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 23 | [Simone Bentlage](https://www.worldcubeassociation.org/persons/2014OHLE01) |
 | 23 | [Nora Akkersdijk](https://www.worldcubeassociation.org/persons/2009CHRI03) |

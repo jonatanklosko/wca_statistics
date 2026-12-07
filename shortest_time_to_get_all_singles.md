@@ -1,7 +1,7 @@
 ## Shortest time to get all singles
 
 *Note: Only current official events are taken into account.*
-*Updated on  4 December 2026*
+*Updated on  7 December 2026*
 
 | Days | Person |
 | ---: | :--- |
@@ -239,7 +239,7 @@
 | 987 | [Adam Black](https://www.worldcubeassociation.org/persons/2022BLAC01) |
 | 994 | [Brandon Mikel](https://www.worldcubeassociation.org/persons/2011MIKE01) |
 | 994 | [Kazuhiko Kusano (草野一彦)](https://www.worldcubeassociation.org/persons/2023KUSA03) |
-| 995 | [Amy Smith](https://www.worldcubeassociation.org/persons/2019SMIT36) |
+| 995 | [AJ Smith](https://www.worldcubeassociation.org/persons/2019SMIT36) |
 | 1001 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) |
 | 1007 | [Walker Welch](https://www.worldcubeassociation.org/persons/2011WELC01) |
 | 1007 | [Joseph Burnett](https://www.worldcubeassociation.org/persons/2022BURN09) |

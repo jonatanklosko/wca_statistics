@@ -4,56 +4,56 @@
 
 | Competitions per year | Competitions | Years | Country |
 | ---: | ---: | ---: | :--- |
-| 183.87 | 4205 | 22.87 | United States |
+| 183.85 | 4205 | 22.87 | United States |
 | 41.95 | 789 | 18.81 | India |
-| 40.87 | 784 | 19.18 | China |
-| 39.11 | 743 | 19.00 | Brazil |
-| 36.90 | 573 | 15.53 | Colombia |
-| 34.54 | 582 | 16.85 | Australia |
+| 40.86 | 784 | 19.19 | China |
+| 39.10 | 743 | 19.00 | Brazil |
+| 36.89 | 573 | 15.53 | Colombia |
+| 34.53 | 582 | 16.85 | Australia |
 | 31.62 | 671 | 21.22 | Poland |
-| 24.47 | 540 | 22.06 | Spain |
+| 24.47 | 540 | 22.07 | Spain |
 | 22.71 | 529 | 23.29 | Canada |
 | 22.35 | 431 | 19.29 | Philippines |
 | 19.07 | 420 | 22.03 | Sweden |
 | 18.20 | 365 | 20.05 | United Kingdom |
-| 17.89 | 405 | 22.64 | France |
+| 17.88 | 405 | 22.64 | France |
 | 17.17 | 268 | 15.61 | Peru |
-| 16.31 | 188 | 11.52 | Bolivia |
-| 15.92 | 286 | 17.96 | Mexico |
-| 15.41 | 301 | 19.53 | Italy |
-| 15.29 | 264 | 17.27 | Indonesia |
-| 13.62 | 308 | 22.62 | Germany |
+| 16.31 | 188 | 11.53 | Bolivia |
+| 15.92 | 286 | 17.97 | Mexico |
+| 15.41 | 301 | 19.54 | Italy |
+| 15.28 | 264 | 17.27 | Indonesia |
+| 13.61 | 308 | 22.62 | Germany |
 | 13.27 | 248 | 18.69 | Denmark |
 | 13.08 | 280 | 21.41 | Japan |
 | 11.66 | 207 | 17.75 | Russia |
-| 10.68 | 193 | 18.08 | Switzerland |
+| 10.67 | 193 | 18.08 | Switzerland |
 | 10.47 | 182 | 17.39 | New Zealand |
 | 10.35 | 206 | 19.90 | Finland |
-| 10.28 | 140 | 13.61 | Turkey |
+| 10.28 | 140 | 13.62 | Turkey |
 | 10.21 | 159 | 15.57 | Ukraine |
-| 9.89 | 175 | 17.69 | Chile |
-| 9.73 | 183 | 18.80 | Norway |
+| 9.89 | 175 | 17.70 | Chile |
+| 9.73 | 183 | 18.81 | Norway |
 | 9.49 | 156 | 16.43 | Romania |
-| 9.38 | 121 | 12.90 | South Africa |
+| 9.38 | 121 | 12.91 | South Africa |
 | 8.90 | 141 | 15.84 | Argentina |
 | 8.64 | 176 | 20.38 | Chinese Taipei |
-| 8.51 | 78 | 9.16 | Kazakhstan |
-| 7.99 | 136 | 17.02 | Malaysia |
-| 7.89 | 104 | 13.19 | Venezuela |
+| 8.51 | 78 | 9.17 | Kazakhstan |
+| 7.99 | 136 | 17.03 | Malaysia |
+| 7.88 | 104 | 13.19 | Venezuela |
 | 7.74 | 76 | 9.82 | Ecuador |
 | 7.08 | 105 | 14.82 | Ireland |
 | 6.92 | 123 | 17.77 | Singapore |
-| 6.56 | 137 | 20.87 | Republic of Korea |
+| 6.56 | 137 | 20.88 | Republic of Korea |
 | 6.52 | 151 | 23.16 | Netherlands |
 | 6.20 | 111 | 17.91 | Thailand |
-| 5.59 | 115 | 20.59 | Belgium |
+| 5.58 | 115 | 20.59 | Belgium |
 | 5.35 | 65 | 12.16 | Uruguay |
 | 5.30 | 69 | 13.02 | Guatemala |
 | 5.30 | 108 | 20.38 | Czech Republic |
-| 5.13 | 83 | 16.19 | Israel |
-| 5.01 | 57 | 11.39 | Azerbaijan |
+| 5.12 | 83 | 16.20 | Israel |
+| 5.00 | 57 | 11.39 | Azerbaijan |
 | 4.69 | 62 | 13.21 | Mongolia |
-| 4.35 | 71 | 16.33 | Vietnam |
+| 4.35 | 71 | 16.34 | Vietnam |
 | 4.33 | 74 | 17.08 | Estonia |
 | 4.27 | 77 | 18.02 | Portugal |
 | 4.21 | 43 | 10.21 | Paraguay |
@@ -62,7 +62,7 @@
 | 3.70 | 66 | 17.85 | Slovakia |
 | 3.63 | 47 | 12.96 | Georgia |
 | 3.59 | 33 | 9.19 | Panama |
-| 3.57 | 33 | 9.24 | Costa Rica |
+| 3.57 | 33 | 9.25 | Costa Rica |
 | 3.54 | 28 | 7.90 | Kenya |
 | 3.43 | 57 | 16.62 | Greece |
 | 3.42 | 16 | 4.68 | Sri Lanka |
@@ -73,63 +73,63 @@
 | 2.90 | 39 | 13.44 | Lithuania |
 | 2.86 | 43 | 15.05 | Croatia |
 | 2.83 | 47 | 16.62 | Slovenia |
-| 2.78 | 25 | 8.99 | Honduras |
+| 2.78 | 25 | 9.00 | Honduras |
 | 2.75 | 42 | 15.27 | Iran |
-| 2.57 | 42 | 16.35 | Austria |
+| 2.57 | 42 | 16.36 | Austria |
 | 2.51 | 9 | 3.59 | Angola |
-| 2.39 | 31 | 13.00 | Dominican Republic |
-| 2.28 | 21 | 9.20 | Cyprus |
+| 2.38 | 31 | 13.00 | Dominican Republic |
+| 2.28 | 21 | 9.21 | Cyprus |
 | 2.20 | 24 | 10.89 | Nepal |
 | 2.06 | 30 | 14.57 | Serbia |
 | 2.04 | 30 | 14.69 | Jordan |
 | 2.01 | 24 | 11.96 | Tunisia |
 | 1.93 | 86 | 44.51 | Hungary |
-| 1.80 | 33 | 18.36 | Hong Kong, China |
+| 1.80 | 33 | 18.37 | Hong Kong, China |
 | 1.71 | 23 | 13.42 | Multiple Countries (Europe) |
 | 1.54 | 15 | 9.76 | Morocco |
 | 1.49 | 14 | 9.40 | Kuwait |
 | 1.47 | 11 | 7.46 | Egypt |
 | 1.47 | 13 | 8.84 | Armenia |
 | 1.45 | 13 | 8.95 | Kyrgyzstan |
-| 1.40 | 2 | 1.42 | Zambia |
+| 1.40 | 2 | 1.43 | Zambia |
 | 1.34 | 10 | 7.48 | Multiple Countries (World) |
-| 1.24 | 22 | 17.70 | United Arab Emirates |
-| 1.24 | 18 | 14.49 | Iceland |
-| 1.22 | 2 | 1.63 | Côte d'Ivoire |
-| 1.22 | 11 | 9.05 | Bahrain |
-| 1.21 | 9 | 7.42 | Palestine |
-| 1.06 | 2 | 1.88 | Barbados |
+| 1.24 | 22 | 17.71 | United Arab Emirates |
+| 1.24 | 18 | 14.50 | Iceland |
+| 1.22 | 2 | 1.64 | Côte d'Ivoire |
+| 1.21 | 11 | 9.05 | Bahrain |
+| 1.21 | 9 | 7.43 | Palestine |
 | 1.06 | 8 | 7.54 | Nigeria |
+| 1.06 | 2 | 1.89 | Barbados |
 | 1.00 | 2 | 2.00 | Multiple Countries (Oceania) |
 | 0.97 | 14 | 14.36 | Bosnia and Herzegovina |
 | 0.97 | 10 | 10.30 | Algeria |
 | 0.93 | 1 | 1.07 | Tonga |
 | 0.93 | 1 | 1.08 | Fiji |
-| 0.92 | 1 | 1.08 | Samoa |
+| 0.92 | 1 | 1.09 | Samoa |
 | 0.90 | 2 | 2.23 | Laos |
 | 0.84 | 8 | 9.51 | Montenegro |
 | 0.82 | 9 | 11.03 | Multiple Countries (Asia) |
-| 0.81 | 3 | 3.72 | Belize |
+| 0.81 | 3 | 3.73 | Belize |
 | 0.80 | 6 | 7.52 | Madagascar |
-| 0.74 | 6 | 8.05 | North Macedonia |
+| 0.74 | 6 | 8.06 | North Macedonia |
 | 0.73 | 9 | 12.27 | Andorra |
 | 0.67 | 6 | 8.92 | Mauritius |
-| 0.66 | 6 | 9.14 | Multiple Countries (Americas) |
+| 0.66 | 6 | 9.15 | Multiple Countries (Americas) |
 | 0.58 | 6 | 10.28 | San Marino |
 | 0.57 | 4 | 7.02 | Malta |
 | 0.54 | 1 | 1.85 | Uganda |
-| 0.50 | 4 | 8.07 | Luxembourg |
+| 0.50 | 4 | 8.08 | Luxembourg |
 | 0.46 | 4 | 8.65 | Albania |
 | 0.46 | 5 | 10.85 | Multiple Countries (South America) |
 | 0.44 | 5 | 11.37 | Moldova |
-| 0.42 | 3 | 7.09 | Cambodia |
+| 0.42 | 3 | 7.10 | Cambodia |
 | 0.41 | 3 | 7.25 | Multiple Countries (North America) |
 | 0.39 | 3 | 7.67 | Ghana |
 | 0.37 | 3 | 8.05 | Kosovo |
-| 0.36 | 3 | 8.31 | Tajikistan |
-| 0.36 | 3 | 8.32 | Pakistan |
+| 0.36 | 3 | 8.32 | Tajikistan |
+| 0.36 | 3 | 8.33 | Pakistan |
 | 0.34 | 3 | 8.90 | Liechtenstein |
-| 0.27 | 1 | 3.74 | Oman |
+| 0.27 | 1 | 3.75 | Oman |
 | 0.09 | 1 | 10.66 | Cuba |
 | 0.06 | 1 | 17.31 | Macau, China |
 

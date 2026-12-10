@@ -1,7 +1,7 @@
 ## Shortest time to get all singles and averages
 
 *Note: Only current official events are taken into account.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Days | Person |
 | ---: | :--- |
@@ -31,6 +31,7 @@
 | 1036 | [Max Siauw](https://www.worldcubeassociation.org/persons/2017SIAU02) |
 | 1043 | [Felix Williams](https://www.worldcubeassociation.org/persons/2023WILL26) |
 | 1085 | [Cale Schoon](https://www.worldcubeassociation.org/persons/2014SCHO02) |
+| 1093 | [Daniel Baeza](https://www.worldcubeassociation.org/persons/2023BAEZ06) |
 | 1127 | [Elias Lampert](https://www.worldcubeassociation.org/persons/2021LAMP01) |
 | 1153 | [Stanley Chapel](https://www.worldcubeassociation.org/persons/2016CHAP04) |
 | 1161 | [Eli Rogers](https://www.worldcubeassociation.org/persons/2022ROGE05) |
@@ -60,11 +61,13 @@
 | 1628 | [Sukant Koul](https://www.worldcubeassociation.org/persons/2014KOUL01) |
 | 1700 | [Kalin Doherty](https://www.worldcubeassociation.org/persons/2021DOHE02) |
 | 1700 | [Daniel Wang](https://www.worldcubeassociation.org/persons/2022WANG06) |
+| 1714 | [Gabriel Williams V](https://www.worldcubeassociation.org/persons/2022WILL06) |
 | 1715 | [Draco Tong](https://www.worldcubeassociation.org/persons/2020TONG02) |
 | 1715 | [Simon Praschl](https://www.worldcubeassociation.org/persons/2021PRAS02) |
 | 1729 | [Paweł Duraj](https://www.worldcubeassociation.org/persons/2016DURA09) |
 | 1764 | [Zhe Wang (王哲)](https://www.worldcubeassociation.org/persons/2019WANZ21) |
 | 1771 | [Hanns Hub](https://www.worldcubeassociation.org/persons/2013HUBH01) |
+| 1771 | [Adam Black](https://www.worldcubeassociation.org/persons/2022BLAC01) |
 | 1804 | [Jiachi Han (韩佳池)](https://www.worldcubeassociation.org/persons/2014HANJ02) |
 | 1856 | [Srećko Srečković](https://www.worldcubeassociation.org/persons/2021SREC01) |
 | 1868 | [Helmer Ewert](https://www.worldcubeassociation.org/persons/2015EWER01) |

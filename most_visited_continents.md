@@ -1,6 +1,6 @@
 ## Most visited continents
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Continents | Person |
 | ---: | :--- |
@@ -14,6 +14,7 @@
 | 6 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 6 | [Guido Dipietro](https://www.worldcubeassociation.org/persons/2013DIPI01) |
 | 6 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
+| 6 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 6 | [Linus Kunath](https://www.worldcubeassociation.org/persons/2017KUNA01) |
 | 6 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 5 | [Chris Hardwick](https://www.worldcubeassociation.org/persons/2003HARD01) |
@@ -58,7 +59,6 @@
 | 5 | [Gianfranco Huanqui](https://www.worldcubeassociation.org/persons/2013HUAN29) |
 | 5 | [Juan Pablo Huanqui](https://www.worldcubeassociation.org/persons/2013HUAN30) |
 | 5 | [Jack Cai](https://www.worldcubeassociation.org/persons/2014CAIJ02) |
-| 5 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 5 | [Eddy Deturche](https://www.worldcubeassociation.org/persons/2014DETU01) |
 | 5 | [Anthony Lafourcade](https://www.worldcubeassociation.org/persons/2014LAFO01) |
 | 5 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |

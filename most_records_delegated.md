@@ -1,7 +1,7 @@
 ## Most records delegated
 
 *Note: Counts World Records (WR), Continental Records (CR), and National Records (NR) achieved in competitions where the person was the official delegate.*
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Records | WR | CR | NR | Delegate |
 | ---: | ---: | ---: | ---: | :--- |
@@ -26,7 +26,7 @@
 | 721 | 12 | 58 | 651 | [Wang Junwen (王俊文)](https://www.worldcubeassociation.org/persons/2009JUNW01) |
 | 712 | 16 | 105 | 591 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) |
 | 699 | 2 | 12 | 685 | [Jernej Omulec](https://www.worldcubeassociation.org/persons/2010OMUL01) |
-| 686 | 8 | 54 | 624 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
+| 687 | 8 | 54 | 625 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
 | 675 | 14 | 17 | 644 | [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) |
 | 669 | 13 | 32 | 624 | [Henrik Buus Aagaard](https://www.worldcubeassociation.org/persons/2006BUUS01) |
 | 665 | 45 | 108 | 512 | [Fangyuan Chang (常方圆)](https://www.worldcubeassociation.org/persons/2009CHAN04) |
@@ -37,14 +37,14 @@
 | 629 | 0 | 0 | 629 | [Mihai Căpăţinescu](https://www.worldcubeassociation.org/persons/2012CAPA01) |
 | 624 | 8 | 80 | 536 | [Alex Asbery](https://www.worldcubeassociation.org/persons/2013ASBE01) |
 | 620 | 11 | 36 | 573 | [Leow Yi Jun (廖艺畯)](https://www.worldcubeassociation.org/persons/2010JUNL02) |
-| 586 | 3 | 38 | 545 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 591 | 3 | 38 | 550 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 585 | 15 | 33 | 537 | [Sarah Strong](https://www.worldcubeassociation.org/persons/2007STRO01) |
 | 585 | 7 | 15 | 563 | [Ilya Tsiareshka](https://www.worldcubeassociation.org/persons/2012TERE01) |
 | 577 | 16 | 86 | 475 | [Edward Hollingdale](https://www.worldcubeassociation.org/persons/2011HOLL04) |
 | 571 | 9 | 159 | 403 | [Dave Campbell](https://www.worldcubeassociation.org/persons/2005CAMP01) |
 | 569 | 2 | 44 | 523 | [Mary Hennessy](https://www.worldcubeassociation.org/persons/2015HENN02) |
 | 562 | 3 | 26 | 533 | [Tanai Chaikraveephand (ธนัย ชัยกระวีพันธ์)](https://www.worldcubeassociation.org/persons/2009CHAI01) |
-| 558 | 5 | 11 | 542 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
+| 561 | 5 | 11 | 545 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
 | 552 | 3 | 17 | 532 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 546 | 3 | 10 | 533 | [Joel Hernández](https://www.worldcubeassociation.org/persons/2007HERN02) |
 | 544 | 4 | 34 | 506 | [Anton Piau](https://www.worldcubeassociation.org/persons/2008PIAU01) |
@@ -94,7 +94,7 @@
 | 385 | 27 | 64 | 294 | [Chris Krueger](https://www.worldcubeassociation.org/persons/2006KRUE01) |
 | 378 | 7 | 19 | 352 | [Abdullah Gulab](https://www.worldcubeassociation.org/persons/2014GULA02) |
 | 375 | 4 | 15 | 356 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
-| 370 | 2 | 10 | 358 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
+| 373 | 2 | 10 | 361 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
 | 370 | 9 | 23 | 338 | [Jean-Louis Mathieu](https://www.worldcubeassociation.org/persons/2006MATH01) |
 | 361 | 0 | 2 | 359 | [Areli Rubí Gordillo Martínez](https://www.worldcubeassociation.org/persons/2014MART08) |
 | 358 | 4 | 12 | 342 | [Rodrigo Ugarte](https://www.worldcubeassociation.org/persons/2015UGAR01) |

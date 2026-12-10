@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -8,20 +8,20 @@
 | 222 | [Maria Oey](https://www.worldcubeassociation.org/persons/2007OEYM01) |
 | 203 | [Glen Goh Wee Zhuan (吴洧全)](https://www.worldcubeassociation.org/persons/2015ZHUA01) |
 | 191 | [Ioannis Papadopoulos](https://www.worldcubeassociation.org/persons/2013PAPA01) |
+| 164 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |
+| 163 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
 | 162 | [István Kocza](https://www.worldcubeassociation.org/persons/2005KOCZ01) |
 | 162 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
 | 161 | [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) |
-| 161 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |
-| 161 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
-| 158 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
+| 159 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 152 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) |
 | 151 | [Nevins Chan Pak Hoong (陈百鸿)](https://www.worldcubeassociation.org/persons/2010CHAN20) |
 | 150 | [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01) |
-| 145 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
+| 146 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
 | 144 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 143 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 140 | [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) |
-| 137 | [Anto Kam (甘浩東)](https://www.worldcubeassociation.org/persons/2017TUNG13) |
+| 138 | [Anto Kam (甘浩東)](https://www.worldcubeassociation.org/persons/2017TUNG13) |
 | 137 | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) |
 | 137 | [Anyu Zhang (张安宇)](https://www.worldcubeassociation.org/persons/2012ZHAN08) |
 | 136 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
@@ -41,28 +41,28 @@
 | 109 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 107 | [Arnaud van Galen](https://www.worldcubeassociation.org/persons/2006GALE01) |
 | 106 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
+| 105 | [Lucas Garron](https://www.worldcubeassociation.org/persons/2006GARR01) |
+| 105 | [Zhedong Wang (王哲栋)](https://www.worldcubeassociation.org/persons/2015WANG83) |
 | 105 | [Ilya Tsiareshka](https://www.worldcubeassociation.org/persons/2012TERE01) |
-| 104 | [Lucas Garron](https://www.worldcubeassociation.org/persons/2006GARR01) |
-| 104 | [Zhedong Wang (王哲栋)](https://www.worldcubeassociation.org/persons/2015WANG83) |
 | 103 | [Olivér Perge](https://www.worldcubeassociation.org/persons/2007PERG01) |
 | 101 | [Andrey Che](https://www.worldcubeassociation.org/persons/2015CHEA01) |
 | 101 | [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) |
 | 101 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |
 | 100 | [Max Kwok U Sam (郭愉琛)](https://www.worldcubeassociation.org/persons/2018SAMK01) |
 | 99 | [Thomas Mæhle Schmidt](https://www.worldcubeassociation.org/persons/2013SCHM02) |
+| 99 | [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) |
 | 99 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) |
 | 98 | [Andrea Javier](https://www.worldcubeassociation.org/persons/2010JAVI01) |
-| 98 | [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) |
 | 98 | [Yi-Fan Wu (吳亦凡)](https://www.worldcubeassociation.org/persons/2010WUIF01) |
 | 98 | [Zoé de Moffarts](https://www.worldcubeassociation.org/persons/2010MOFF02) |
-| 96 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
+| 97 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
 | 94 | [Igor Tarasov](https://www.worldcubeassociation.org/persons/2016TARA04) |
 | 91 | [Firstian Fushada (符逢城)](https://www.worldcubeassociation.org/persons/2015FUSH01) |
 | 91 | [Yuyang Zhen (甄禹扬)](https://www.worldcubeassociation.org/persons/2013ZHEN11) |
+| 91 | [Bowen Deng (邓博文)](https://www.worldcubeassociation.org/persons/2009DENG01) |
+| 91 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) |
+| 90 | [Peter Hugosson-Miller](https://www.worldcubeassociation.org/persons/2021HUGO01) |
 | 90 | [Lars Vandenbergh](https://www.worldcubeassociation.org/persons/2003VAND01) |
-| 90 | [Bowen Deng (邓博文)](https://www.worldcubeassociation.org/persons/2009DENG01) |
-| 90 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) |
-| 89 | [Peter Hugosson-Miller](https://www.worldcubeassociation.org/persons/2021HUGO01) |
 | 89 | [Saransh Grover](https://www.worldcubeassociation.org/persons/2014GROV01) |
 | 89 | [Matteo Dummar](https://www.worldcubeassociation.org/persons/2017DUMM01) |
 | 88 | [Mohamed Ben Driss Chokri](https://www.worldcubeassociation.org/persons/2015CHOK01) |
@@ -76,27 +76,27 @@
 | 80 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 79 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) |
 | 78 | [Emile Compion](https://www.worldcubeassociation.org/persons/2007COMP01) |
+| 78 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
 | 78 | [Dorian Chan](https://www.worldcubeassociation.org/persons/2023DORI01) |
 | 77 | [Ivan Li Ka Leong (李嘉亮)](https://www.worldcubeassociation.org/persons/2015LEON02) |
-| 77 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
-| 76 | [Muhtasim Al-Farabi](https://www.worldcubeassociation.org/persons/2017FARA06) |
 | 76 | [Amey Gaba](https://www.worldcubeassociation.org/persons/2016GABA02) |
 | 76 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) |
 | 76 | [Ming Zheng (郑鸣)](https://www.worldcubeassociation.org/persons/2009ZHEN11) |
 | 76 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
 | 76 | [Samuel Simko](https://www.worldcubeassociation.org/persons/2016SIMK01) |
-| 76 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |
 | 76 | [Burno Chak Kwan Li (李澤堃)](https://www.worldcubeassociation.org/persons/2017KWAN05) |
+| 76 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |
+| 76 | [Muhtasim Al-Farabi](https://www.worldcubeassociation.org/persons/2017FARA06) |
 | 75 | [Sebastiano Tronto](https://www.worldcubeassociation.org/persons/2011TRON02) |
-| 74 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) |
-| 74 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
+| 74 | [DaYeong Kim (김다영)](https://www.worldcubeassociation.org/persons/2016KIMD05) |
 | 74 | [Kevin Matthews](https://www.worldcubeassociation.org/persons/2010MATT02) |
+| 74 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
+| 74 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) |
+| 73 | [Abdel Issa (عبدالرحمن عيسى)](https://www.worldcubeassociation.org/persons/2019ISSA04) |
 | 73 | [Mok Man Kit (莫文傑)](https://www.worldcubeassociation.org/persons/2009KITM01) |
-| 73 | [DaYeong Kim (김다영)](https://www.worldcubeassociation.org/persons/2016KIMD05) |
-| 73 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
-| 73 | [Pablo Nicolás Oshiro Mondoñedo](https://www.worldcubeassociation.org/persons/2010MOND01) |
 | 73 | [Sanio Kasumovic](https://www.worldcubeassociation.org/persons/2009KASU01) |
-| 72 | [Abdel Issa (عبدالرحمن عيسى)](https://www.worldcubeassociation.org/persons/2019ISSA04) |
+| 73 | [Pablo Nicolás Oshiro Mondoñedo](https://www.worldcubeassociation.org/persons/2010MOND01) |
+| 73 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 72 | [Young He (何嘉炀)](https://www.worldcubeassociation.org/persons/2014HEYO01) |
 | 72 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
 | 72 | [Simone Bentlage](https://www.worldcubeassociation.org/persons/2014OHLE01) |

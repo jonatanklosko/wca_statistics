@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on  7 December 2026*
+*Updated on 10 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -144,6 +144,7 @@
 | 7 | [BLD Astana Summer 2026](https://www.worldcubeassociation.org/competitions/BLDAstanaSummer2026) |
 | 7 | [BLD Rīgas līga I 2026](https://www.worldcubeassociation.org/competitions/BLDRigasligaI2026) |
 | 7 | [Bolivia Nationals FMC 2024](https://www.worldcubeassociation.org/competitions/BoliviaNationalsFMC2024) |
+| 7 | [Championnat QC Silencieux 2026](https://www.worldcubeassociation.org/competitions/ChampionnatQCSilencieux2026) |
 | 7 | [Dutch Open 2003](https://www.worldcubeassociation.org/competitions/DutchOpen2003) |
 | 7 | [Fantabulous MI Competition 2015](https://www.worldcubeassociation.org/competitions/FantabulousMichigan2015) |
 | 7 | [Fewest Moves Bogotá VIII 2025](https://www.worldcubeassociation.org/competitions/FewestMovesBogotaVIII2025) |
@@ -496,6 +497,7 @@
 | 10 | [MIT FMC 2014](https://www.worldcubeassociation.org/competitions/MITFMC2014) |
 | 10 | [Mombasa Twist & Turn 2026](https://www.worldcubeassociation.org/competitions/MombasaTwistTurn2026) |
 | 10 | [Nada Que Ver BGA III 2026](https://www.worldcubeassociation.org/competitions/NadaQueVerBGAIII2026) |
+| 10 | [Na'Guara Metropolis Lara 2026](https://www.worldcubeassociation.org/competitions/NaGuaraMetropolisLara2026) |
 | 10 | [Nānākuli Liʻi ʻOkakopa A 2026](https://www.worldcubeassociation.org/competitions/NanakuliLiiOkakopaA2026) |
 | 10 | [New England FMC Warmup 2023](https://www.worldcubeassociation.org/competitions/NewEnglandFMCWarmup2023) |
 | 10 | [North Idaho Big Cubes 2026](https://www.worldcubeassociation.org/competitions/NorthIdahoBigCubes2026) |

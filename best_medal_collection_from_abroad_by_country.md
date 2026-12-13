@@ -1,35 +1,35 @@
 ## Best medal collection from abroad by country
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | Country | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
-| United States | **1705** | 1343 | 1147 | 4195 |
+| United States | **1705** | 1343 | 1148 | 4196 |
 | Hungary | **1607** | 1380 | 1176 | 4163 |
 | Russia | **1549** | 829 | 593 | 2971 |
-| Germany | **1532** | 1447 | 1408 | 4387 |
-| China | **1294** | 1217 | 1061 | 3572 |
+| Germany | **1534** | 1448 | 1409 | 4391 |
+| China | **1295** | 1218 | 1063 | 3576 |
 | France | **1197** | 1070 | 922 | 3189 |
 | Netherlands | **1096** | 903 | 790 | 2789 |
-| Poland | **985** | 665 | 540 | 2190 |
-| Hong Kong, China | **595** | 557 | 468 | 1620 |
+| Poland | **988** | 667 | 540 | 2195 |
+| Hong Kong, China | **598** | 559 | 468 | 1625 |
 | Canada | **590** | 589 | 626 | 1805 |
 | Switzerland | **564** | 579 | 461 | 1604 |
 | United Kingdom | **530** | 576 | 541 | 1647 |
 | Malaysia | **529** | 572 | 538 | 1639 |
-| India | **524** | 526 | 493 | 1543 |
+| India | **525** | 526 | 494 | 1545 |
 | Italy | **508** | 510 | 517 | 1535 |
 | Republic of Korea | **488** | 402 | 363 | 1253 |
-| Ukraine | **450** | 454 | 465 | 1369 |
+| Ukraine | **450** | 454 | 466 | 1370 |
 | Denmark | **414** | 362 | 307 | 1083 |
 | Sweden | **394** | 436 | 423 | 1253 |
 | Finland | **336** | 278 | 251 | 865 |
 | Indonesia | **327** | 309 | 227 | 863 |
 | Australia | **321** | 215 | 154 | 690 |
 | Argentina | **312** | 220 | 196 | 728 |
-| Singapore | **302** | 265 | 274 | 841 |
-| Chinese Taipei | **291** | 278 | 271 | 840 |
+| Singapore | **304** | 269 | 279 | 852 |
+| Chinese Taipei | **292** | 281 | 272 | 845 |
 | Spain | **281** | 269 | 278 | 828 |
 | Japan | **279** | 227 | 211 | 717 |
 | Romania | **279** | 208 | 172 | 659 |
@@ -46,11 +46,11 @@
 | Norway | **144** | 166 | 157 | 467 |
 | Greece | **142** | 175 | 142 | 459 |
 | Slovakia | **125** | 174 | 187 | 486 |
-| Venezuela | **124** | 169 | 159 | 452 |
+| Venezuela | **125** | 169 | 160 | 454 |
 | Philippines | **116** | 144 | 135 | 395 |
 | Belarus | **115** | 86 | 100 | 301 |
 | Brazil | **111** | 125 | 103 | 339 |
-| Thailand | **110** | 123 | 77 | 310 |
+| Thailand | **111** | 124 | 77 | 312 |
 | New Zealand | **108** | 110 | 114 | 332 |
 | Vietnam | **103** | 117 | 107 | 327 |
 | Guatemala | **101** | 60 | 57 | 218 |

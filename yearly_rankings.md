@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -107,14 +107,14 @@
 | [Henry Lichner](https://www.worldcubeassociation.org/persons/2018LICH05) | **31.98** | United States | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 39.35, 31.98, 44.37, 39.41, 39.52 |
 | [Danny Morgan](https://www.worldcubeassociation.org/persons/2019MORG10) | **33.50** | United Kingdom | [Leicestershire Autumn 2026](https://www.worldcubeassociation.org/competitions/LeicestershireAutumn2026) | 42.52, 33.50, 52.92, 40.92, 40.83 |
 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | **33.82** | Malaysia | [MYHM UoSM Final Cube Open 2026](https://www.worldcubeassociation.org/competitions/MYHMUoSMFinalCubeOpen2026) | 37.69, 43.25, 33.82, 47.08, 46.60 |
-| [Andrew Feng](https://www.worldcubeassociation.org/persons/2020FENG02) | **34.53** | New Zealand | [Dualling in Milford 2026](https://www.worldcubeassociation.org/competitions/DuallinginMilford2026) | 48.51, 45.56, 34.53, 36.02, 41.29 |
+| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **34.37** | Singapore | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 40.67, 36.71, 34.37, 42.97, 46.28 |
 
 ### 5x5x5 Cube - Average
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **33.19** | Russia | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026) | 35.42, 31.87, 37.15, 30.90, 32.28 |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **33.73** | Poland | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026) | 33.43, 29.49, 33.21, 34.56, 35.52 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **33.69** | Poland | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 34.04, 33.51, 32.97, 33.96, 33.60 |
 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | **34.65** | United States | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 31.74, 37.61, 34.70, 37.03, 32.22 |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **34.76** | Vietnam | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 31.95, 33.48, 41.16, 35.32, 35.49 |
 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **36.31** | Republic of Korea | [Paradise Park Bangkok NxNxN 2026](https://www.worldcubeassociation.org/competitions/ParadiseParkBangkokNxNxN2026) | 36.04, 36.35, 33.99, 36.55, 40.76 |
@@ -128,8 +128,8 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **56.61** | Poland | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 1:08.75, 56.61, 1:11.54 |
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **59.51** | Russia | [Paradise Place Open 2026](https://www.worldcubeassociation.org/competitions/ParadisePlaceOpen2026) | 59.51, 1:04.77, 1:12.94 |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **59.84** | Poland | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 59.84, 1:12.57, 1:05.68 |
 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **1:00.08** | Republic of Korea | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 1:14.26, 1:08.08, 1:00.08 |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **1:00.77** | Vietnam | [Lakewood Spring 2026](https://www.worldcubeassociation.org/competitions/LakewoodSpring2026) | 1:10.74, 1:00.77, 1:15.22 |
 | [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **1:01.23** | Singapore | [Singapore Poly SS 2026](https://www.worldcubeassociation.org/competitions/SingaporePolySS2026) | 1:01.23, 1:12.53, 1:12.18 |
@@ -145,7 +145,7 @@
 | :--- | ---: | :--- | :--- | :--- |
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **1:01.76** | Russia | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 1:02.64, 1:01.63, 1:01.00 |
 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | **1:04.94** | Malaysia | [UniKL MIAT Cube Open 2026](https://www.worldcubeassociation.org/competitions/UniKLMIATCubeOpen2026) | 1:08.11, 1:03.68, 1:03.04 |
-| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1:05.78** | Poland | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 1:03.93, 1:05.72, 1:07.70 |
+| [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1:05.63** | Poland | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 1:08.75, 56.61, 1:11.54 |
 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | **1:06.45** | United States | [Sendero Tijuana 2026](https://www.worldcubeassociation.org/competitions/SenderoTijuana2026) | 1:07.86, 1:04.52, 1:06.98 |
 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | **1:06.78** | China | [Start of Summer Beijing 2026](https://www.worldcubeassociation.org/competitions/StartofSummerBeijing2026) | 1:06.28, 1:12.27, 1:01.79 |
 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **1:06.89** | Republic of Korea | [Katano Spring 2026](https://www.worldcubeassociation.org/competitions/KatanoSpring2026) | 1:07.51, 1:09.36, 1:03.81 |

@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | Finals | Person |
 | ---: | :--- |
@@ -17,7 +17,7 @@
 | 1879 | [Walker Welch](https://www.worldcubeassociation.org/persons/2011WELC01) |
 | 1879 | [Martin Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA02) |
 | 1869 | [Eduard Esteban García Domínguez](https://www.worldcubeassociation.org/persons/2011EDUA01) |
-| 1856 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |
+| 1862 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |
 | 1788 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 1731 | [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) |
 | 1726 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) |
@@ -75,10 +75,10 @@
 | 1105 | [Billie Hammill](https://www.worldcubeassociation.org/persons/2015HAMM01) |
 | 1098 | [Arnaud van Galen](https://www.worldcubeassociation.org/persons/2006GALE01) |
 | 1096 | [Anthony Lafourcade](https://www.worldcubeassociation.org/persons/2014LAFO01) |
+| 1094 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 1093 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) |
 | 1082 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
 | 1080 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) |
-| 1078 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 1076 | [Blake Thompson](https://www.worldcubeassociation.org/persons/2010THOM03) |
 | 1071 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) |
 | 1062 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) |
@@ -92,8 +92,8 @@
 | 1041 | [Wilhelm Kilders](https://www.worldcubeassociation.org/persons/2010KILD02) |
 | 1038 | [Jules Desjardin](https://www.worldcubeassociation.org/persons/2010DESJ01) |
 | 1032 | [Szabolcs Szántai](https://www.worldcubeassociation.org/persons/2016SZAN01) |
-| 1025 | [Max Siauw](https://www.worldcubeassociation.org/persons/2017SIAU02) |
 | 1025 | [Fabio Schwandt](https://www.worldcubeassociation.org/persons/2014SCHW02) |
+| 1025 | [Max Siauw](https://www.worldcubeassociation.org/persons/2017SIAU02) |
 | 1022 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) |
 | 1016 | [James Molloy](https://www.worldcubeassociation.org/persons/2011MOLL01) |
 | 1011 | [Firstian Fushada (符逢城)](https://www.worldcubeassociation.org/persons/2015FUSH01) |

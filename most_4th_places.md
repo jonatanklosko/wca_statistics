@@ -1,12 +1,12 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
-| 295 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 295 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) |
+| 295 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 290 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 264 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
 | 222 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
@@ -36,8 +36,8 @@
 | 147 | [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) |
 | 146 | [Callum Hales-Jepp](https://www.worldcubeassociation.org/persons/2012HALE01) |
 | 144 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 138 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 137 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) |
-| 137 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 136 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
 | 136 | [Lucas Déglise](https://www.worldcubeassociation.org/persons/2015DEGL01) |
 | 135 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
@@ -75,13 +75,13 @@
 | 107 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) |
 | 107 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
 | 106 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) |
+| 105 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 105 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
-| 105 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 105 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
+| 105 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 104 | [Lev Golub (Лев Голуб)](https://www.worldcubeassociation.org/persons/2014HOLU01) |
-| 104 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
-| 104 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) |
 | 104 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
+| 104 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) |
 | 103 | [Joshua Feran](https://www.worldcubeassociation.org/persons/2011FERA01) |
 | 103 | [Erland Flodman](https://www.worldcubeassociation.org/persons/2023FLOD01) |
 | 103 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) |
@@ -91,13 +91,13 @@
 | 101 | [Raymond Goslow](https://www.worldcubeassociation.org/persons/2014GOSL01) |
 | 101 | [Mason Langenderfer](https://www.worldcubeassociation.org/persons/2013LANG03) |
 | 101 | [Ludwig Ivarsson](https://www.worldcubeassociation.org/persons/2022IVAR01) |
-| 100 | [Samuel Eklund-Hanna](https://www.worldcubeassociation.org/persons/2019EKLU01) |
 | 100 | [Asia Konvittayayotin (เอเชีย กรวิทยโยธิน)](https://www.worldcubeassociation.org/persons/2009KONV01) |
+| 100 | [Samuel Eklund-Hanna](https://www.worldcubeassociation.org/persons/2019EKLU01) |
 | 99 | [Federico da Fonseca](https://www.worldcubeassociation.org/persons/2015FONS02) |
-| 99 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
-| 99 | [José David Castiblanco Marin](https://www.worldcubeassociation.org/persons/2012MARI04) |
-| 99 | [Shivam Bansal](https://www.worldcubeassociation.org/persons/2011BANS02) |
 | 99 | [Kevin Gerhardt](https://www.worldcubeassociation.org/persons/2013GERH01) |
+| 99 | [Shivam Bansal](https://www.worldcubeassociation.org/persons/2011BANS02) |
+| 99 | [José David Castiblanco Marin](https://www.worldcubeassociation.org/persons/2012MARI04) |
+| 99 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 98 | [Jared Stinson](https://www.worldcubeassociation.org/persons/2014STIN01) |
 | 98 | [Benjamin Gottschalk](https://www.worldcubeassociation.org/persons/2016GOTT01) |
 | 97 | [Stanley Chapel](https://www.worldcubeassociation.org/persons/2016CHAP04) |

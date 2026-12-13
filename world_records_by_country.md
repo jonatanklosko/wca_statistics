@@ -1,12 +1,12 @@
 ## World records count by country
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | WRs | Country |
 | ---: | :--- |
 | 393 | United States |
 | 136 | Australia |
-| 131 | Poland |
+| 132 | Poland |
 | 129 | China |
 | 73 | Japan |
 | 61 | Netherlands |

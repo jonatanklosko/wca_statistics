@@ -1,24 +1,24 @@
 ## Competition days count by region
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19270 |
+| 1.45 | World | 19295 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6262 |
+| 1.71 | Europe | 6266 |
 | 1.48 | Oceania | 838 |
-| 1.45 | South America | 2455 |
-| 1.40 | Asia | 3886 |
+| 1.45 | South America | 2459 |
+| 1.40 | Asia | 3891 |
 | 1.31 | Africa | 271 |
-| 1.21 | North America | 5558 |
+| 1.21 | North America | 5570 |
 
 ### Countries
 
@@ -33,7 +33,7 @@
 | 1.92 | Kyrgyzstan | 13 |
 | 1.92 | Russia | 220 |
 | 1.91 | Turkey | 141 |
-| 1.91 | France | 426 |
+| 1.91 | France | 427 |
 | 1.89 | Palestine | 9 |
 | 1.84 | Serbia | 32 |
 | 1.84 | Kazakhstan | 88 |
@@ -49,18 +49,18 @@
 | 1.78 | United Kingdom | 398 |
 | 1.78 | Mexico | 297 |
 | 1.78 | Slovakia | 67 |
-| 1.77 | Switzerland | 207 |
+| 1.76 | Sri Lanka | 17 |
+| 1.76 | Switzerland | 208 |
 | 1.76 | Croatia | 46 |
 | 1.75 | Czech Republic | 120 |
 | 1.75 | Ireland | 112 |
-| 1.75 | Sri Lanka | 16 |
 | 1.74 | Ukraine | 164 |
 | 1.74 | Guatemala | 74 |
-| 1.70 | Poland | 693 |
+| 1.70 | Poland | 694 |
 | 1.67 | Madagascar | 6 |
 | 1.65 | Argentina | 146 |
 | 1.65 | Italy | 308 |
-| 1.64 | Brazil | 766 |
+| 1.64 | Brazil | 769 |
 | 1.63 | Belgium | 117 |
 | 1.62 | Dominican Republic | 32 |
 | 1.62 | Hungary | 90 |
@@ -96,30 +96,30 @@
 | 1.36 | Kuwait | 14 |
 | 1.36 | Paraguay | 45 |
 | 1.35 | Ecuador | 79 |
-| 1.35 | Republic of Korea | 141 |
+| 1.35 | Republic of Korea | 142 |
 | 1.33 | Belize | 3 |
 | 1.33 | Ghana | 3 |
 | 1.33 | Tajikistan | 3 |
 | 1.30 | Bangladesh | 33 |
 | 1.30 | Jordan | 30 |
-| 1.28 | Portugal | 80 |
 | 1.27 | El Salvador | 44 |
+| 1.27 | Portugal | 81 |
 | 1.27 | Uruguay | 67 |
 | 1.26 | Hong Kong, China | 34 |
-| 1.26 | Philippines | 454 |
-| 1.26 | Colombia | 592 |
+| 1.26 | Philippines | 455 |
+| 1.26 | Colombia | 593 |
 | 1.25 | Pakistan | 4 |
 | 1.25 | Chile | 179 |
 | 1.24 | Venezuela | 111 |
-| 1.23 | China | 808 |
+| 1.23 | China | 809 |
 | 1.23 | Panama | 35 |
 | 1.22 | United Arab Emirates | 23 |
 | 1.21 | Egypt | 14 |
 | 1.21 | Singapore | 128 |
 | 1.19 | Morocco | 16 |
-| 1.17 | Japan | 289 |
+| 1.17 | Japan | 290 |
 | 1.17 | Tunisia | 24 |
-| 1.16 | United States | 4449 |
+| 1.16 | United States | 4461 |
 | 1.16 | Canada | 555 |
 | 1.15 | Armenia | 13 |
 | 1.15 | Azerbaijan | 60 |

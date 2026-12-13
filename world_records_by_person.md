@@ -1,6 +1,6 @@
 ## World records count by person
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | WRs | Person |
 | ---: | :--- |
@@ -15,10 +15,10 @@
 | 20 | [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) |
 | 18 | [Sebastian Weyer](https://www.worldcubeassociation.org/persons/2010WEYE02) |
 | 17 | [Mátyás Kuti](https://www.worldcubeassociation.org/persons/2006KUTI01) |
+| 17 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 16 | [Chris Hardwick](https://www.worldcubeassociation.org/persons/2003HARD01) |
 | 16 | [Dan Cohen](https://www.worldcubeassociation.org/persons/2007COHE01) |
 | 16 | [Tommy Cherry](https://www.worldcubeassociation.org/persons/2015CHER07) |
-| 16 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 15 | [Juan Pablo Huanqui](https://www.worldcubeassociation.org/persons/2013HUAN30) |
 | 15 | [Marcell Endrey](https://www.worldcubeassociation.org/persons/2007ENDR01) |
 | 15 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) |

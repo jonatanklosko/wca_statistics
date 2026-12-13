@@ -1,6 +1,6 @@
 ## Most visited countries
 
-*Updated on 10 December 2026*
+*Updated on 13 December 2026*
 
 | Countries | Person |
 | ---: | :--- |
@@ -28,13 +28,13 @@
 | 29 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
 | 28 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
 | 27 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
+| 27 | [Ivan Lew Yi Wen (刘义文)](https://www.worldcubeassociation.org/persons/2012WENI01) |
 | 27 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
-| 27 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
-| 27 | [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01) |
 | 27 | [Zoé de Moffarts](https://www.worldcubeassociation.org/persons/2010MOFF02) |
+| 27 | [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01) |
+| 27 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
 | 26 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
 | 26 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
-| 26 | [Ivan Lew Yi Wen (刘义文)](https://www.worldcubeassociation.org/persons/2012WENI01) |
 | 26 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
 | 25 | [Feliks Zemdegs](https://www.worldcubeassociation.org/persons/2009ZEMD01) |
 | 25 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |

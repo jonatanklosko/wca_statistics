@@ -1,7 +1,7 @@
 ## Shortest time to get all singles and averages
 
 *Note: Only current official events are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Days | Person |
 | ---: | :--- |
@@ -169,6 +169,7 @@
 | 4193 | [Shivam Bansal](https://www.worldcubeassociation.org/persons/2011BANS02) |
 | 4369 | [Luis Sinhue Medina Salas](https://www.worldcubeassociation.org/persons/2014SALA15) |
 | 4410 | [Gabriele Bacchieri](https://www.worldcubeassociation.org/persons/2014BACC01) |
+| 4438 | [Jason Hammerman](https://www.worldcubeassociation.org/persons/2014HAMM01) |
 | 4466 | [Shiori Yanai](https://www.worldcubeassociation.org/persons/2013SATO01) |
 | 4569 | [Marlon de V. Marques](https://www.worldcubeassociation.org/persons/2014MARQ02) |
 | 4578 | [Taku Yanai (矢内拓)](https://www.worldcubeassociation.org/persons/2012YANA01) |

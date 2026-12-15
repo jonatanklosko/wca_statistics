@@ -1,24 +1,24 @@
 ## Competition days count by region
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19295 |
+| 1.45 | World | 19309 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6266 |
+| 1.71 | Europe | 6271 |
 | 1.48 | Oceania | 838 |
 | 1.45 | South America | 2459 |
-| 1.40 | Asia | 3891 |
+| 1.40 | Asia | 3893 |
 | 1.31 | Africa | 271 |
-| 1.21 | North America | 5570 |
+| 1.21 | North America | 5577 |
 
 ### Countries
 
@@ -35,12 +35,12 @@
 | 1.91 | Turkey | 141 |
 | 1.91 | France | 427 |
 | 1.89 | Palestine | 9 |
-| 1.84 | Serbia | 32 |
+| 1.85 | Serbia | 33 |
 | 1.84 | Kazakhstan | 88 |
 | 1.83 | Thailand | 114 |
 | 1.83 | Spain | 559 |
 | 1.83 | Finland | 214 |
-| 1.82 | Slovenia | 49 |
+| 1.82 | Slovenia | 50 |
 | 1.81 | Austria | 43 |
 | 1.81 | Norway | 195 |
 | 1.80 | Bosnia and Herzegovina | 15 |
@@ -54,7 +54,7 @@
 | 1.76 | Croatia | 46 |
 | 1.75 | Czech Republic | 120 |
 | 1.75 | Ireland | 112 |
-| 1.74 | Ukraine | 164 |
+| 1.75 | Ukraine | 165 |
 | 1.74 | Guatemala | 74 |
 | 1.70 | Poland | 694 |
 | 1.67 | Madagascar | 6 |
@@ -63,8 +63,8 @@
 | 1.64 | Brazil | 769 |
 | 1.63 | Belgium | 117 |
 | 1.62 | Dominican Republic | 32 |
-| 1.62 | Hungary | 90 |
 | 1.61 | Indonesia | 267 |
+| 1.61 | Hungary | 92 |
 | 1.60 | Iran | 43 |
 | 1.59 | Netherlands | 158 |
 | 1.59 | Bulgaria | 32 |
@@ -76,7 +76,7 @@
 | 1.56 | Andorra | 9 |
 | 1.55 | Denmark | 263 |
 | 1.53 | Greece | 58 |
-| 1.53 | India | 821 |
+| 1.53 | India | 822 |
 | 1.52 | Bolivia | 195 |
 | 1.52 | Malaysia | 144 |
 | 1.52 | South Africa | 126 |
@@ -117,10 +117,10 @@
 | 1.21 | Egypt | 14 |
 | 1.21 | Singapore | 128 |
 | 1.19 | Morocco | 16 |
-| 1.17 | Japan | 290 |
+| 1.17 | Japan | 291 |
 | 1.17 | Tunisia | 24 |
-| 1.16 | United States | 4461 |
-| 1.16 | Canada | 555 |
+| 1.16 | United States | 4466 |
+| 1.16 | Canada | 557 |
 | 1.15 | Armenia | 13 |
 | 1.15 | Azerbaijan | 60 |
 | 1.14 | Cyprus | 21 |

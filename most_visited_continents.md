@@ -1,6 +1,6 @@
 ## Most visited continents
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Continents | Person |
 | ---: | :--- |
@@ -220,6 +220,7 @@
 | 4 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |
 | 4 | [Daniel Rush](https://www.worldcubeassociation.org/persons/2018RUSH01) |
 | 4 | [Philippe Schwartz](https://www.worldcubeassociation.org/persons/2018SCHW02) |
+| 4 | [Lucas Nieuwland](https://www.worldcubeassociation.org/persons/2018NIEU01) |
 | 4 | [Anjie Zhao (赵安洁)](https://www.worldcubeassociation.org/persons/2018ZHAO48) |
 | 4 | [Nikita Kim (Никита Ким)](https://www.worldcubeassociation.org/persons/2018KIMN03) |
 | 4 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |

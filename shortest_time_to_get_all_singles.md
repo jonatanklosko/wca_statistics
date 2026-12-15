@@ -1,7 +1,7 @@
 ## Shortest time to get all singles
 
 *Note: Only current official events are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Days | Person |
 | ---: | :--- |
@@ -26,6 +26,7 @@
 | 280 | [Mengfei Shen (沈梦非)](https://www.worldcubeassociation.org/persons/2018SHEN07) |
 | 280 | [Jiahao Han (韩嘉豪)](https://www.worldcubeassociation.org/persons/2025HANJ03) |
 | 287 | [Martin Fröhlich](https://www.worldcubeassociation.org/persons/2023FROH01) |
+| 287 | [Ryan Jesse Mitchell](https://www.worldcubeassociation.org/persons/2026MITC04) |
 | 301 | [Bernhard Brodowsky](https://www.worldcubeassociation.org/persons/2016BROD01) |
 | 308 | [Stanley Chapel](https://www.worldcubeassociation.org/persons/2016CHAP04) |
 | 308 | [Bekzodjon Yusupov](https://www.worldcubeassociation.org/persons/2022YUSU01) |
@@ -337,6 +338,7 @@
 | 1267 | [Farid Mikhailov](https://www.worldcubeassociation.org/persons/2015MIKH04) |
 | 1267 | [Marcus Moberg](https://www.worldcubeassociation.org/persons/2016MOBE01) |
 | 1281 | [Focco Postmus](https://www.worldcubeassociation.org/persons/2023POST04) |
+| 1287 | [Awki Giménez](https://www.worldcubeassociation.org/persons/2023GIME03) |
 | 1288 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 1288 | [Alexis Tremellat](https://www.worldcubeassociation.org/persons/2022TREM02) |
 | 1293 | [Yong Hyeon Jo (조용현)](https://www.worldcubeassociation.org/persons/2014JOYO01) |

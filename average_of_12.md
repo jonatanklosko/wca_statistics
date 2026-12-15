@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### Rubik's Cube
@@ -84,7 +84,7 @@
 | Ao12 | Person | Times |
 | ---: | :--- | :--- |
 | 1:38.40 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | 1:41.43, 1:36.74, 1:39.26, 1:51.59, 1:38.11, 1:40.67, 1:31.63, 1:39.73, 1:37.06, 1:41.39, 1:37.95, 1:27.47 |
-| 1:40.10 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | 1:37.94, 1:40.55, 1:39.86, 1:44.93, 1:36.68, 1:44.03, 1:43.28, 1:39.52, 1:34.31, 1:44.13, 1:40.66, 1:33.60 |
+| 1:40.03 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | 1:39.52, 1:34.31, 1:44.13, 1:40.66, 1:33.60, 1:42.05, 1:40.24, 1:47.20, 1:45.80, 1:38.62, 1:39.22, 1:35.70 |
 | 1:40.73 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | 1:42.04, 1:48.16, 1:38.37, 1:44.11, 1:42.02, 1:44.33, 1:35.06, 1:34.53, 1:42.16, 1:44.69, 1:40.02, 1:32.07 |
 | 1:40.86 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | 1:35.31, 1:38.74, 1:33.11, 1:38.34, 1:53.87, 1:44.22, 1:41.74, 1:38.42, 1:50.26, 1:42.06, 1:36.04, 1:43.47 |
 | 1:41.81 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 1:51.35, 1:40.86, 1:34.32, 1:40.80, 1:42.38, 1:43.24, 1:44.09, 1:39.94, 1:40.90, 1:46.63, 1:32.69, 1:44.96 |
@@ -131,7 +131,7 @@
 | 7.40 | [Zhen Chen (陈震)](https://www.worldcubeassociation.org/persons/2023CHEN30) | 7.27, 7.07, 6.12, 9.48, 6.64, 6.57, 9.32, 7.29, 7.63, 8.32, 7.02, 6.91 |
 | 7.65 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | 6.31, 8.06, 7.99, 6.50, 7.00, 9.52, 10.33, 5.96, 7.81, 7.14, 8.15, 7.98 |
 | 8.21 | [Nicholas Archer](https://www.worldcubeassociation.org/persons/2020ARCH01) | 6.59, 8.79, 8.38, 8.10, 7.77, 8.28, 8.92, 8.28, 8.16, 8.66, 7.86, 7.77 |
-| 8.25 | [Eden Robinson-Rechavi](https://www.worldcubeassociation.org/persons/2022ROBI05) | 7.84, 8.33, 7.28, 8.07, 11.71, 8.82, 7.83, 8.60, 9.11, 8.00, 8.36, 7.53 |
+| 8.24 | [Eden Robinson-Rechavi](https://www.worldcubeassociation.org/persons/2022ROBI05) | 6.88, 8.76, 7.30, 8.65, 8.11, 9.93, 8.77, 9.63, 8.82, 8.37, 7.10, 6.92 |
 | 8.44 | [Ianis Costin Chele](https://www.worldcubeassociation.org/persons/2021CHEL01) | 8.16, 8.75, 8.21, 8.03, 8.80, 7.52, 8.52, 8.94, 9.29, 8.13, 10.47, 6.98 |
 | 8.46 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | 9.23, 8.71, 7.79, 9.06, 10.11, 8.09, 8.41, 7.64, 9.34, 8.20, 8.10, 6.87 |
 | 8.47 | [Dhruva Sai Meruva](https://www.worldcubeassociation.org/persons/2021MERU01) | 8.59, 8.94, 7.96, 9.07, 9.70, 9.01, 7.14, 8.26, 7.98, 9.76, 8.08, 7.05 |
@@ -150,9 +150,9 @@
 | 26.94 | [Aidan Grainger](https://www.worldcubeassociation.org/persons/2018GRAI01) | 27.72, 26.22, 24.39, 26.91, 26.25, 29.44, 28.05, 27.49, 26.58, 27.96, 27.87, 24.21 |
 | 27.43 | [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | 26.30, 22.32, 29.66, 26.70, 28.08, 30.97, 27.67, 25.91, 28.03, 24.95, 27.76, 29.27 |
 | 27.61 | [Tristan Chua Yong](https://www.worldcubeassociation.org/persons/2016YONG02) | 28.54, 29.26, 26.83, 28.20, 25.69, 26.87, 25.21, DNF, 25.79, 32.35, 24.63, 27.37 |
+| 28.18 | [Matthew Liong](https://www.worldcubeassociation.org/persons/2023LION02) | 29.56, 27.50, 27.43, 35.37, 27.61, 28.68, 26.22, 26.57, 27.57, 30.30, 28.57, 27.97 |
 | 28.55 | [Alexei Sinyavin](https://www.worldcubeassociation.org/persons/2016SINY01) | 25.21, 34.28, 24.74, 26.94, 31.54, 27.92, 26.97, 31.01, 30.38, 29.93, 25.37, 30.25 |
 | 28.91 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) | 25.94, 32.72, 30.94, 28.44, 27.85, 28.59, 28.76, 31.10, 25.25, 27.48, 30.30, 29.73 |
-| 29.11 | [Matthew Liong](https://www.worldcubeassociation.org/persons/2023LION02) | 31.46, 34.06, 30.64, 29.56, 27.50, 27.43, 35.37, 27.61, 28.68, 26.22, 26.57, 27.57 |
 
 ### Pyraminx
 

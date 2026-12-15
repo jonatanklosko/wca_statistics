@@ -1,6 +1,6 @@
 ## Most podiums at a single competition
 
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 | Podiums | Person |
 | ---: | :--- |
@@ -493,6 +493,7 @@
 | 12 | [Theo Goluboff](https://www.worldcubeassociation.org/persons/2017GOLU01) | [FING Open 2022](https://www.worldcubeassociation.org/competitions/FINGOpen2022/results/podiums) |
 | 12 | [Theo Goluboff](https://www.worldcubeassociation.org/persons/2017GOLU01) | [Litoral Cubea 2023](https://www.worldcubeassociation.org/competitions/LitoralCubea2023/results/podiums) |
 | 12 | [Theo Goluboff](https://www.worldcubeassociation.org/persons/2017GOLU01) | [Martelli Open Otoño 2019](https://www.worldcubeassociation.org/competitions/MartelliOpenOtono2019/results/podiums) |
+| 12 | [Theo Goluboff](https://www.worldcubeassociation.org/persons/2017GOLU01) | [Nacionales Argentinas SDE 2026](https://www.worldcubeassociation.org/competitions/NacionalesArgentinasSDE2026/results/podiums) |
 | 12 | [Manuel Gutman](https://www.worldcubeassociation.org/persons/2017GUTM01) | [Martelli Open 2018](https://www.worldcubeassociation.org/competitions/MartelliOpen2018/results/podiums) |
 | 12 | [Alexey Kislovskiy](https://www.worldcubeassociation.org/persons/2017KISL01) | [Udmurtia Open 2019](https://www.worldcubeassociation.org/competitions/UdmurtiaOpen2019/results/podiums) |
 | 12 | [Alexey Kislovskiy](https://www.worldcubeassociation.org/persons/2017KISL01) | [YJ Kazan 2019](https://www.worldcubeassociation.org/competitions/YJKazan2019/results/podiums) |
@@ -1592,6 +1593,7 @@
 | 10 | [Anthony Gerard Álvarez Ludeña](https://www.worldcubeassociation.org/persons/2018LUDE01) | [Ecuador Nationals 2025](https://www.worldcubeassociation.org/competitions/EcuadorNationals2025/results/podiums) |
 | 10 | [Matías Ponte](https://www.worldcubeassociation.org/persons/2018PONT03) | [Villa María al Cubo 2025](https://www.worldcubeassociation.org/competitions/VillaMariaalCubo2025/results/podiums) |
 | 10 | [Louis Rodriguez Guerrero](https://www.worldcubeassociation.org/persons/2018RODR43) | [Road to Nats Barquisimeto 2026](https://www.worldcubeassociation.org/competitions/RoadtoNatsBarquisimeto2026/results/podiums) |
+| 10 | [Daniel Rush](https://www.worldcubeassociation.org/persons/2018RUSH01) | [Cape Town Waterfront 2026](https://www.worldcubeassociation.org/competitions/CapeTownWaterfrontWeekend2026/results/podiums) |
 | 10 | [Daniel Rush](https://www.worldcubeassociation.org/persons/2018RUSH01) | [Menlo Cubing Open 2025](https://www.worldcubeassociation.org/competitions/MenloCubingOpen2025/results/podiums) |
 | 10 | [Brayden Wroten](https://www.worldcubeassociation.org/persons/2018WROT01) | [Barely Awake Boulder 2024](https://www.worldcubeassociation.org/competitions/BarelyAwakeBoulder2024/results/podiums) |
 | 10 | [Brayden Wroten](https://www.worldcubeassociation.org/persons/2018WROT01) | [Rocky Mountain Championship 2024](https://www.worldcubeassociation.org/competitions/RockyMountainChampionship2024/results/podiums) |

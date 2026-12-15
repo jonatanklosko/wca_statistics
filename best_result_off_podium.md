@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 13 December 2026*
+*Updated on 14 December 2026*
 
 
 ### Rubik's Cube
@@ -159,15 +159,15 @@
 | Person | Single | Average | Competition | Place |
 | :--- | ---: | ---: | :--- | :--: |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1.28 | **1.82** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 4 |
+| [Milan Vincent Andric](https://www.worldcubeassociation.org/persons/2023ANDR25) | 1.33 | **1.90** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 4 |
 | [Matouš Keder](https://www.worldcubeassociation.org/persons/2022KEDE01) | 1.18 | **1.91** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 5 |
+| [Evan Waters](https://www.worldcubeassociation.org/persons/2023WATE01) | 1.55 | **1.91** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 5 |
+| [Theodore Harris Powers Lee](https://www.worldcubeassociation.org/persons/2022LEET03) | 1.33 | **1.92** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 6 |
 | [Henryk Gabor](https://www.worldcubeassociation.org/persons/2024GABO02) | 1.83 | **1.92** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 6 |
 | [Duc Huynh](https://www.worldcubeassociation.org/persons/2010HUYN02) | 1.56 | **1.93** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 7 |
+| [Curtis Chai](https://www.worldcubeassociation.org/persons/2022CHAI02) | 1.74 | **1.93** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 7 |
 | [Jonathan Plug](https://www.worldcubeassociation.org/persons/2022PLUG01) | 1.28 | **1.94** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 8 |
 | [Clem Tucker](https://www.worldcubeassociation.org/persons/2022TUCK09) | 1.32 | **1.95** | [Brooklyn Waldorf Winter 2025](https://www.worldcubeassociation.org/competitions/BrooklynWaldorfWinter2025/results/all#epyram_f) | 4 |
-| [Marcus Kamen](https://www.worldcubeassociation.org/persons/2015KAME02) | 1.54 | **2.02** | [CubingUSA All-Stars 2025](https://www.worldcubeassociation.org/competitions/CubingUSAAllStars2025/results/all#epyram_f) | 4 |
-| [Elliott Perkins](https://www.worldcubeassociation.org/persons/2018PERK01) | 1.57 | **2.02** | [CubingUSA All-Stars 2025](https://www.worldcubeassociation.org/competitions/CubingUSAAllStars2025/results/all#epyram_f) | 5 |
-| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 1.16 | **2.03** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 9 |
-| [Carson Clark (张卡森)](https://www.worldcubeassociation.org/persons/2023CLAR02) | 1.20 | **2.04** | [Ohio Championship 2025](https://www.worldcubeassociation.org/competitions/OhioChampionship2025/results/all#epyram_f) | 4 |
 
 ### Rubik's Clock
 

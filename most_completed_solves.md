@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Competition
@@ -33,7 +33,7 @@
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | **24792** | 25237 |
-| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **23623** | 25603 |
+| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **23648** | 25629 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22293** | 23247 |
 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) | **20499** | 21515 |
 | [Eduard Esteban García Domínguez](https://www.worldcubeassociation.org/persons/2011EDUA01) | **19894** | 20501 |
@@ -57,7 +57,7 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| United States | **7068732** | 7400128 |
+| United States | **7069525** | 7400959 |
 | China | **1674421** | 1753625 |
 | Poland | **1558299** | 1642123 |
 | Australia | **1235646** | 1303055 |
@@ -67,10 +67,10 @@
 | Germany | **939291** | 982766 |
 | Canada | **855510** | 892077 |
 | France | **835693** | 884492 |
-| Brazil | **738737** | 773654 |
+| Brazil | **739725** | 774671 |
 | Colombia | **693651** | 727160 |
-| Sweden | **633042** | 667109 |
-| Philippines | **561028** | 582640 |
+| Sweden | **633585** | 667679 |
+| Philippines | **562573** | 584222 |
 | Italy | **521334** | 547504 |
 | Mexico | **509257** | 530946 |
 | Netherlands | **494233** | 515771 |
@@ -82,10 +82,10 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Europe | **12125717** | 12731046 |
-| North America | **8695134** | 9096162 |
-| Asia | **6180518** | 6470242 |
-| South America | **2607299** | 2728158 |
+| Europe | **12128826** | 12734276 |
+| North America | **8698392** | 9099539 |
+| Asia | **6187988** | 6478051 |
+| South America | **2608733** | 2729642 |
 | Oceania | **1556838** | 1639968 |
 | Africa | **250564** | 261767 |
 | Multiple Continents | **7421** | 9589 |
@@ -96,7 +96,7 @@
 | :--- | ---: | ---: |
 | 2024 | **4728904** | 4946141 |
 | 2025 | **4533055** | 4737163 |
-| 2026 | **4237922** | 4453063 |
+| 2026 | **4253193** | 4468963 |
 | 2023 | **3999170** | 4182829 |
 | 2019 | **2537001** | 2656540 |
 | 2018 | **2218482** | 2324544 |
@@ -119,25 +119,25 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **9449344** | 9645362 |
-| 2x2x2 Cube | **5315266** | 5450400 |
-| Pyraminx | **3464785** | 3553798 |
-| 4x4x4 Cube | **2721549** | 2820249 |
-| 3x3x3 One-Handed | **2466201** | 2544638 |
-| Skewb | **2292120** | 2347587 |
-| 5x5x5 Cube | **1447009** | 1490870 |
-| Clock | **1079486** | 1241747 |
-| Megaminx | **1035895** | 1077695 |
-| Square-1 | **901753** | 938244 |
-| 6x6x6 Cube | **364491** | 377113 |
-| 7x7x7 Cube | **297527** | 310602 |
-| 3x3x3 Blindfolded | **222341** | 603406 |
+| 3x3x3 Cube | **9453775** | 9649879 |
+| 2x2x2 Cube | **5317848** | 5453040 |
+| Pyraminx | **3466536** | 3555603 |
+| 4x4x4 Cube | **2722615** | 2821364 |
+| 3x3x3 One-Handed | **2467531** | 2546011 |
+| Skewb | **2292787** | 2348276 |
+| 5x5x5 Cube | **1447614** | 1491493 |
+| Clock | **1080524** | 1242902 |
+| Megaminx | **1036776** | 1078615 |
+| Square-1 | **902117** | 938626 |
+| 6x6x6 Cube | **364746** | 377375 |
+| 7x7x7 Cube | **297768** | 310851 |
+| 3x3x3 Blindfolded | **222397** | 603563 |
 | 3x3x3 Fewest Moves | **133817** | 180331 |
 | Magic | **78268** | 86498 |
 | 3x3x3 With Feet | **51884** | 56650 |
 | Master Magic | **39964** | 41445 |
 | 3x3x3 Multi-Blind | **32308** | 53994 |
-| 4x4x4 Blindfolded | **20366** | 75165 |
+| 4x4x4 Blindfolded | **20370** | 75178 |
 | 5x5x5 Blindfolded | **8712** | 40547 |
 
 

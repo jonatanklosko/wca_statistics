@@ -1,6 +1,6 @@
 ## Most visited countries
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Countries | Person |
 | ---: | :--- |
@@ -16,7 +16,7 @@
 | 40 | [Finn Ickler](https://www.worldcubeassociation.org/persons/2012ICKL01) |
 | 39 | [Anders Larsson](https://www.worldcubeassociation.org/persons/2003LARS01) |
 | 39 | [Ramona Orzel](https://www.worldcubeassociation.org/persons/2019ORZE03) |
-| 37 | [Oscar Luigi M. Gravador](https://www.worldcubeassociation.org/persons/2016GRAV02) |
+| 38 | [Oscar Luigi M. Gravador](https://www.worldcubeassociation.org/persons/2016GRAV02) |
 | 36 | [Peter Hugosson-Miller](https://www.worldcubeassociation.org/persons/2021HUGO01) |
 | 35 | [István Kocza](https://www.worldcubeassociation.org/persons/2005KOCZ01) |
 | 34 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |

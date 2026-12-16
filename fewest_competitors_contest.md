@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |

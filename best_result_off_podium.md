@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### Rubik's Cube

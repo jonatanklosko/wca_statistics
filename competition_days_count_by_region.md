@@ -1,13 +1,13 @@
 ## Competition days count by region
 
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19309 |
+| 1.45 | World | 19312 |
 
 ### Continents
 
@@ -16,9 +16,9 @@
 | 1.71 | Europe | 6271 |
 | 1.48 | Oceania | 838 |
 | 1.45 | South America | 2459 |
-| 1.40 | Asia | 3893 |
+| 1.40 | Asia | 3895 |
 | 1.31 | Africa | 271 |
-| 1.21 | North America | 5577 |
+| 1.21 | North America | 5578 |
 
 ### Countries
 
@@ -30,14 +30,14 @@
 | 1.95 | Germany | 327 |
 | 1.94 | Iceland | 18 |
 | 1.93 | Belarus | 42 |
-| 1.92 | Kyrgyzstan | 13 |
+| 1.93 | Kyrgyzstan | 14 |
 | 1.92 | Russia | 220 |
 | 1.91 | Turkey | 141 |
 | 1.91 | France | 427 |
 | 1.89 | Palestine | 9 |
 | 1.85 | Serbia | 33 |
 | 1.84 | Kazakhstan | 88 |
-| 1.83 | Thailand | 114 |
+| 1.83 | Thailand | 115 |
 | 1.83 | Spain | 559 |
 | 1.83 | Finland | 214 |
 | 1.82 | Slovenia | 50 |
@@ -119,7 +119,7 @@
 | 1.19 | Morocco | 16 |
 | 1.17 | Japan | 291 |
 | 1.17 | Tunisia | 24 |
-| 1.16 | United States | 4466 |
+| 1.16 | United States | 4467 |
 | 1.16 | Canada | 557 |
 | 1.15 | Armenia | 13 |
 | 1.15 | Azerbaijan | 60 |

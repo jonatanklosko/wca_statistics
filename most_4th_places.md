@@ -1,12 +1,12 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 14 December 2026*
+*Updated on 16 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
+| 298 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 296 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) |
-| 296 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 290 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 264 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
 | 222 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
@@ -19,8 +19,8 @@
 | 190 | [Fabio Bini Graciose](https://www.worldcubeassociation.org/persons/2010GRAC02) |
 | 180 | [Eduard Esteban García Domínguez](https://www.worldcubeassociation.org/persons/2011EDUA01) |
 | 179 | [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) |
+| 171 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 171 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 170 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 169 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) |
 | 168 | [Adam Marcellus Kelly](https://www.worldcubeassociation.org/persons/2016KELL10) |
 | 160 | [Helmer Ewert](https://www.worldcubeassociation.org/persons/2015EWER01) |
@@ -83,11 +83,11 @@
 | 104 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) |
 | 104 | [Lev Golub (Лев Голуб)](https://www.worldcubeassociation.org/persons/2014HOLU01) |
 | 104 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
+| 103 | [Ludwig Ivarsson](https://www.worldcubeassociation.org/persons/2022IVAR01) |
 | 103 | [Joshua Feran](https://www.worldcubeassociation.org/persons/2011FERA01) |
 | 103 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) |
 | 103 | [François Courtès](https://www.worldcubeassociation.org/persons/2008COUR01) |
 | 102 | [Federico da Fonseca](https://www.worldcubeassociation.org/persons/2015FONS02) |
-| 102 | [Ludwig Ivarsson](https://www.worldcubeassociation.org/persons/2022IVAR01) |
 | 102 | [Manuel Popayán](https://www.worldcubeassociation.org/persons/2017POPA01) |
 | 102 | [David Vujasić](https://www.worldcubeassociation.org/persons/2015VUJA01) |
 | 101 | [Raymond Goslow](https://www.worldcubeassociation.org/persons/2014GOSL01) |

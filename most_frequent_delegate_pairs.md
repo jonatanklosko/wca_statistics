@@ -229,6 +229,7 @@
 | [Fangyuan Chang (常方圆)](https://www.worldcubeassociation.org/persons/2009CHAN04) & [Hao Wang (王皓)](https://www.worldcubeassociation.org/persons/2009WANG43) | 36 |
 | [Fiona Wang](https://www.worldcubeassociation.org/persons/2015WANF02) & [Peri Le Dain](https://www.worldcubeassociation.org/persons/2018DAIN02) | 36 |
 | [James Molloy](https://www.worldcubeassociation.org/persons/2011MOLL01) & [Sam Spendla](https://www.worldcubeassociation.org/persons/2015SPEN01) | 36 |
+| [João Vinícius Santos](https://www.worldcubeassociation.org/persons/2016SANT66) & [Kalani Oliveira](https://www.worldcubeassociation.org/persons/2018OLIV28) | 36 |
 | [Joshua Feran](https://www.worldcubeassociation.org/persons/2011FERA01) & [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) | 36 |
 | [Kerrie Jarman](https://www.worldcubeassociation.org/persons/2019JARM01) & [Patrick Kleverlaan](https://www.worldcubeassociation.org/persons/2019KLEV01) | 36 |
 | [Michael Larsen](https://www.worldcubeassociation.org/persons/2017LARS03) & [Ruby Lu (卢红)](https://www.worldcubeassociation.org/persons/2022LURU01) | 36 |
@@ -241,7 +242,6 @@
 | [Chenxi Shan (单晨曦)](https://www.worldcubeassociation.org/persons/2010SHAN02) & [Xinyu Chen (陈鑫雨)](https://www.worldcubeassociation.org/persons/2012CHEN26) | 35 |
 | [Chris Martin](https://www.worldcubeassociation.org/persons/2013MART03) & [Nolan Lata Yiu](https://www.worldcubeassociation.org/persons/2016YIUN01) | 35 |
 | [Clay Moore](https://www.worldcubeassociation.org/persons/2017MOOR03) & [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01) | 35 |
-| [João Vinícius Santos](https://www.worldcubeassociation.org/persons/2016SANT66) & [Kalani Oliveira](https://www.worldcubeassociation.org/persons/2018OLIV28) | 35 |
 | [Joshua Feran](https://www.worldcubeassociation.org/persons/2011FERA01) & [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) | 35 |
 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) & [Tommaso Raposio](https://www.worldcubeassociation.org/persons/2014RAPO01) | 35 |
 | [Mitchell Lane](https://www.worldcubeassociation.org/persons/2010LANE02) & [Ryan Jew](https://www.worldcubeassociation.org/persons/2008JEWR01) | 35 |

@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -165,7 +165,7 @@
 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **1:33.11** | Republic of Korea | [Balam Cubes Bekasi Comeback 2026](https://www.worldcubeassociation.org/competitions/BalamCubesBekasiComeback2026) | 1:33.11, 1:38.34, 1:53.87 |
 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | **1:33.60** | China | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 1:40.66, 1:33.60, 1:42.05 |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **1:33.75** | Vietnam | [Hanoi Big Cubes 2026](https://www.worldcubeassociation.org/competitions/HanoiBigCubes2026) | 1:46.81, 1:43.30, 1:33.75 |
-| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **1:36.86** | Singapore | [Singapore Augu-Skewb Day 2026](https://www.worldcubeassociation.org/competitions/SingaporeAuguSkewbDay2026) | 1:58.59, 1:45.36, 1:36.86 |
+| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **1:36.32** | Singapore | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 1:43.53, 1:36.59, 1:36.32 |
 | [Jack Pfeifer](https://www.worldcubeassociation.org/persons/2016PFEI01) | **1:37.08** | United States | [Hancock County NxNs 2026](https://www.worldcubeassociation.org/competitions/HancockCountyNxNs2026) | 1:37.08, 2:04.82, 1:57.79 |
 | [Omar Ellabban](https://www.worldcubeassociation.org/persons/2018ELLA01) | **1:37.34** | Canada | [Pickering NxNxN Winter 2026](https://www.worldcubeassociation.org/competitions/PickeringNxNxNWinter2026) | 1:47.11, 1:46.14, 1:37.34 |
 
@@ -176,11 +176,11 @@
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **1:35.93** | Russia | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 1:37.95, 1:27.47, 1:42.37 |
 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | **1:37.85** | China | [Lishui Open 2026](https://www.worldcubeassociation.org/competitions/LishuiOpen2026) | 1:38.62, 1:39.22, 1:35.70 |
 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | **1:37.97** | United States | [UCSD TritoNxN 2026](https://www.worldcubeassociation.org/competitions/UCSDTritoNxN2026) | 1:44.33, 1:35.06, 1:34.53 |
+| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **1:38.81** | Singapore | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 1:43.53, 1:36.59, 1:36.32 |
 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | **1:40.65** | Malaysia | [UniKL MIAT Cube Open 2026](https://www.worldcubeassociation.org/competitions/UniKLMIATCubeOpen2026) | 1:32.92, 1:50.69, 1:38.35 |
 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **1:40.67** | Republic of Korea | [Korea Open 2026](https://www.worldcubeassociation.org/competitions/KoreaOpen2026) | 1:47.96, 1:35.31, 1:38.74 |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **1:41.29** | Vietnam | [Hanoi Big Cubes 2026](https://www.worldcubeassociation.org/competitions/HanoiBigCubes2026) | 1:46.81, 1:43.30, 1:33.75 |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **1:41.43** | Poland | [Elmsford Extravaganza III 2026](https://www.worldcubeassociation.org/competitions/ElmsfordExtravaganzaIII2026) | 1:46.63, 1:32.69, 1:44.96 |
-| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **1:41.93** | Singapore | [Singapore No Mid NxN Nov 2026](https://www.worldcubeassociation.org/competitions/SingaporeNoMidNxNNov2026) | 1:38.90, 1:41.01, 1:45.88 |
 | [Omar Ellabban](https://www.worldcubeassociation.org/persons/2018ELLA01) | **1:43.53** | Canada | [Pickering NxNxN Winter 2026](https://www.worldcubeassociation.org/competitions/PickeringNxNxNWinter2026) | 1:47.11, 1:46.14, 1:37.34 |
 | [DongSoo Park (박동수)](https://www.worldcubeassociation.org/persons/2017PARK05) | **1:44.48** | Republic of Korea | [Seoul Winter 2026](https://www.worldcubeassociation.org/competitions/SeoulWinter2026) | 1:44.30, 1:45.43, 1:43.70 |
 
@@ -203,8 +203,8 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
+| [Charlie Eggins](https://www.worldcubeassociation.org/persons/2019EGGI02) | **13.95** | Australia | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 14.15, DNF, 13.46, 13.83, 13.86 |
 | [Tommy Cherry](https://www.worldcubeassociation.org/persons/2015CHER07) | **13.97** | United States | [Hefei August Open 2026](https://www.worldcubeassociation.org/competitions/HefeiAugustOpen2026) | 13.68, 14.48, 13.60, 13.75, 15.87 |
-| [Charlie Eggins](https://www.worldcubeassociation.org/persons/2019EGGI02) | **14.05** | Australia | [Cubing at The Cube 2026](https://www.worldcubeassociation.org/competitions/CubingatTheCube2026) | 14.34, DNF, 13.95, 13.85, 11.67 |
 | [Charles Daloz-Baltenberger](https://www.worldcubeassociation.org/persons/2018DALO01) | **15.06** | France | [Phalsbourg Saint Antoine 2026](https://www.worldcubeassociation.org/competitions/PhalsbourgSaintAntoine2026) | 14.65, 15.12, 15.20, DNF, 14.85 |
 | [Yifan Wang (王逸帆)](https://www.worldcubeassociation.org/persons/2017WANY29) | **15.69** | China | [Please Be Quiet Shenyang 2026](https://www.worldcubeassociation.org/competitions/PleaseBeQuietShenyang2026) | 16.37, 14.51, DNF, 15.43, 15.28 |
 | [Simon Praschl](https://www.worldcubeassociation.org/persons/2021PRAS02) | **16.00** | Austria | [Austrian Nationals 2026](https://www.worldcubeassociation.org/competitions/AustrianNationals2026) | 16.45, 14.96, 15.96, 15.58, 18.80 |
@@ -279,8 +279,8 @@
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | **21.04** | China | [Quanzhou Summer 2026](https://www.worldcubeassociation.org/competitions/QuanzhouSummer2026) | 21.04, 27.74, 28.66, 26.11, 29.29 |
+| [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | **21.71** | New Zealand | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 21.71, 24.83, 30.35, 25.19, 23.73 |
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **21.85** | Russia | [Start of Summer Beijing 2026](https://www.worldcubeassociation.org/competitions/StartofSummerBeijing2026) | 26.43, 21.85, 24.50, 27.75, 25.87 |
-| [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | **22.32** | New Zealand | [NZ North Island Champs 2026](https://www.worldcubeassociation.org/competitions/NZNorthIslandChampionship2026) | 32.00, 27.90, 30.42, 26.30, 22.32 |
 | [Stephanie Rose Martin](https://www.worldcubeassociation.org/persons/2023MARA10) | **23.13** | Ireland | [Meath For Mega Speed 2026](https://www.worldcubeassociation.org/competitions/MeathForMegaSpeed2026) | 23.13, 28.22, 28.40, 32.71, 26.51 |
 | [Leandro Martín López](https://www.worldcubeassociation.org/persons/2018LOPE22) | **23.28** | Argentina | [UMAI al Cubo 2026](https://www.worldcubeassociation.org/competitions/UMAIalCubo2026) | 25.35, 26.49, 31.94, 26.06, 23.28 |
 | [Aidan Grainger](https://www.worldcubeassociation.org/persons/2018GRAI01) | **24.21** | United Kingdom | [Weston-super-Mare Autumn 2026](https://www.worldcubeassociation.org/competitions/WestonsuperMareAutumn2026) | 26.58, 27.96, 27.87, 24.21, 29.78 |
@@ -294,11 +294,11 @@
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **23.40** | Russia | [Kuala Lumpur CC 2026](https://www.worldcubeassociation.org/competitions/KualaLumpurCC2026) | 22.47, 24.29, 23.57, 23.73, 22.91 |
+| [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | **24.58** | New Zealand | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 21.71, 24.83, 30.35, 25.19, 23.73 |
 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | **24.61** | China | [Quanzhou Summer 2026](https://www.worldcubeassociation.org/competitions/QuanzhouSummer2026) | 28.81, 24.38, 21.55, 23.08, 26.38 |
 | [Leandro Martín López](https://www.worldcubeassociation.org/persons/2018LOPE22) | **25.18** | Argentina | [Nacionales Argentinas SDE 2026](https://www.worldcubeassociation.org/competitions/NacionalesArgentinasSDE2026) | 25.72, 27.05, 23.79, 24.06, 25.76 |
 | [Stephanie Rose Martin](https://www.worldcubeassociation.org/persons/2023MARA10) | **25.71** | Ireland | [Rubik's Irish Championship 2026](https://www.worldcubeassociation.org/competitions/IrishChampionship2026) | 26.64, 27.74, 23.76, 25.40, 25.09 |
 | [Aidan Grainger](https://www.worldcubeassociation.org/persons/2018GRAI01) | **26.60** | United Kingdom | [Crewe Spring 2026](https://www.worldcubeassociation.org/competitions/CreweSpring2026) | 27.16, 24.93, 27.70, 30.91, 24.32 |
-| [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | **26.60** | New Zealand | [A New Year in Auckland 2026](https://www.worldcubeassociation.org/competitions/ANewYearinAuckland2026) | 28.03, 27.82, 26.60, 25.38, 24.15 |
 | [Matthew Liong](https://www.worldcubeassociation.org/persons/2023LION02) | **27.25** | Indonesia | [Rockland Rounds 2026](https://www.worldcubeassociation.org/competitions/RocklandRounds2026) | 27.61, 28.68, 26.22, 26.57, 27.57 |
 | [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) | **28.02** | United States | [Machesney Park Side Events 2026](https://www.worldcubeassociation.org/competitions/MachesneyParkSideEvents2026) | 27.12, 26.69, 28.12, 28.81, 30.70 |
 | [Alexei Sinyavin](https://www.worldcubeassociation.org/persons/2016SINY01) | **28.37** | United States | [Rockland Rounds 2026](https://www.worldcubeassociation.org/competitions/RocklandRounds2026) | 34.09, 30.03, 26.92, 28.16, 24.57 |
@@ -312,12 +312,12 @@
 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | **0.79** | China | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026) | 1.49, 1.75, 1.43, 0.79, 1.00 |
 | [Jeriyah Griffin](https://www.worldcubeassociation.org/persons/2023GRIF07) | **0.79** | United States | [Ohio State Madness 2026](https://www.worldcubeassociation.org/competitions/OhioStateMadness2026) | 1.82, 1.77, 1.44, DNF, 0.79 |
 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | **0.80** | United States | [National Trail Open OH 2026](https://www.worldcubeassociation.org/competitions/NationalTrailOpenOH2026) | 2.73, 2.11, 2.65, 0.80, DNF |
+| [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) | **0.82** | United States | [Pyraminx in Pewaukee 2026](https://www.worldcubeassociation.org/competitions/PyraminxinPewaukee2026) | 3.85, 2.06, 3.17, 2.16, 0.82 |
 | [Cyprian Doza](https://www.worldcubeassociation.org/persons/2020DOZA01) | **0.86** | Poland | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026) | 2.59, 2.96, 1.48, 0.86, 2.68 |
 | [Eli Rogers](https://www.worldcubeassociation.org/persons/2022ROGE05) | **0.86** | United States | [Dobbs Ferry Decathlon 2026](https://www.worldcubeassociation.org/competitions/DobbsFerryDecathlon2026) | 2.13, 3.03, 2.84, 2.44, 0.86 |
 | [Jack McCarley](https://www.worldcubeassociation.org/persons/2023MCCA15) | **0.86** | Australia | [Turn Up Canberra 2026](https://www.worldcubeassociation.org/competitions/TurnUpCanberra2026) | 3.40, 1.44, 2.88, 3.79, 0.86 |
 | [Jonathan Plug](https://www.worldcubeassociation.org/persons/2022PLUG01) | **0.89** | Netherlands | [Breda Open 2026](https://www.worldcubeassociation.org/competitions/BredaOpen2026) | 2.35, 0.89, 1.57, 1.14, 2.85 |
 | [Adam Romanowski](https://www.worldcubeassociation.org/persons/2023ROMA10) | **0.89** | Poland | [Cube Factory League Jeżów 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueJezow2026) | 3.19, 2.00, 2.08, 0.89, 1.79 |
-| [Elliott Perkins](https://www.worldcubeassociation.org/persons/2018PERK01) | **0.90** | United States | [PBs in Palisades Spring 2026](https://www.worldcubeassociation.org/competitions/PBsinPalisadesSpring2026) | 2.90, 2.19, 0.90, 1.91, 1.58 |
 
 ### Pyraminx - Average
 
@@ -360,9 +360,9 @@
 | [Alessandro Diomampo](https://www.worldcubeassociation.org/persons/2023DIOM01) | **2.41** | United States | [Mountain House Open 2026](https://www.worldcubeassociation.org/competitions/MountainHouseOpen2026) | 2.46, 2.35, 2.16, 6.45, 2.43 |
 | [Kyle Jones](https://www.worldcubeassociation.org/persons/2022JONE11) | **2.42** | Australia | [Melbourne Summer 2026](https://www.worldcubeassociation.org/competitions/MelbourneSummer2026) | 2.65, 3.70, 2.30, 1.61, 2.32 |
 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | **2.42** | Poland | [Cube4fun Lublin February 2026](https://www.worldcubeassociation.org/competitions/Cube4funLublinFebruary2026) | 2.70, 2.35, 2.22, 2.26, 2.64 |
+| [Dylan Heerikhuisen](https://www.worldcubeassociation.org/persons/2022HEER01) | **2.53** | New Zealand | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | 2.66, 3.40, 2.49, 2.28, 2.44 |
 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | **2.55** | Philippines | [Greenwoods Clock Clash 2026](https://www.worldcubeassociation.org/competitions/GreenwoodsClockClash2026) | 2.71, 4.45, 2.67, 2.27, 1.89 |
 | [Ivan ThanhDanh Duong](https://www.worldcubeassociation.org/persons/2022DUON09) | **2.57** | United States | [North Star MN 2026](https://www.worldcubeassociation.org/competitions/NorthStarMN2026) | 2.72, 2.18, 2.47, 3.05, 2.51 |
-| [Aaron Jake Wong](https://www.worldcubeassociation.org/persons/2021WONG02) | **2.58** | United States | [PBs in Palisades Spring 2026](https://www.worldcubeassociation.org/competitions/PBsinPalisadesSpring2026) | 2.29, 2.79, 2.47, 2.96, 2.48 |
 
 ### Skewb - Single
 
@@ -416,13 +416,13 @@
 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) | **4.69** | United States | [Redhawk Slow Summer OH 2026](https://www.worldcubeassociation.org/competitions/RedhawkSlowSummerOH2026) | 6.05, 4.69, 4.98, 4.40, 4.32 |
 | [Sameer Aggarwal](https://www.worldcubeassociation.org/persons/2017AGGA01) | **5.07** | United States | [Seattle Mini B 2026](https://www.worldcubeassociation.org/competitions/SeattleMiniB2026) | 4.80, 5.06, 7.21, 5.35, 4.80 |
 | [Brendyn Dunagan](https://www.worldcubeassociation.org/persons/2021DUNA01) | **5.08** | United States | [Temecula Valley Fall 2026](https://www.worldcubeassociation.org/competitions/TemeculaValleyFall2026) | 5.25, 4.65, 4.94, 5.68, 5.05 |
+| [Alessandro Ricci](https://www.worldcubeassociation.org/persons/2018RICC02) | **5.14** | Italy | [Italian Championship 2026](https://www.worldcubeassociation.org/competitions/ItalianChampionship2026) | 4.82, 5.58, 5.01, 4.62, 6.67 |
 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | **5.25** | United States | [Great Lakes Championship 2026](https://www.worldcubeassociation.org/competitions/GreatLakesChampionship2026) | 4.75, 4.73, 5.06, 5.95, 9.85 |
 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) | **5.49** | Denmark | [Hvidovre Juni 2026](https://www.worldcubeassociation.org/competitions/HvidovreJuni2026) | 5.64, 8.03, 5.09, 5.63, 5.20 |
 | [Maksym Wingert](https://www.worldcubeassociation.org/persons/2024WING02) | **5.59** | Poland | [GLS Gdańsk VII 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskVII2026) | 5.52, 5.83, 5.43, 5.39, 6.97 |
 | [Michał Krasowski](https://www.worldcubeassociation.org/persons/2013KRAS02) | **5.63** | Poland | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 5.41, 6.79, 6.16, 5.33, 5.14 |
 | [Max Siauw](https://www.worldcubeassociation.org/persons/2017SIAU02) | **5.66** | United States | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 5.30, 5.46, 6.37, 5.24, 6.21 |
 | [Liu Yik Yung (劉益融)](https://www.worldcubeassociation.org/persons/2023YUNG02) | **5.79** | Hong Kong, China | [Vltava Cube: November 2026](https://www.worldcubeassociation.org/competitions/VltavaCubeNovember2026) | 4.78, 8.00, 4.94, 6.08, 6.34 |
-| [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) | **5.85** | United States | [Oklahoma Championship 2026](https://www.worldcubeassociation.org/competitions/OklahomaChampionship2026) | 4.18, 6.46, 5.83, 6.20, 5.51 |
 
 ### 4x4x4 Blindfolded - Single
 
@@ -436,8 +436,8 @@
 | [Liam Chen](https://www.worldcubeassociation.org/persons/2014CHEN37) | **1:14.18** | United States | [RVAutumn Big and Silent 2026](https://www.worldcubeassociation.org/competitions/RVAutumnBigandSilent2026) | 1:14.18, DNF, DNF |
 | [Ezra Hirschi](https://www.worldcubeassociation.org/persons/2019HIRS01) | **1:15.76** | Switzerland | [BL&D BLD Liestal 2026](https://www.worldcubeassociation.org/competitions/BLDBLDLiestal2026) | 2:34.12, 1:44.80, 1:15.76 |
 | [Yeon Kyun Park (박연균)](https://www.worldcubeassociation.org/persons/2016PARK10) | **1:17.05** | Republic of Korea | [Silent Korea Open 2026](https://www.worldcubeassociation.org/competitions/SilentKoreaOpen2026) | DNF, 1:17.05, DNF |
+| [Jack McDougall](https://www.worldcubeassociation.org/persons/2020MCDO01) | **1:23.46** | New Zealand | [WCA Oceanic Championship 2026](https://www.worldcubeassociation.org/competitions/OC2026) | DNF, 1:43.95, 1:23.46 |
 | [Noah Swor](https://www.worldcubeassociation.org/persons/2017SWOR01) | **1:23.84** | United States | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 1:23.84, 2:01.09, 1:51.51 |
-| [Tommy Cherry](https://www.worldcubeassociation.org/persons/2015CHER07) | **1:23.87** | United States | [Mid-Atlantic Quiet Champs 2026](https://www.worldcubeassociation.org/competitions/MidAtlanticQuietChampionship2026) | DNF, 1:23.87, DNF |
 
 ### 4x4x4 Blindfolded - Average
 

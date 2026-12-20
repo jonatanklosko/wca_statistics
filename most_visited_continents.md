@@ -1,6 +1,6 @@
 ## Most visited continents
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Continents | Person |
 | ---: | :--- |
@@ -107,6 +107,7 @@
 | 4 | [Michał Pleskowicz](https://www.worldcubeassociation.org/persons/2009PLES01) |
 | 4 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
 | 4 | [Jorge Leonardo Sánchez Salazar](https://www.worldcubeassociation.org/persons/2009SALA01) |
+| 4 | [Derek Tat](https://www.worldcubeassociation.org/persons/2009TATD01) |
 | 4 | [Tse Yuet Ming (謝乙銘)](https://www.worldcubeassociation.org/persons/2009TSEM01) |
 | 4 | [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01) |
 | 4 | [Jakub Kipa](https://www.worldcubeassociation.org/persons/2010KIPA01) |

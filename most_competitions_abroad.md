@@ -1,15 +1,15 @@
 ## Most competitions abroad
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
 | 240 | [Callum James Goodyear-Jørgensen](https://www.worldcubeassociation.org/persons/2012GOOD02) |
 | 222 | [Maria Oey](https://www.worldcubeassociation.org/persons/2007OEYM01) |
-| 204 | [Glen Goh Wee Zhuan (吴洧全)](https://www.worldcubeassociation.org/persons/2015ZHUA01) |
+| 205 | [Glen Goh Wee Zhuan (吴洧全)](https://www.worldcubeassociation.org/persons/2015ZHUA01) |
 | 191 | [Ioannis Papadopoulos](https://www.worldcubeassociation.org/persons/2013PAPA01) |
 | 165 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
-| 164 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |
+| 165 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |
 | 162 | [István Kocza](https://www.worldcubeassociation.org/persons/2005KOCZ01) |
 | 162 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
 | 161 | [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) |
@@ -48,9 +48,9 @@
 | 101 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |
 | 101 | [Andrey Che](https://www.worldcubeassociation.org/persons/2015CHEA01) |
 | 101 | [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) |
-| 100 | [Max Kwok U Sam (郭愉琛)](https://www.worldcubeassociation.org/persons/2018SAMK01) |
 | 100 | [Thomas Mæhle Schmidt](https://www.worldcubeassociation.org/persons/2013SCHM02) |
 | 100 | [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) |
+| 100 | [Max Kwok U Sam (郭愉琛)](https://www.worldcubeassociation.org/persons/2018SAMK01) |
 | 99 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) |
 | 98 | [Andrea Javier](https://www.worldcubeassociation.org/persons/2010JAVI01) |
 | 98 | [Yi-Fan Wu (吳亦凡)](https://www.worldcubeassociation.org/persons/2010WUIF01) |
@@ -63,8 +63,8 @@
 | 91 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) |
 | 90 | [Peter Hugosson-Miller](https://www.worldcubeassociation.org/persons/2021HUGO01) |
 | 90 | [Lars Vandenbergh](https://www.worldcubeassociation.org/persons/2003VAND01) |
-| 89 | [Matteo Dummar](https://www.worldcubeassociation.org/persons/2017DUMM01) |
 | 89 | [Saransh Grover](https://www.worldcubeassociation.org/persons/2014GROV01) |
+| 89 | [Matteo Dummar](https://www.worldcubeassociation.org/persons/2017DUMM01) |
 | 88 | [Mohamed Ben Driss Chokri](https://www.worldcubeassociation.org/persons/2015CHOK01) |
 | 86 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 86 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
@@ -84,24 +84,24 @@
 | 77 | [Burno Chak Kwan Li (李澤堃)](https://www.worldcubeassociation.org/persons/2017KWAN05) |
 | 77 | [Ivan Li Ka Leong (李嘉亮)](https://www.worldcubeassociation.org/persons/2015LEON02) |
 | 76 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) |
-| 76 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |
-| 76 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
 | 76 | [Samuel Simko](https://www.worldcubeassociation.org/persons/2016SIMK01) |
+| 76 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
+| 76 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |
 | 75 | [Sebastiano Tronto](https://www.worldcubeassociation.org/persons/2011TRON02) |
-| 74 | [Kevin Matthews](https://www.worldcubeassociation.org/persons/2010MATT02) |
-| 74 | [DaYeong Kim (김다영)](https://www.worldcubeassociation.org/persons/2016KIMD05) |
-| 74 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
+| 75 | [Abdel Issa (عبدالرحمن عيسى)](https://www.worldcubeassociation.org/persons/2019ISSA04) |
+| 75 | [DaYeong Kim (김다영)](https://www.worldcubeassociation.org/persons/2016KIMD05) |
 | 74 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) |
-| 74 | [Abdel Issa (عبدالرحمن عيسى)](https://www.worldcubeassociation.org/persons/2019ISSA04) |
+| 74 | [Kevin Matthews](https://www.worldcubeassociation.org/persons/2010MATT02) |
+| 74 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 73 | [Mok Man Kit (莫文傑)](https://www.worldcubeassociation.org/persons/2009KITM01) |
 | 73 | [Sanio Kasumovic](https://www.worldcubeassociation.org/persons/2009KASU01) |
 | 73 | [Pablo Nicolás Oshiro Mondoñedo](https://www.worldcubeassociation.org/persons/2010MOND01) |
 | 73 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 72 | [Dušan Zakelšek](https://www.worldcubeassociation.org/persons/2012ZAKE02) |
 | 72 | [Young He (何嘉炀)](https://www.worldcubeassociation.org/persons/2014HEYO01) |
+| 72 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
 | 72 | [Oscar Luigi M. Gravador](https://www.worldcubeassociation.org/persons/2016GRAV02) |
 | 72 | [Simone Bentlage](https://www.worldcubeassociation.org/persons/2014OHLE01) |
-| 72 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
 | 72 | [Leung Yu Ching (梁宇正)](https://www.worldcubeassociation.org/persons/2008CHIN01) |
 | 71 | [Niki Placskó](https://www.worldcubeassociation.org/persons/2008PLAC01) |
 

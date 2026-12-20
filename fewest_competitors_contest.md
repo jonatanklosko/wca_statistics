@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -257,6 +257,7 @@
 | 8 | [Oregon State PBQ 2026](https://www.worldcubeassociation.org/competitions/OregonStatePBQ2026) |
 | 8 | [Pavlodar Open 2025](https://www.worldcubeassociation.org/competitions/PavlodarOpen2025) |
 | 8 | [PBQtah Sandy Summer 2019](https://www.worldcubeassociation.org/competitions/PBQtahSandySummer2019) |
+| 8 | [Please Be Quiet Bergen 2026](https://www.worldcubeassociation.org/competitions/PleaseBeQuietBergen2026) |
 | 8 | [Please Be Quiet Odivelas II 2026](https://www.worldcubeassociation.org/competitions/PleaseBeQuietOdivelasII2026) |
 | 8 | [Please Be Quiet Reno 2025](https://www.worldcubeassociation.org/competitions/PleaseBeQuietReno2025) |
 | 8 | [Please Be Quiet Thailand 2025](https://www.worldcubeassociation.org/competitions/PleaseBeQuietThailand2025) |
@@ -782,6 +783,7 @@
 | 12 | [Saipan Open 2026](https://www.worldcubeassociation.org/competitions/SaipanOpen2026) |
 | 12 | [Samyak Cube Open 2019](https://www.worldcubeassociation.org/competitions/SamyakCubeOpen2019) |
 | 12 | [San Gil Plaza V 2026](https://www.worldcubeassociation.org/competitions/SanGilPlazaV2026) |
+| 12 | [San Gil Plaza Xmas 2026](https://www.worldcubeassociation.org/competitions/SanGilPlazaXmas2026) |
 | 12 | [Shhherborn Summer 2026](https://www.worldcubeassociation.org/competitions/ShhherbornSummer2026) |
 | 12 | [Silence in Cebu 2022](https://www.worldcubeassociation.org/competitions/SilenceinCebu2022) |
 | 12 | [Silencio en Q'umarkaj 2026](https://www.worldcubeassociation.org/competitions/SilencioenQumarkaj2026) |

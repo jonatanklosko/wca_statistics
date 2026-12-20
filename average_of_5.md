@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### Rubik's Cube
@@ -61,8 +61,8 @@
 | 36.75 | [Kai-Wen Wang (王楷文)](https://www.worldcubeassociation.org/persons/2015WANG09) | 44.40, 34.49, 34.16, 37.95, 37.82 |
 | 36.77 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | 36.70, 37.60, 36.01, 42.44, 35.78 |
 | 37.75 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | 37.66, DNF, 39.31, 36.29, 34.97 |
+| 38.10 | [Andrew Feng](https://www.worldcubeassociation.org/persons/2020FENG02) | 34.53, 36.02, 41.29, 39.06, 39.23 |
 | 38.37 | [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | 37.25, 37.26, 43.26, 38.22, 39.64 |
-| 39.17 | [Patrick Ponce](https://www.worldcubeassociation.org/persons/2012PONC02) | 38.38, 45.55, 40.89, 38.24, 35.03 |
 
 ### 6x6x6 Cube
 
@@ -145,9 +145,9 @@
 | ---: | :--- | :--- |
 | 23.40 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | 22.47, 24.29, 23.57, 23.73, 22.91 |
 | 23.73 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | 23.28, 26.87, 22.97, 24.68, 23.24 |
+| 24.58 | [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | 21.71, 24.83, 30.35, 25.19, 23.73 |
 | 24.72 | [Leandro Martín López](https://www.worldcubeassociation.org/persons/2018LOPE22) | 24.88, 24.03, 29.94, 23.39, 25.25 |
 | 25.19 | [Stephanie Rose Martin](https://www.worldcubeassociation.org/persons/2023MARA10) | 23.76, 25.40, 25.09, 26.36, 25.08 |
-| 25.77 | [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | 27.82, 26.60, 25.38, 24.15, 25.32 |
 | 25.88 | [Aidan Grainger](https://www.worldcubeassociation.org/persons/2018GRAI01) | 32.91, 24.85, 25.90, 23.78, 26.90 |
 | 26.12 | [Tristan Chua Yong](https://www.worldcubeassociation.org/persons/2016YONG02) | 25.69, 26.87, 25.21, DNF, 25.79 |
 | 27.25 | [Matthew Liong](https://www.worldcubeassociation.org/persons/2023LION02) | 27.61, 28.68, 26.22, 26.57, 27.57 |
@@ -182,7 +182,7 @@
 | 2.39 | [Ivan ThanhDanh Duong](https://www.worldcubeassociation.org/persons/2022DUON09) | 2.18, 2.47, 3.05, 2.51, 2.12 |
 | 2.40 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 2.19, 2.49, 3.67, 2.45, 2.27 |
 | 2.41 | [Eryk Kasperek](https://www.worldcubeassociation.org/persons/2021KASP01) | 2.33, 2.32, 2.25, 2.97, 2.58 |
-| 2.50 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.82, 2.46, 2.48, 2.35, 2.57 |
+| 2.49 | [Dylan Heerikhuisen](https://www.worldcubeassociation.org/persons/2022HEER01) | 2.28, 2.44, 4.78, 2.75, 2.24 |
 
 ### Skewb
 
@@ -210,9 +210,9 @@
 | 4.98 | [Brendyn Dunagan](https://www.worldcubeassociation.org/persons/2021DUNA01) | 4.39, 4.53, 4.71, 8.59, 5.69 |
 | 5.03 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) | 5.37, 5.23, 9.93, 4.23, 4.49 |
 | 5.08 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | 4.88, 5.07, 7.51, 5.30, 4.59 |
+| 5.14 | [Alessandro Ricci](https://www.worldcubeassociation.org/persons/2018RICC02) | 5.74, 4.82, 5.58, 5.01, 4.62 |
 | 5.16 | [David Epstein](https://www.worldcubeassociation.org/persons/2016EPST02) | 5.16, 4.99, 4.76, 6.10, 5.34 |
 | 5.17 | [Liu Yik Yung (劉益融)](https://www.worldcubeassociation.org/persons/2023YUNG02) | 8.55, 5.68, 5.17, 4.65, 4.18 |
-| 5.33 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) | 4.77, 5.59, 6.48, 5.59, 4.80 |
 
 ### 4x4x4 Blindfolded
 

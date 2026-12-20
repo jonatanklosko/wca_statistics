@@ -1,7 +1,7 @@
 ## Most records delegated
 
 *Note: Counts World Records (WR), Continental Records (CR), and National Records (NR) achieved in competitions where the person was the official delegate.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | Records | WR | CR | NR | Delegate |
 | ---: | ---: | ---: | ---: | :--- |
@@ -20,10 +20,10 @@
 | 879 | 7 | 33 | 839 | [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) |
 | 839 | 9 | 46 | 784 | [Zhou Yichen (周奕臣)](https://www.worldcubeassociation.org/persons/2009YICH01) |
 | 838 | 5 | 22 | 811 | [Oleg Gritsenko](https://www.worldcubeassociation.org/persons/2011GRIT01) |
-| 753 | 4 | 47 | 702 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
+| 756 | 4 | 48 | 704 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
 | 742 | 5 | 16 | 721 | [Anders Berggren](https://www.worldcubeassociation.org/persons/2011BERG02) |
 | 729 | 13 | 58 | 658 | [Wang Junwen (王俊文)](https://www.worldcubeassociation.org/persons/2009JUNW01) |
-| 722 | 4 | 31 | 687 | [Simone Cantarelli](https://www.worldcubeassociation.org/persons/2012CANT02) |
+| 725 | 4 | 32 | 689 | [Simone Cantarelli](https://www.worldcubeassociation.org/persons/2012CANT02) |
 | 712 | 16 | 105 | 591 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) |
 | 699 | 2 | 12 | 685 | [Jernej Omulec](https://www.worldcubeassociation.org/persons/2010OMUL01) |
 | 687 | 8 | 54 | 625 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) |
@@ -34,9 +34,9 @@
 | 659 | 8 | 70 | 581 | [Sam Spendla](https://www.worldcubeassociation.org/persons/2015SPEN01) |
 | 658 | 9 | 58 | 591 | [Chia-Leo Lin (林珈樂)](https://www.worldcubeassociation.org/persons/2006LINC01) |
 | 647 | 6 | 24 | 617 | [Niki Placskó](https://www.worldcubeassociation.org/persons/2008PLAC01) |
-| 629 | 0 | 0 | 629 | [Mihai Căpăţinescu](https://www.worldcubeassociation.org/persons/2012CAPA01) |
+| 643 | 9 | 84 | 550 | [Alex Asbery](https://www.worldcubeassociation.org/persons/2013ASBE01) |
+| 630 | 0 | 0 | 630 | [Mihai Căpăţinescu](https://www.worldcubeassociation.org/persons/2012CAPA01) |
 | 628 | 12 | 36 | 580 | [Leow Yi Jun (廖艺畯)](https://www.worldcubeassociation.org/persons/2010JUNL02) |
-| 624 | 8 | 80 | 536 | [Alex Asbery](https://www.worldcubeassociation.org/persons/2013ASBE01) |
 | 591 | 3 | 38 | 550 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 585 | 15 | 33 | 537 | [Sarah Strong](https://www.worldcubeassociation.org/persons/2007STRO01) |
 | 585 | 7 | 15 | 563 | [Ilya Tsiareshka](https://www.worldcubeassociation.org/persons/2012TERE01) |

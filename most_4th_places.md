@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
@@ -9,7 +9,7 @@
 | 296 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) |
 | 290 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 264 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
-| 222 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
+| 223 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
 | 218 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) |
 | 206 | [Walker Welch](https://www.worldcubeassociation.org/persons/2011WELC01) |
 | 201 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
@@ -26,32 +26,32 @@
 | 160 | [Helmer Ewert](https://www.worldcubeassociation.org/persons/2015EWER01) |
 | 159 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 159 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
-| 158 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |
+| 159 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |
 | 155 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
 | 154 | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) |
 | 150 | [Joseph Daniel Blas Sanchez](https://www.worldcubeassociation.org/persons/2016SANC08) |
 | 148 | [Szabolcs Szántai](https://www.worldcubeassociation.org/persons/2016SZAN01) |
+| 148 | [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) |
 | 148 | [Paul Mahvi](https://www.worldcubeassociation.org/persons/2012MAHV01) |
 | 147 | [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) |
-| 147 | [Zeke Mackay](https://www.worldcubeassociation.org/persons/2015MACK06) |
 | 146 | [Callum Hales-Jepp](https://www.worldcubeassociation.org/persons/2012HALE01) |
 | 144 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 140 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
 | 137 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) |
-| 136 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
 | 136 | [Lucas Déglise](https://www.worldcubeassociation.org/persons/2015DEGL01) |
+| 136 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
 | 135 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 134 | [Antto Pitkänen](https://www.worldcubeassociation.org/persons/2017PITK01) |
-| 132 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) |
 | 132 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
+| 132 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) |
 | 130 | [Blake Thompson](https://www.worldcubeassociation.org/persons/2010THOM03) |
 | 129 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
 | 129 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
 | 128 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) |
 | 127 | [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) |
 | 127 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) |
+| 127 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
 | 126 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) |
-| 125 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
 | 125 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | 125 | [Cham J. Chambers](https://www.worldcubeassociation.org/persons/2017CHAM09) |
 | 124 | [James Hildreth](https://www.worldcubeassociation.org/persons/2009HILD01) |

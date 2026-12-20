@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 16 December 2026*
+*Updated on 19 December 2026*
 
 
 ### Rubik's Cube
@@ -61,8 +61,8 @@
 | 38.06 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | 37.37, 41.32, 34.24, 40.54, 39.42, 36.70, 37.60, 36.01, 42.44, 35.78, 38.68, 37.21 |
 | 38.35 | [Kai-Wen Wang (王楷文)](https://www.worldcubeassociation.org/persons/2015WANG09) | 40.52, 34.82, 40.12, 36.76, 39.67, 43.31, 38.02, 44.40, 34.49, 34.16, 37.95, 37.82 |
 | 39.62 | [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | 41.44, 40.21, 40.75, 46.88, 37.25, 37.26, 43.26, 38.22, 39.64, 38.66, 38.20, 38.56 |
+| 39.78 | [Andrew Feng](https://www.worldcubeassociation.org/persons/2020FENG02) | 34.53, 36.02, 41.29, 39.06, 39.23, 42.00, 40.71, 42.79, 36.69, 49.16, 38.43, 41.56 |
 | 39.96 | [Matty Hiroto Inaba](https://www.worldcubeassociation.org/persons/2016INAB01) | 38.26, 39.88, 38.17, 46.92, 41.74, 38.61, 42.76, 39.76, 42.10, 37.53, 38.53, 39.75 |
-| 40.04 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | 37.66, DNF, 39.31, 36.29, 34.97, 38.76, 47.79, 40.31, 39.46, 40.22, 40.08, 40.56 |
 
 ### 6x6x6 Cube
 
@@ -98,8 +98,8 @@
 
 | Ao12 | Person | Times |
 | ---: | :--- | :--- |
+| 14.46 | [Charlie Eggins](https://www.worldcubeassociation.org/persons/2019EGGI02) | 12.58, 15.94, 15.20, 13.55, 13.82, 14.68, 14.15, DNF, 13.46, 13.83, 13.86, 16.09 |
 | 14.77 | [Tommy Cherry](https://www.worldcubeassociation.org/persons/2015CHER07) | 14.19, 16.84, 13.99, 15.91, 14.17, DNF, 14.78, 13.68, 14.48, 13.60, 13.75, 15.87 |
-| 15.69 | [Charlie Eggins](https://www.worldcubeassociation.org/persons/2019EGGI02) | 14.41, DNF, 15.75, 14.51, 14.89, 14.55, 18.28, 13.73, 13.81, 16.74, 14.66, 19.25 |
 | 16.39 | [Manuel Gutman](https://www.worldcubeassociation.org/persons/2017GUTM01) | 18.22, 15.83, 16.95, 15.72, 15.39, 16.15, 16.22, 17.24, 14.57, 15.67, 17.56, 17.20 |
 | 16.45 | [Elliott Kobelansky](https://www.worldcubeassociation.org/persons/2019KOBE03) | 15.29, 14.15, 15.70, DNF, 16.72, 17.30, 17.16, 18.01, 15.99, 14.17, 16.55, 17.58 |
 | 16.81 | [Yifan Wang (王逸帆)](https://www.worldcubeassociation.org/persons/2017WANY29) | 14.53, 18.29, 17.10, 15.62, 17.05, 18.34, 15.07, DNF, 15.62, 18.42, 18.05, 14.57 |
@@ -145,10 +145,10 @@
 | ---: | :--- | :--- |
 | 24.00 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | 23.06, 22.47, 24.29, 23.57, 23.73, 22.91, 25.87, 26.72, 22.22, 24.04, 25.10, 24.94 |
 | 24.87 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | 24.18, 25.74, 24.58, 27.15, 22.86, 25.38, 22.93, 26.29, 25.03, 27.75, 23.49, 23.94 |
+| 24.94 | [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | 24.60, 26.38, 24.85, 23.17, 25.89, 24.87, 25.84, 21.71, 24.83, 30.35, 25.19, 23.73 |
 | 25.77 | [Leandro Martín López](https://www.worldcubeassociation.org/persons/2018LOPE22) | 26.84, 27.31, 26.75, 24.88, 24.03, 29.94, 23.39, 25.25, 27.74, 26.42, 24.63, 23.84 |
 | 25.86 | [Stephanie Rose Martin](https://www.worldcubeassociation.org/persons/2023MARA10) | 26.64, 27.74, 23.76, 25.40, 25.09, 26.36, 25.08, 26.27, 26.56, 26.00, 23.53, 27.46 |
 | 26.94 | [Aidan Grainger](https://www.worldcubeassociation.org/persons/2018GRAI01) | 27.72, 26.22, 24.39, 26.91, 26.25, 29.44, 28.05, 27.49, 26.58, 27.96, 27.87, 24.21 |
-| 27.43 | [Alexander Vujcich](https://www.worldcubeassociation.org/persons/2019VUJC01) | 26.30, 22.32, 29.66, 26.70, 28.08, 30.97, 27.67, 25.91, 28.03, 24.95, 27.76, 29.27 |
 | 27.61 | [Tristan Chua Yong](https://www.worldcubeassociation.org/persons/2016YONG02) | 28.54, 29.26, 26.83, 28.20, 25.69, 26.87, 25.21, DNF, 25.79, 32.35, 24.63, 27.37 |
 | 28.18 | [Matthew Liong](https://www.worldcubeassociation.org/persons/2023LION02) | 29.56, 27.50, 27.43, 35.37, 27.61, 28.68, 26.22, 26.57, 27.57, 30.30, 28.57, 27.97 |
 | 28.55 | [Alexei Sinyavin](https://www.worldcubeassociation.org/persons/2016SINY01) | 25.21, 34.28, 24.74, 26.94, 31.54, 27.92, 26.97, 31.01, 30.38, 29.93, 25.37, 30.25 |
@@ -180,9 +180,9 @@
 | 2.59 | [Karl Abarquez](https://www.worldcubeassociation.org/persons/2023ABAR02) | 2.14, 3.27, 2.75, 2.82, 2.46, 2.48, 2.35, 2.57, 2.68, 2.85, 2.70, 2.25 |
 | 2.65 | [Alessandro Diomampo](https://www.worldcubeassociation.org/persons/2023DIOM01) | 2.38, 2.80, 2.46, 2.35, 2.16, 6.45, 2.43, 2.35, 3.27, 3.08, 2.85, 2.53 |
 | 2.70 | [Ivan ThanhDanh Duong](https://www.worldcubeassociation.org/persons/2022DUON09) | 2.72, 2.18, 2.47, 3.05, 2.51, 2.12, 3.03, 2.44, 2.89, 4.49, 3.30, 2.39 |
+| 2.72 | [Dylan Heerikhuisen](https://www.worldcubeassociation.org/persons/2022HEER01) | 2.49, 2.28, 2.44, 4.78, 2.75, 2.24, 2.55, 2.35, 4.06, 2.78, 2.39, 3.09 |
 | 2.74 | [Eryk Kasperek](https://www.worldcubeassociation.org/persons/2021KASP01) | 2.33, 2.32, 2.25, 2.97, 2.58, 2.83, 2.85, DNF, 2.00, 3.60, 2.99, 2.63 |
 | 2.74 | [Jonathan Wang (王嘉洺)](https://www.worldcubeassociation.org/persons/2022WANG23) | 2.31, 2.40, 2.92, 3.08, 2.70, DNF, 2.60, 2.86, 3.06, 2.49, 2.64, 2.68 |
-| 2.78 | [Antoni Stojek](https://www.worldcubeassociation.org/persons/2022STOJ03) | 2.95, 2.62, 3.31, 3.72, 2.70, 2.35, 2.22, 2.26, 2.64, 3.16, 3.05, 2.76 |
 
 ### Skewb
 

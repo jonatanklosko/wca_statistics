@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -131,7 +131,7 @@
 | 7.54 | [Zhen Chen (陈震)](https://www.worldcubeassociation.org/persons/2023CHEN30) | 7.33, 7.67, 8.18, 7.27, 7.07, 6.12, 9.48, 6.64, 6.57, 9.32, 7.29, 7.63, 8.32, 7.02, 6.91, 7.93, 8.52, 6.49, 8.88, 7.35, 7.00, 8.78, 7.69, 7.58, 6.80 |
 | 8.37 | [Crimson Arradaza](https://www.worldcubeassociation.org/persons/2023ARRA01) | 8.26, 8.09, 8.28, DNF, 11.10, 9.02, 8.68, 9.94, 7.26, 8.04, 8.11, 7.82, 8.21, 7.68, 8.46, 6.76, 10.82, 8.47, 9.82, 7.47, 8.18, 7.97, 8.02, 7.16, 6.82 |
 | 8.42 | [Nicholas Archer](https://www.worldcubeassociation.org/persons/2020ARCH01) | 7.82, 7.27, 9.64, 8.31, 6.96, 8.83, 12.88, 9.66, 9.13, 7.92, 10.60, 9.37, 7.94, 6.59, 8.79, 8.38, 8.10, 7.77, 8.28, 8.92, 8.28, 8.16, 8.66, 7.86, 7.77 |
-| 8.56 | [Eden Robinson-Rechavi](https://www.worldcubeassociation.org/persons/2022ROBI05) | 8.42, 9.23, 10.17, 7.52, 10.30, 9.12, 8.23, 8.21, 9.57, 8.96, 6.88, 8.76, 7.30, 8.65, 8.11, 9.93, 8.77, 9.63, 8.82, 8.37, 7.10, 6.92, 9.13, 8.62, 7.34 |
+| 8.54 | [Eden Robinson-Rechavi](https://www.worldcubeassociation.org/persons/2022ROBI05) | 7.52, 10.30, 9.12, 8.23, 8.21, 9.57, 8.96, 6.88, 8.76, 7.30, 8.65, 8.11, 9.93, 8.77, 9.63, 8.82, 8.37, 7.10, 6.92, 9.13, 8.62, 7.34, 9.33, 9.08, 8.75 |
 | 8.64 | [Dwyane Ramos](https://www.worldcubeassociation.org/persons/2019RAMO05) | 7.07, 8.88, 10.02, 8.71, 10.24, 8.45, 6.76, 8.08, 8.51, 8.35, 8.85, 9.41, 8.08, 11.76, 7.56, 13.49, 9.44, 8.22, 9.47, 8.53, 8.77, 8.16, 8.77, 7.61, 7.25 |
 | 8.76 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | 7.45, 8.54, 10.76, 9.23, 8.71, 7.79, 9.06, 10.11, 8.09, 8.41, 7.64, 9.34, 8.20, 8.10, 6.87, 10.26, 10.45, 9.61, 8.66, 8.35, 7.12, 9.28, 9.87, 8.59, 8.66 |
 | 8.79 | [Radosław Marcinek](https://www.worldcubeassociation.org/persons/2022MARC05) | 8.81, 9.37, 8.06, 8.82, 8.72, 6.17, 11.90, 10.20, 7.58, 8.55, 10.49, 8.97, 8.35, 9.04, 8.40, 8.30, 9.33, 8.34, 9.59, 8.16, 8.62, 8.70, 10.30, 8.45, 7.34 |

@@ -1,6 +1,6 @@
 ## Longest time to achieve sub 10 3x3x3 average
 
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Person | Years |
 | :--- | ---: |
@@ -32,7 +32,7 @@
 | [Swaminathan Chandrasekaran](https://www.worldcubeassociation.org/persons/2011CHAN13) | 14.07 |
 | [Kamil Fiedoruk](https://www.worldcubeassociation.org/persons/2012FIED01) | 13.95 |
 | [Wu Chun Yin (胡俊賢)](https://www.worldcubeassociation.org/persons/2012YINW01) | 13.94 |
-| [William Boards](https://www.worldcubeassociation.org/persons/2009BOAR01) | 13.93 |
+| [William Edward Boards IV](https://www.worldcubeassociation.org/persons/2009BOAR01) | 13.93 |
 | [Hana Nakano](https://www.worldcubeassociation.org/persons/2009DAVI01) | 13.84 |
 | [Marco Rota](https://www.worldcubeassociation.org/persons/2009ROTA01) | 13.83 |
 | [Alex McIntosh](https://www.worldcubeassociation.org/persons/2013MCIN01) | 13.80 |

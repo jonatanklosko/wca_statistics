@@ -1,15 +1,15 @@
 ## Name parts count
 
 *Note: Local names within parentheses are ignored.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Parts | People | Countries of origin |
 | :--: | ---: | :--- |
-| 1 | 516 | India *(28.10 %)*, Indonesia *(19.96 %)*, United States *(10.27 %)*, China *(5.62 %)*, Canada *(2.91 %)* |
-| 2 | 223009 | United States *(25.54 %)*, China *(13.61 %)*, India *(7.32 %)*, Australia *(5.04 %)*, Canada *(4.51 %)* |
-| 3 | 51821 | United States *(11.99 %)*, India *(9.26 %)*, Spain *(8.13 %)*, Brazil *(7.23 %)*, Philippines *(5.69 %)* |
-| 4 | 26576 | Brazil *(14.39 %)*, Colombia *(12.60 %)*, Mexico *(9.38 %)*, Peru *(9.34 %)*, Philippines *(7.61 %)* |
-| 5 | 3467 | Brazil *(53.62 %)*, Malaysia *(11.74 %)*, Philippines *(5.77 %)*, Peru *(4.73 %)*, Spain *(2.91 %)* |
+| 1 | 519 | India *(28.32 %)*, Indonesia *(19.85 %)*, United States *(10.21 %)*, China *(5.59 %)*, Canada *(2.89 %)* |
+| 2 | 223204 | United States *(25.56 %)*, China *(13.60 %)*, India *(7.32 %)*, Australia *(5.04 %)*, Canada *(4.51 %)* |
+| 3 | 51865 | United States *(12.00 %)*, India *(9.26 %)*, Spain *(8.12 %)*, Brazil *(7.23 %)*, Philippines *(5.73 %)* |
+| 4 | 26606 | Brazil *(14.37 %)*, Colombia *(12.59 %)*, Mexico *(9.37 %)*, Peru *(9.34 %)*, Philippines *(7.70 %)* |
+| 5 | 3469 | Brazil *(53.59 %)*, Malaysia *(11.73 %)*, Philippines *(5.82 %)*, Peru *(4.73 %)*, Spain *(2.91 %)* |
 | 6 | 744 | Brazil *(41.94 %)*, Malaysia *(32.93 %)*, Mexico *(4.17 %)*, Peru *(4.03 %)*, Colombia *(1.48 %)* |
 | 7 | 88 | Brazil *(43.18 %)*, Malaysia *(38.64 %)*, Portugal *(7.95 %)*, Egypt *(2.27 %)*, Spain *(1.14 %)* |
 | 8 | 12 | Brazil *(33.33 %)*, Malaysia *(33.33 %)*, Dominican Republic *(8.33 %)*, Egypt *(8.33 %)*, Angola *(8.33 %)* |

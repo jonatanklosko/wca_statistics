@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -53,8 +53,8 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
+| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **0.83** | Poland | [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026) | 0.84, DNF, 0.65, 0.73, 0.93 |
 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | **0.86** | United States | [Cubing the Coast MS 2026](https://www.worldcubeassociation.org/competitions/CubingtheCoastMS2026) | 0.85, 2.97, 0.81, 0.91, 0.66 |
-| [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **0.86** | Poland | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 0.81, 0.77, 1.08, 0.89, 0.89 |
 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | **0.88** | United States | [River Hill Fall 2026](https://www.worldcubeassociation.org/competitions/RiverHillFall2026) | 1.10, 0.92, 0.79, 0.63, 0.94 |
 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | **0.90** | China | [Singapore Championship 2026](https://www.worldcubeassociation.org/competitions/SingaporeChampionship2026) | 1.01, 0.91, 0.77, 0.52, 1.59 |
 | [Nigel Phang](https://www.worldcubeassociation.org/persons/2022PHAN03) | **0.94** | Singapore | [Singapore Warm Up January 2026](https://www.worldcubeassociation.org/competitions/SingaporeWarmUpJanuary2026) | 1.11, 0.78, 0.89, 0.83, 1.65 |
@@ -449,10 +449,10 @@
 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **1:36.73** | Sweden | [Jonsered Open 2026](https://www.worldcubeassociation.org/competitions/JonseredOpen2026) | 1:24.96, 1:38.37, 1:46.85 |
 | [Liam Chen](https://www.worldcubeassociation.org/persons/2014CHEN37) | **1:42.15** | United States | [Multi Mayhem VA 2026](https://www.worldcubeassociation.org/competitions/MultiMayhemVA2026) | 1:38.06, 1:47.91, 1:40.49 |
 | [Charlie Eggins](https://www.worldcubeassociation.org/persons/2019EGGI02) | **1:44.10** | Australia | [Cubing at The Cube 2026](https://www.worldcubeassociation.org/competitions/CubingatTheCube2026) | 1:48.64, 1:33.13, 1:50.52 |
+| [Elijah Mok](https://www.worldcubeassociation.org/persons/2022MOKE01) | **1:44.26** | Canada | [I Hope It's Solved Edmonton 2026](https://www.worldcubeassociation.org/competitions/IHopeItsSolvedEdmonton2026) | 1:49.83, 1:40.07, 1:42.88 |
 | [Daniel Wang](https://www.worldcubeassociation.org/persons/2022WANG06) | **1:45.36** | Australia | [Ljubljana Big & Blind 2026](https://www.worldcubeassociation.org/competitions/LjubljanaBigBlind2026) | 1:37.56, 1:42.56, 1:55.96 |
 | [Noah Swor](https://www.worldcubeassociation.org/persons/2017SWOR01) | **1:45.48** | United States | [NAC 2026](https://www.worldcubeassociation.org/competitions/NAC2026) | 1:23.84, 2:01.09, 1:51.51 |
 | [Zhe Wang (王哲)](https://www.worldcubeassociation.org/persons/2019WANZ21) | **1:46.16** | China | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026) | 1:56.03, 1:48.71, 1:33.74 |
-| [Graham Siggins](https://www.worldcubeassociation.org/persons/2016SIGG01) | **1:46.37** | United States | [Multi Mayhem VA 2026](https://www.worldcubeassociation.org/competitions/MultiMayhemVA2026) | 1:36.08, 1:40.36, 2:02.66 |
 
 ### 5x5x5 Blindfolded - Single
 
@@ -462,7 +462,7 @@
 | [Hill Pong Yong Feng](https://www.worldcubeassociation.org/persons/2017FENG10) | **2:07.11** | Malaysia | [Selangor PBQ 2026](https://www.worldcubeassociation.org/competitions/SelangorPBQ2026) | 2:44.59, 2:07.11, 2:40.81 |
 | [Ryan Eckersley](https://www.worldcubeassociation.org/persons/2019ECKE02) | **2:30.97** | United Kingdom | [Wakefield Summer 2026](https://www.worldcubeassociation.org/competitions/WakefieldSummer2026) | 3:14.17, 2:30.97, 3:13.06 |
 | [Ezra Hirschi](https://www.worldcubeassociation.org/persons/2019HIRS01) | **2:39.37** | Switzerland | [BL&D BLD Dornach 2026](https://www.worldcubeassociation.org/competitions/BLDBLDDornach2026) | 2:39.37, DNF, DNF |
-| [Simon Praschl](https://www.worldcubeassociation.org/persons/2021PRAS02) | **2:50.02** | Austria | [BLD Dobřejovice V 2026](https://www.worldcubeassociation.org/competitions/BlindLeagueDobrejoviceV2026) | 2:50.02, 3:57.68, DNF |
+| [Simon Praschl](https://www.worldcubeassociation.org/persons/2021PRAS02) | **2:49.07** | Austria | [BLD Dobřejovice Final 2026](https://www.worldcubeassociation.org/competitions/BlindLeagueDobrejoviceFinal2026) | 2:49.07, DNF, DNF |
 | [Graham Siggins](https://www.worldcubeassociation.org/persons/2016SIGG01) | **3:05.94** | United States | [Multi Mayhem VA 2026](https://www.worldcubeassociation.org/competitions/MultiMayhemVA2026) | 3:05.94, DNF, DNF |
 | [AJ Smith](https://www.worldcubeassociation.org/persons/2019SMIT36) | **3:08.74** | Australia | [Perth Favourites Evening II 2026](https://www.worldcubeassociation.org/competitions/PerthFavouritesEveningII2026) | 3:08.74, DNF, DNF |
 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **3:09.09** | Sweden | [Headache in Kode 2026](https://www.worldcubeassociation.org/competitions/HeadacheinKode2026) | 5:27.97, 3:34.89, 3:09.09 |
@@ -488,8 +488,8 @@
 
 | Person | Result | Country | Competition | Details |
 | :--- | ---: | :--- | :--- | :--- |
+| [Ezra Hirschi](https://www.worldcubeassociation.org/persons/2019HIRS01) | **62/64 57:05** | Switzerland | [Swisscubing Cup Final 2026](https://www.worldcubeassociation.org/competitions/SwisscubingCupFinal2026) | 62/64 57:05 |
 | [Andrew Tao](https://www.worldcubeassociation.org/persons/2022TAOA01) | **62/64 59:27** | United States | [Don't DNF Dallas 2026](https://www.worldcubeassociation.org/competitions/DontDNFDallas2026) | 62/64 59:27 |
-| [Ezra Hirschi](https://www.worldcubeassociation.org/persons/2019HIRS01) | **62/64 59:56** | Switzerland | [Kewbz UK BLD Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKBLDChampionship2026) | 49/58 53:51, 49/60 58:21, 62/64 59:56 |
 | [Graham Siggins](https://www.worldcubeassociation.org/persons/2016SIGG01) | **61/64 59:48** | United States | [UCSD PBQ 2026](https://www.worldcubeassociation.org/competitions/UCSDPBQ2026) | 61/64 59:48, 45/64 1:00:00 |
 | [Krzysztof Bober](https://www.worldcubeassociation.org/persons/2013BOBE01) | **55/56 58:27** | Poland | [BrizZon Side Open IV 2026](https://www.worldcubeassociation.org/competitions/BrizZonSideOpenIV2026) | 32/51 58:51, 55/56 58:27 |
 | [Rowe Hessler](https://www.worldcubeassociation.org/persons/2007HESS01) | **61/68 58:32** | United States | [New York Multimate PBQ V 2026](https://www.worldcubeassociation.org/competitions/NewYorkMultimatePBQV2026) | 46/68 59:35, 60/68 57:59, 61/68 58:32 |

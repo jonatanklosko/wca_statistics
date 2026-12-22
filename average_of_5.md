@@ -1,7 +1,7 @@
 ## Average of 5
 
 *Note: 5 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 
 ### Rubik's Cube
@@ -25,7 +25,7 @@
 | ---: | :--- | :--- |
 | 0.83 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | 1.13, 0.69, 0.84, 0.82, 0.84 |
 | 0.83 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | 0.85, 0.79, 0.85, 1.99, 0.70 |
-| 0.86 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.81, 0.77, 1.08, 0.89, 0.89 |
+| 0.83 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.84, DNF, 0.65, 0.73, 0.93 |
 | 0.88 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | 1.10, 0.92, 0.79, 0.63, 0.94 |
 | 0.89 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | 0.72, 2.09, 0.92, 0.86, 0.89 |
 | 0.89 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 1.11, 0.89, 1.59, 0.65, 0.67 |
@@ -164,10 +164,10 @@
 | 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1.36, 0.98, 1.13, 2.63, 1.40 |
 | 1.33 | [Parker Trager](https://www.worldcubeassociation.org/persons/2016TRAG01) | 1.05, 1.29, 1.35, 2.58, 1.36 |
 | 1.36 | [Michael Nielsen](https://www.worldcubeassociation.org/persons/2017NIEL03) | 1.25, 0.98, 1.48, 1.90, 1.36 |
+| 1.36 | [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) | 3.54, 1.10, 1.22, 1.75, 0.93 |
 | 1.37 | [Owen Yepeng Sun (孙叶芃)](https://www.worldcubeassociation.org/persons/2017SUNY01) | 1.54, 2.94, 1.41, 1.16, 1.14 |
 | 1.38 | [Jeriyah Griffin](https://www.worldcubeassociation.org/persons/2023GRIF07) | 0.79, 1.33, 1.41, 1.85, 1.40 |
 | 1.39 | [Clem Tucker](https://www.worldcubeassociation.org/persons/2022TUCK09) | 1.63, 1.21, 1.33, 1.88, 1.15 |
-| 1.40 | [Hrishikesh Kakati](https://www.worldcubeassociation.org/persons/2022KAKA01) | 1.48, 2.63, 1.21, 1.16, 1.50 |
 
 ### Rubik's Clock
 

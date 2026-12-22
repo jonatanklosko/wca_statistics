@@ -1,7 +1,7 @@
 ## Best medal collection from abroad by person
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 19 December 2026*
+*Updated on 22 December 2026*
 
 | Person | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
@@ -13,13 +13,13 @@
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **276** | 37 | 14 | 327 |
 | [Sebastian Weyer](https://www.worldcubeassociation.org/persons/2010WEYE02) | **246** | 74 | 37 | 357 |
 | [Antonie Paterakis](https://www.worldcubeassociation.org/persons/2012PATE01) | **240** | 186 | 142 | 568 |
-| [Andrey Che](https://www.worldcubeassociation.org/persons/2015CHEA01) | **231** | 143 | 63 | 437 |
+| [Andrey Che](https://www.worldcubeassociation.org/persons/2015CHEA01) | **232** | 144 | 65 | 441 |
 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) | **216** | 80 | 44 | 340 |
 | [Feliks Zemdegs](https://www.worldcubeassociation.org/persons/2009ZEMD01) | **206** | 62 | 21 | 289 |
 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) | **164** | 127 | 66 | 357 |
 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **164** | 112 | 89 | 365 |
 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) | **156** | 166 | 142 | 464 |
-| [Martin Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA02) | **150** | 79 | 43 | 272 |
+| [Martin Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA02) | **154** | 80 | 46 | 280 |
 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | **148** | 48 | 26 | 222 |
 | [Firstian Fushada (符逢城)](https://www.worldcubeassociation.org/persons/2015FUSH01) | **147** | 164 | 95 | 406 |
 | [Patrick Ponce](https://www.worldcubeassociation.org/persons/2012PONC02) | **146** | 47 | 18 | 211 |
@@ -66,16 +66,17 @@
 | [Elian Beguec](https://www.worldcubeassociation.org/persons/2014BEGU01) | **63** | 34 | 27 | 124 |
 | [Kevin Hays](https://www.worldcubeassociation.org/persons/2009HAYS01) | **62** | 24 | 13 | 99 |
 | [Matic Omulec](https://www.worldcubeassociation.org/persons/2010OMUL02) | **60** | 73 | 82 | 215 |
-| [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) | **60** | 59 | 47 | 166 |
+| [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) | **60** | 60 | 48 | 168 |
+| [Kevin Gerhardt](https://www.worldcubeassociation.org/persons/2013GERH01) | **60** | 40 | 43 | 143 |
 | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | **60** | 6 | 3 | 69 |
 | [David Vujasić](https://www.worldcubeassociation.org/persons/2015VUJA01) | **59** | 76 | 59 | 194 |
 | [Olivér Perge](https://www.worldcubeassociation.org/persons/2007PERG01) | **59** | 66 | 67 | 192 |
-| [Kevin Gerhardt](https://www.worldcubeassociation.org/persons/2013GERH01) | **59** | 38 | 41 | 138 |
+| [Simon Praschl](https://www.worldcubeassociation.org/persons/2021PRAS02) | **59** | 20 | 16 | 95 |
 | [Oscar Nieto](https://www.worldcubeassociation.org/persons/2014NIET03) | **57** | 40 | 25 | 122 |
 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) | **56** | 69 | 71 | 196 |
 | [Matěj Grohmann](https://www.worldcubeassociation.org/persons/2015GROH02) | **55** | 52 | 43 | 150 |
+| [Benjamin Wirahpati](https://www.worldcubeassociation.org/persons/2020WIRA01) | **55** | 42 | 34 | 131 |
 | [Jong-Ho Jeong (정종호)](https://www.worldcubeassociation.org/persons/2008JONG03) | **55** | 35 | 35 | 125 |
-| [Simon Praschl](https://www.worldcubeassociation.org/persons/2021PRAS02) | **55** | 19 | 16 | 90 |
 | [François Courtès](https://www.worldcubeassociation.org/persons/2008COUR01) | **54** | 61 | 45 | 160 |
 | [Arthur Garcin](https://www.worldcubeassociation.org/persons/2014GARC27) | **54** | 43 | 21 | 118 |
 | [Sameer Aggarwal](https://www.worldcubeassociation.org/persons/2017AGGA01) | **54** | 35 | 21 | 110 |
@@ -88,9 +89,9 @@
 | [Yucheng Chen (陈裕铖)](https://www.worldcubeassociation.org/persons/2015CHEN49) | **52** | 20 | 11 | 83 |
 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) | **51** | 62 | 58 | 171 |
 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) | **51** | 57 | 50 | 158 |
+| [Vilius Ribinskas](https://www.worldcubeassociation.org/persons/2015RIBI01) | **51** | 55 | 54 | 160 |
 | [Max Kwok U Sam (郭愉琛)](https://www.worldcubeassociation.org/persons/2018SAMK01) | **50** | 57 | 42 | 149 |
 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | **50** | 42 | 33 | 125 |
-| [Benjamin Wirahpati](https://www.worldcubeassociation.org/persons/2020WIRA01) | **50** | 42 | 32 | 124 |
 | [Roberts Dreijers](https://www.worldcubeassociation.org/persons/2018DREI02) | **50** | 36 | 49 | 135 |
 | [Gael Augusto Lapeyre](https://www.worldcubeassociation.org/persons/2018LAPE01) | **50** | 24 | 10 | 84 |
 | [Zakarya Otair](https://www.worldcubeassociation.org/persons/2021OTAI01) | **50** | 13 | 4 | 67 |
@@ -101,7 +102,6 @@
 | [Francisco Hamlin](https://www.worldcubeassociation.org/persons/2012HAML01) | **48** | 43 | 30 | 121 |
 | [Lir Ukaj](https://www.worldcubeassociation.org/persons/2016UKAJ01) | **48** | 39 | 34 | 121 |
 | [Tee Kai Yang](https://www.worldcubeassociation.org/persons/2017YANG59) | **48** | 28 | 19 | 95 |
-| [Vilius Ribinskas](https://www.worldcubeassociation.org/persons/2015RIBI01) | **47** | 54 | 53 | 154 |
 | [Oskar Vidiček](https://www.worldcubeassociation.org/persons/2023VIDI02) | **47** | 44 | 38 | 129 |
 | [Roman Strakhov](https://www.worldcubeassociation.org/persons/2012STRA02) | **47** | 9 | 8 | 64 |
 | [Ivan Zabrodin](https://www.worldcubeassociation.org/persons/2012ZABR01) | **46** | 61 | 31 | 138 |

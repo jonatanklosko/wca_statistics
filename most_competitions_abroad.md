@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -25,7 +25,7 @@
 | 138 | [Anyu Zhang (张安宇)](https://www.worldcubeassociation.org/persons/2012ZHAN08) |
 | 137 | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) |
 | 136 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
-| 132 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
+| 133 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 128 | [Chan Tak Chuen (陳德泉)](https://www.worldcubeassociation.org/persons/2007CHUE01) |
 | 128 | [Sebastian Weyer](https://www.worldcubeassociation.org/persons/2010WEYE02) |
 | 127 | [Oleg Gritsenko](https://www.worldcubeassociation.org/persons/2011GRIT01) |

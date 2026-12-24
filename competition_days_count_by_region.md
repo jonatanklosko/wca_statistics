@@ -1,24 +1,24 @@
 ## Competition days count by region
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19358 |
+| 1.45 | World | 19366 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6289 |
+| 1.71 | Europe | 6291 |
 | 1.48 | Oceania | 839 |
-| 1.45 | South America | 2463 |
-| 1.40 | Asia | 3902 |
+| 1.45 | South America | 2464 |
+| 1.40 | Asia | 3903 |
 | 1.31 | Africa | 271 |
-| 1.21 | North America | 5594 |
+| 1.21 | North America | 5598 |
 
 ### Countries
 
@@ -56,9 +56,9 @@
 | 1.75 | Ukraine | 165 |
 | 1.74 | Czech Republic | 121 |
 | 1.74 | Guatemala | 74 |
-| 1.70 | Poland | 694 |
+| 1.70 | Poland | 695 |
 | 1.67 | Madagascar | 6 |
-| 1.65 | Argentina | 146 |
+| 1.65 | Argentina | 147 |
 | 1.65 | Italy | 308 |
 | 1.64 | Brazil | 771 |
 | 1.64 | Belgium | 118 |
@@ -75,7 +75,7 @@
 | 1.56 | Latvia | 59 |
 | 1.56 | Andorra | 9 |
 | 1.55 | Denmark | 264 |
-| 1.53 | Greece | 58 |
+| 1.54 | Greece | 59 |
 | 1.53 | India | 824 |
 | 1.52 | Malaysia | 145 |
 | 1.52 | Bolivia | 195 |
@@ -111,7 +111,7 @@
 | 1.25 | Pakistan | 4 |
 | 1.24 | Chile | 180 |
 | 1.24 | Venezuela | 111 |
-| 1.23 | China | 809 |
+| 1.23 | China | 810 |
 | 1.23 | Panama | 35 |
 | 1.22 | United Arab Emirates | 23 |
 | 1.21 | Egypt | 14 |
@@ -119,8 +119,8 @@
 | 1.19 | Morocco | 16 |
 | 1.17 | Japan | 291 |
 | 1.17 | Tunisia | 24 |
-| 1.16 | United States | 4482 |
-| 1.16 | Canada | 558 |
+| 1.16 | United States | 4485 |
+| 1.16 | Canada | 559 |
 | 1.15 | Armenia | 13 |
 | 1.15 | Azerbaijan | 60 |
 | 1.14 | Cyprus | 21 |

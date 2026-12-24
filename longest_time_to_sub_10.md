@@ -1,6 +1,6 @@
 ## Longest time to achieve sub 10 3x3x3 average
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Person | Years |
 | :--- | ---: |

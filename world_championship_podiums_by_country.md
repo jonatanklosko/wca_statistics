@@ -1,6 +1,6 @@
 ## World Championship podiums by country
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Country | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |

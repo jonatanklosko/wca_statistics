@@ -1,6 +1,6 @@
 ## World records count by country
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | WRs | Country |
 | ---: | :--- |

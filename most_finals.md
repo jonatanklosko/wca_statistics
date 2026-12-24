@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Finals | Person |
 | ---: | :--- |
@@ -8,7 +8,7 @@
 | 2575 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) |
 | 2557 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
 | 2499 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
-| 2396 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
+| 2408 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 2265 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) |
 | 2152 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
 | 2023 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) |
@@ -32,18 +32,18 @@
 | 1546 | [Callum James Goodyear-Jørgensen](https://www.worldcubeassociation.org/persons/2012GOOD02) |
 | 1531 | [François Courtès](https://www.worldcubeassociation.org/persons/2008COUR01) |
 | 1514 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 1506 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) |
+| 1510 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) |
 | 1482 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) |
 | 1442 | [Paul Mahvi](https://www.worldcubeassociation.org/persons/2012MAHV01) |
 | 1428 | [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) |
 | 1405 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
-| 1388 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
+| 1398 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
 | 1343 | [Helmer Ewert](https://www.worldcubeassociation.org/persons/2015EWER01) |
 | 1333 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
 | 1329 | [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) |
 | 1315 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 1310 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 1307 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
-| 1306 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 1304 | [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01) |
 | 1294 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
 | 1286 | [Noah Kraft](https://www.worldcubeassociation.org/persons/2016KRAF01) |
@@ -53,8 +53,8 @@
 | 1251 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
 | 1246 | [Feliks Zemdegs](https://www.worldcubeassociation.org/persons/2009ZEMD01) |
 | 1245 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |
+| 1238 | [Simone Cantarelli](https://www.worldcubeassociation.org/persons/2012CANT02) |
 | 1227 | [Marco Rota](https://www.worldcubeassociation.org/persons/2009ROTA01) |
-| 1226 | [Simone Cantarelli](https://www.worldcubeassociation.org/persons/2012CANT02) |
 | 1219 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) |
 | 1210 | [Piotr Olszewski](https://www.worldcubeassociation.org/persons/2013OLSZ02) |
 | 1195 | [Antonie Paterakis](https://www.worldcubeassociation.org/persons/2012PATE01) |
@@ -95,9 +95,9 @@
 | 1032 | [Fabio Schwandt](https://www.worldcubeassociation.org/persons/2014SCHW02) |
 | 1027 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) |
 | 1025 | [Max Siauw](https://www.worldcubeassociation.org/persons/2017SIAU02) |
+| 1025 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 1016 | [James Molloy](https://www.worldcubeassociation.org/persons/2011MOLL01) |
 | 1014 | [Lucas Déglise](https://www.worldcubeassociation.org/persons/2015DEGL01) |
-| 1014 | [Łukasz Dubicki](https://www.worldcubeassociation.org/persons/2018DUBI01) |
 | 1011 | [Firstian Fushada (符逢城)](https://www.worldcubeassociation.org/persons/2015FUSH01) |
 | 1011 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) |
 | 1004 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |

@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -426,6 +426,7 @@
 | 10 | [Baton Rouge Winter FMC 2025](https://www.worldcubeassociation.org/competitions/BatonRougeWinterFMC2025) |
 | 10 | [Be Placid in Lake Placid 2024](https://www.worldcubeassociation.org/competitions/BePlacidinLakePlacid2024) |
 | 10 | [Bergshamra 2013](https://www.worldcubeassociation.org/competitions/BergshamraBlind2013) |
+| 10 | [Big & Blind Pflugerville 2026](https://www.worldcubeassociation.org/competitions/BigBlindPflugerville2026) |
 | 10 | [Big Cubata BLD 2024](https://www.worldcubeassociation.org/competitions/BigCubataBLD2024) |
 | 10 | [Big in Bahia 2024](https://www.worldcubeassociation.org/competitions/BiginBahia2024) |
 | 10 | [Black Unicorn Budapest 2023](https://www.worldcubeassociation.org/competitions/BlackUnicornBudapest2023) |

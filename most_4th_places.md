@@ -1,13 +1,13 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 22 December 2026*
+*Updated on 23 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
 | 300 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 297 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) |
-| 290 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
+| 293 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 264 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
 | 223 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
 | 218 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) |
@@ -50,8 +50,8 @@
 | 129 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) |
 | 128 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) |
 | 127 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
-| 127 | [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) |
 | 127 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) |
+| 127 | [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) |
 | 125 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | 125 | [Cham J. Chambers](https://www.worldcubeassociation.org/persons/2017CHAM09) |
 | 124 | [James Hildreth](https://www.worldcubeassociation.org/persons/2009HILD01) |
@@ -88,8 +88,8 @@
 | 103 | [Wojciech Knott](https://www.worldcubeassociation.org/persons/2011KNOT01) |
 | 103 | [François Courtès](https://www.worldcubeassociation.org/persons/2008COUR01) |
 | 102 | [Federico da Fonseca](https://www.worldcubeassociation.org/persons/2015FONS02) |
-| 102 | [Manuel Popayán](https://www.worldcubeassociation.org/persons/2017POPA01) |
 | 102 | [David Vujasić](https://www.worldcubeassociation.org/persons/2015VUJA01) |
+| 102 | [Manuel Popayán](https://www.worldcubeassociation.org/persons/2017POPA01) |
 | 101 | [Kevin Gerhardt](https://www.worldcubeassociation.org/persons/2013GERH01) |
 | 101 | [Mason Langenderfer](https://www.worldcubeassociation.org/persons/2013LANG03) |
 | 101 | [Asia Konvittayayotin (เอเชีย กรวิทยโยธิน)](https://www.worldcubeassociation.org/persons/2009KONV01) |

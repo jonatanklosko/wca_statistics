@@ -1,11 +1,11 @@
 ## Most visited countries
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Countries | Person |
 | ---: | :--- |
 | 87 | [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01) |
-| 71 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) |
+| 72 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) |
 | 67 | [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) |
 | 59 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 51 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |

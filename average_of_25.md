@@ -1,7 +1,7 @@
 ## Average of 25
 
 *Note: 25 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### Rubik's Cube
@@ -158,7 +158,7 @@
 
 | Ao25 | Person | Times |
 | ---: | :--- | :--- |
-| 1.40 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | 1.28, 1.39, 1.28, 1.39, 1.44, 1.48, 0.91, 1.96, 1.05, 1.30, 3.42, 2.78, 1.40, 1.25, 1.28, 1.29, 1.45, 1.42, 0.89, 0.97, 1.71, 1.36, 2.07, 1.39, 1.34 |
+| 1.38 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | 1.26, 1.28, 1.15, 1.23, 1.45, 1.61, 1.14, 1.23, 1.30, 1.01, 0.96, 2.07, 1.92, 1.37, 1.07, 1.42, 2.49, 1.25, 1.74, 1.73, 1.16, 1.10, 1.81, 1.67, 1.15 |
 | 1.62 | [Jasper Murray](https://www.worldcubeassociation.org/persons/2018MURR03) | 1.47, 1.84, 2.07, 1.62, 1.72, 0.96, 1.15, 1.34, 1.94, 1.33, 2.19, 1.47, 1.60, 3.40, 1.70, 1.57, 1.68, 2.04, 1.70, 1.52, 1.77, 1.55, 1.47, 1.34, 1.38 |
 | 1.63 | [Sebastian Lee](https://www.worldcubeassociation.org/persons/2021LEES01) | 1.57, 1.58, 2.62, 1.97, 1.45, 1.37, 1.48, 2.44, 1.16, 1.60, 1.48, DNF, 1.09, 1.74, 1.37, 1.55, 1.29, 1.42, 1.48, 3.22, 1.27, 1.96, 1.32, 1.63, 1.62 |
 | 1.65 | [Michael Nielsen](https://www.worldcubeassociation.org/persons/2017NIEL03) | 1.84, 1.36, 1.14, 2.28, 1.52, 1.39, 1.47, 2.02, 1.34, 1.45, 3.97, 1.87, 2.06, 1.34, 1.28, 1.32, 1.84, 2.37, 1.73, 1.52, 2.03, 1.53, 1.44, 1.64, 1.58 |

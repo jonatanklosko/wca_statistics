@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -65,8 +65,8 @@
 | 90 | [Lars Vandenbergh](https://www.worldcubeassociation.org/persons/2003VAND01) |
 | 89 | [Saransh Grover](https://www.worldcubeassociation.org/persons/2014GROV01) |
 | 89 | [Matteo Dummar](https://www.worldcubeassociation.org/persons/2017DUMM01) |
+| 88 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 88 | [Mohamed Ben Driss Chokri](https://www.worldcubeassociation.org/persons/2015CHOK01) |
-| 86 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) |
 | 86 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
 | 83 | [Adam Marcellus Kelly](https://www.worldcubeassociation.org/persons/2016KELL10) |
 | 82 | [Philipp Weyer](https://www.worldcubeassociation.org/persons/2010WEYE01) |
@@ -81,9 +81,9 @@
 | 78 | [Emile Compion](https://www.worldcubeassociation.org/persons/2007COMP01) |
 | 78 | [Amey Gaba](https://www.worldcubeassociation.org/persons/2016GABA02) |
 | 77 | [Muhtasim Al-Farabi](https://www.worldcubeassociation.org/persons/2017FARA06) |
+| 77 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) |
 | 77 | [Burno Chak Kwan Li (李澤堃)](https://www.worldcubeassociation.org/persons/2017KWAN05) |
 | 77 | [Ivan Li Ka Leong (李嘉亮)](https://www.worldcubeassociation.org/persons/2015LEON02) |
-| 76 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) |
 | 76 | [Samuel Simko](https://www.worldcubeassociation.org/persons/2016SIMK01) |
 | 76 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
 | 76 | [Nox Clémenceau](https://www.worldcubeassociation.org/persons/2015CLEM03) |

@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
@@ -21,8 +21,8 @@
 | 179 | [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) |
 | 172 | [Yuji Yoshida](https://www.worldcubeassociation.org/persons/2015YOSH01) |
 | 171 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
+| 170 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) |
 | 169 | [Adam Marcellus Kelly](https://www.worldcubeassociation.org/persons/2016KELL10) |
-| 169 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) |
 | 162 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 160 | [Helmer Ewert](https://www.worldcubeassociation.org/persons/2015EWER01) |
 | 159 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |

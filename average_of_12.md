@@ -1,7 +1,7 @@
 ## Average of 12
 
 *Note: 12 consecutive official attempts are considered. Only people from top 500 single are taken into account.*
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### Rubik's Cube
@@ -14,7 +14,7 @@
 | 4.45 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 3.89, 5.18, 4.11, 5.12, 3.71, 6.69, 4.63, 4.75, 3.88, 4.50, 4.14, 4.31 |
 | 4.46 | [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | 3.91, 5.10, 4.84, 3.81, 4.15, 4.80, 4.72, 4.47, 4.79, 4.82, 3.34, 4.25 |
 | 4.50 | [Yi Shen (沈懿)](https://www.worldcubeassociation.org/persons/2026SHEN01) | 4.64, 4.70, 4.73, 4.33, 4.68, 6.14, 4.02, 4.31, 4.23, 4.45, 4.50, 4.46 |
-| 4.63 | [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | 6.43, 4.58, 4.69, 5.06, 4.74, 4.85, 4.22, 4.50, 4.22, 4.49, 4.40, 4.75 |
+| 4.55 | [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | 4.41, 4.11, 4.70, 5.40, 3.79, 5.12, 4.55, 4.51, 5.39, 4.87, 4.09, 3.60 |
 | 4.64 | [Zhaokun Li (李昭昆)](https://www.worldcubeassociation.org/persons/2024LIZH03) | 4.47, 4.11, 4.78, 4.33, 4.81, 5.30, 5.58, 4.26, 4.97, 4.58, 4.30, 4.63 |
 | 4.71 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 4.91, 5.02, 4.91, 4.51, 4.24, 4.51, 5.07, 5.66, 4.88, 4.57, 3.98, 4.43 |
 | 4.81 | [Ruihang Xu (许瑞航)](https://www.worldcubeassociation.org/persons/2017XURU04) | 4.58, 5.47, 5.03, 4.60, 5.95, 5.21, 4.73, 4.30, 4.83, 3.97, 5.12, 4.25 |

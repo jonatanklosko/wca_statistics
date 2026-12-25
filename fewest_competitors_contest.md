@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -824,6 +824,7 @@
 | 12 | [Zhengzhou Open 2011](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2011) |
 | 12 | [Zoioff Campinas 2023](https://www.worldcubeassociation.org/competitions/ZoioffCampinas2023) |
 | 12 | [Zomblinders Lima 2025](https://www.worldcubeassociation.org/competitions/ZomblindersLima2025) |
+| 13 | [12 Sides Christmas Lindon 2026](https://www.worldcubeassociation.org/competitions/12SidesChristmasLindon2026) |
 | 13 | [5BLD Madness Seoul 2024](https://www.worldcubeassociation.org/competitions/5BLDMadnessSeoul2024) |
 | 13 | [Aarhus Diverse 2024](https://www.worldcubeassociation.org/competitions/AarhusDiverse2024) |
 | 13 | [Agadir Open 2026](https://www.worldcubeassociation.org/competitions/AgadirOpen2026) |

@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 
 ### Competition
@@ -32,20 +32,20 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | **24917** | 25363 |
-| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **23681** | 25667 |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22308** | 23262 |
+| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | **24920** | 25366 |
+| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **23682** | 25670 |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22311** | 23265 |
 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) | **20499** | 21515 |
 | [Eduard Esteban García Domínguez](https://www.worldcubeassociation.org/persons/2011EDUA01) | **19894** | 20501 |
 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) | **19881** | 20447 |
 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | **19657** | 20547 |
-| [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) | **19366** | 20204 |
+| [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) | **19369** | 20207 |
 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) | **19287** | 19903 |
-| [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | **18403** | 19095 |
+| [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | **18405** | 19098 |
 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) | **17956** | 19089 |
 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) | **17747** | 18458 |
 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) | **17643** | 18579 |
-| [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) | **16988** | 18274 |
+| [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) | **16990** | 18277 |
 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) | **16754** | 17189 |
 | [Katie Hull](https://www.worldcubeassociation.org/persons/2010HULL01) | **16281** | 16696 |
 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) | **15856** | 16076 |
@@ -57,20 +57,20 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| United States | **7086473** | 7418614 |
-| China | **1674421** | 1753625 |
+| United States | **7086717** | 7418863 |
+| China | **1682589** | 1762107 |
 | Poland | **1565459** | 1649673 |
 | Australia | **1236773** | 1304203 |
 | United Kingdom | **1210138** | 1271682 |
 | Spain | **1179991** | 1236897 |
-| India | **1146163** | 1205398 |
+| India | **1149100** | 1208470 |
 | Germany | **939291** | 982766 |
 | Canada | **855722** | 892565 |
 | France | **835693** | 884492 |
-| Brazil | **740297** | 775255 |
+| Brazil | **741764** | 776804 |
 | Colombia | **695105** | 728704 |
 | Sweden | **635812** | 670022 |
-| Philippines | **566452** | 588217 |
+| Philippines | **566462** | 588227 |
 | Italy | **530432** | 557098 |
 | Mexico | **509257** | 530946 |
 | Netherlands | **502110** | 524087 |
@@ -83,12 +83,12 @@
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
 | Europe | **12173473** | 12781699 |
-| North America | **8715552** | 9117682 |
-| Asia | **6195776** | 6486189 |
-| South America | **2611803** | 2732864 |
+| North America | **8715796** | 9117931 |
+| Asia | **6211350** | 6502446 |
+| South America | **2613270** | 2734413 |
 | Oceania | **1571582** | 1655536 |
 | Africa | **250564** | 261767 |
-| Multiple Continents | **7421** | 9589 |
+| Multiple Continents | **7810** | 10084 |
 
 ### Year
 
@@ -96,7 +96,7 @@
 | :--- | ---: | ---: |
 | 2024 | **4728904** | 4946141 |
 | 2025 | **4533055** | 4737163 |
-| 2026 | **4340602** | 4561457 |
+| 2026 | **4358276** | 4580007 |
 | 2023 | **3999170** | 4182829 |
 | 2019 | **2537001** | 2656540 |
 | 2018 | **2218482** | 2324544 |
@@ -119,20 +119,20 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **9476226** | 9672718 |
-| 2x2x2 Cube | **5330691** | 5466266 |
-| Pyraminx | **3477586** | 3566883 |
-| 4x4x4 Cube | **2728652** | 2827542 |
-| 3x3x3 One-Handed | **2473378** | 2552005 |
-| Skewb | **2299070** | 2354698 |
-| 5x5x5 Cube | **1451822** | 1495818 |
-| Clock | **1086873** | 1250112 |
-| Megaminx | **1041278** | 1083234 |
-| Square-1 | **906090** | 942757 |
-| 6x6x6 Cube | **366056** | 378722 |
-| 7x7x7 Cube | **298880** | 312022 |
-| 3x3x3 Blindfolded | **223350** | 606275 |
-| 3x3x3 Fewest Moves | **134006** | 180579 |
+| 3x3x3 Cube | **9482597** | 9679193 |
+| 2x2x2 Cube | **5333362** | 5469013 |
+| Pyraminx | **3479455** | 3568791 |
+| 4x4x4 Cube | **2730112** | 2829048 |
+| 3x3x3 One-Handed | **2475176** | 2553844 |
+| Skewb | **2299972** | 2355620 |
+| 5x5x5 Cube | **1452595** | 1496606 |
+| Clock | **1087314** | 1250620 |
+| Megaminx | **1041645** | 1083624 |
+| Square-1 | **906298** | 942975 |
+| 6x6x6 Cube | **366200** | 378875 |
+| 7x7x7 Cube | **299009** | 312155 |
+| 3x3x3 Blindfolded | **223465** | 606680 |
+| 3x3x3 Fewest Moves | **134432** | 181137 |
 | Magic | **78268** | 86498 |
 | 3x3x3 With Feet | **51884** | 56650 |
 | Master Magic | **39964** | 41445 |

@@ -1,6 +1,6 @@
 ## Longest streak of world records of the same type in the given event
 
-*Updated on 23 December 2026*
+*Updated on 25 December 2026*
 
 | Records | Event | Type | Person | Started at | Ended at | Years |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: |
@@ -187,7 +187,7 @@
 | 2 | 2x2x2 Cube | Average | [Lucas Etter](https://www.worldcubeassociation.org/persons/2011ETTE01) | [Michigan 2014](https://www.worldcubeassociation.org/competitions/Michigan2014) | [Canadian Open 2015](https://www.worldcubeassociation.org/competitions/CanadianOpen2015) | 0.90 |
 | 2 | 2x2x2 Cube | Average | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | [Johor Cube Open 2024](https://www.worldcubeassociation.org/competitions/JohorCubeOpen2024) | [Kids America Christmas OH 2025](https://www.worldcubeassociation.org/competitions/KidsAmericaChristmasOH2025) | 1.48 |
 | 2 | 2x2x2 Cube | Average | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | [Kids America Christmas OH 2025](https://www.worldcubeassociation.org/competitions/KidsAmericaChristmasOH2025) | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) | 0.94 |
-| 2 | 2x2x2 Cube | Average | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) |  | 0.09 |
+| 2 | 2x2x2 Cube | Average | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [Polish Championship 2026](https://www.worldcubeassociation.org/competitions/PolishChampionship2026) |  | 0.10 |
 | 2 | 4x4x4 Cube | Single | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) | [Dutch Masters 2008](https://www.worldcubeassociation.org/competitions/DutchMasters2008) | [Japan Open 2008](https://www.worldcubeassociation.org/competitions/JapanOpen2008) | 0.11 |
 | 2 | 4x4x4 Cube | Single | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) | [Aachen Open 2009](https://www.worldcubeassociation.org/competitions/AachenOpen2009) | [Japan Open 2009](https://www.worldcubeassociation.org/competitions/JapanOpen2009) | 0.56 |
 | 2 | 3x3x3 Blindfolded | Average | [Max Hilliard](https://www.worldcubeassociation.org/persons/2015HILL09) | [PBQ Berkeley 2018](https://www.worldcubeassociation.org/competitions/PBQBerkeley2018) | [Cube for Cambodia 2019](https://www.worldcubeassociation.org/competitions/CubeforCambodia2019) | 0.41 |

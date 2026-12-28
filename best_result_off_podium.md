@@ -1,7 +1,7 @@
 ## Best result not providing a podium
 
 *Note: Only finals are taken into account.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube
@@ -9,20 +9,21 @@
 | Person | Single | Average | Competition | Place |
 | :--- | ---: | ---: | :--- | :--: |
 | [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | 3.60 | **4.34** | [Dongguan Decade 2026](https://www.worldcubeassociation.org/competitions/DongguanDecade2026/results/all#e333_f) | 4 |
+| [Xuanyi Geng (耿暄一)](https://www.worldcubeassociation.org/persons/2023GENG02) | 3.63 | **4.41** | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026/results/all#e333_f) | 4 |
 | [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | 3.92 | **4.57** | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/all#e333_f) | 4 |
 | [Yi Shen (沈懿)](https://www.worldcubeassociation.org/persons/2026SHEN01) | 4.48 | **4.63** | [Dongguan Decade 2026](https://www.worldcubeassociation.org/competitions/DongguanDecade2026/results/all#e333_f) | 5 |
 | [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | 3.87 | **4.65** | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/all#e333_f) | 5 |
 | [Yize Dong (董一泽)](https://www.worldcubeassociation.org/persons/2023DONG20) | 4.04 | **4.67** | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/all#e333_f) | 6 |
 | [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | 4.15 | **4.68** | [Hangzhou Winter 2026](https://www.worldcubeassociation.org/competitions/HangzhouWinter2026/results/all#e333_f) | 4 |
 | [Qixian Cao (曹岂娴)](https://www.worldcubeassociation.org/persons/2023CAOQ01) | 4.28 | **4.69** | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/all#e333_f) | 4 |
+| [Yi Shen (沈懿)](https://www.worldcubeassociation.org/persons/2026SHEN01) | 4.22 | **4.72** | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026/results/all#e333_f) | 5 |
 | [Yi Shen (沈懿)](https://www.worldcubeassociation.org/persons/2026SHEN01) | 3.60 | **4.77** | [Deqing Small & Special 2026](https://www.worldcubeassociation.org/competitions/DeqingSmallSpecial2026/results/all#e333_f) | 4 |
-| [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | 4.17 | **4.77** | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/all#e333_f) | 5 |
-| [Xuanyi Geng (耿暄一)](https://www.worldcubeassociation.org/persons/2023GENG02) | 4.16 | **4.81** | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/all#e333_f) | 6 |
 
 ### 2x2x2 Cube
 
 | Person | Single | Average | Competition | Place |
 | :--- | ---: | ---: | :--- | :--: |
+| [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | 0.84 | **1.21** | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026/results/all#e222_f) | 4 |
 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | 0.95 | **1.28** | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/all#e222_f) | 4 |
 | [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | 0.92 | **1.29** | [Zhanjiang Open 2026](https://www.worldcubeassociation.org/competitions/ZhanjiangOpen2026/results/all#e222_f) | 4 |
 | [Ethan Zhuang](https://www.worldcubeassociation.org/persons/2018ZHUA10) | 0.98 | **1.29** | [WCA World Championship 2025](https://www.worldcubeassociation.org/competitions/WC2025/results/all#e222_f) | 5 |
@@ -32,7 +33,6 @@
 | [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | 1.05 | **1.35** | [Foshan Open 2026](https://www.worldcubeassociation.org/competitions/FoshanOpen2026/results/all#e222_f) | 4 |
 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | 1.17 | **1.35** | [CubingUSA All-Stars 2025](https://www.worldcubeassociation.org/competitions/CubingUSAAllStars2025/results/all#e222_f) | 4 |
 | [Twan Wieringa](https://www.worldcubeassociation.org/persons/2023WIER01) | 0.86 | **1.36** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#e222_f) | 6 |
-| [Ethan Zhuang](https://www.worldcubeassociation.org/persons/2018ZHUA10) | 0.90 | **1.36** | [Cincinnati Open 2025](https://www.worldcubeassociation.org/competitions/CincinnatiOpen2025/results/all#e222_f) | 4 |
 
 ### 4x4x4 Cube
 
@@ -159,6 +159,7 @@
 | Person | Single | Average | Competition | Place |
 | :--- | ---: | ---: | :--- | :--: |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1.28 | **1.82** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 4 |
+| [Tian Xia (夏天)](https://www.worldcubeassociation.org/persons/2023XIAT01) | 1.71 | **1.88** | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026/results/all#epyram_f) | 4 |
 | [Milan Vincent Andric](https://www.worldcubeassociation.org/persons/2023ANDR25) | 1.33 | **1.90** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 4 |
 | [Matouš Keder](https://www.worldcubeassociation.org/persons/2022KEDE01) | 1.18 | **1.91** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 5 |
 | [Evan Waters](https://www.worldcubeassociation.org/persons/2023WATE01) | 1.55 | **1.91** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 5 |
@@ -167,7 +168,6 @@
 | [Duc Huynh](https://www.worldcubeassociation.org/persons/2010HUYN02) | 1.56 | **1.93** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 7 |
 | [Curtis Chai](https://www.worldcubeassociation.org/persons/2022CHAI02) | 1.74 | **1.93** | [New York Championship 2026](https://www.worldcubeassociation.org/competitions/NewYorkChampionship2026/results/all#epyram_f) | 7 |
 | [Jonathan Plug](https://www.worldcubeassociation.org/persons/2022PLUG01) | 1.28 | **1.94** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 8 |
-| [Clem Tucker](https://www.worldcubeassociation.org/persons/2022TUCK09) | 1.32 | **1.95** | [Brooklyn Waldorf Winter 2025](https://www.worldcubeassociation.org/competitions/BrooklynWaldorfWinter2025/results/all#epyram_f) | 4 |
 
 ### Rubik's Clock
 

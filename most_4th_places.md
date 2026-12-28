@@ -1,16 +1,16 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
 | 300 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 297 | [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01) |
-| 293 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
+| 296 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 264 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
 | 223 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
-| 218 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) |
+| 221 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) |
 | 206 | [Walker Welch](https://www.worldcubeassociation.org/persons/2011WELC01) |
 | 202 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
 | 194 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
@@ -46,10 +46,10 @@
 | 132 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 130 | [Blake Thompson](https://www.worldcubeassociation.org/persons/2010THOM03) |
 | 129 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
-| 129 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
 | 129 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) |
+| 129 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
+| 128 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
 | 128 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) |
-| 127 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
 | 127 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) |
 | 127 | [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) |
 | 125 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
@@ -66,18 +66,18 @@
 | 115 | [Anthony Lafourcade](https://www.worldcubeassociation.org/persons/2014LAFO01) |
 | 113 | [Victor Valentin Glyrskov](https://www.worldcubeassociation.org/persons/2014GLYR01) |
 | 111 | [Rafael de Andrade Cinoto](https://www.worldcubeassociation.org/persons/2007CINO01) |
-| 109 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
-| 109 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) |
 | 109 | [Antonie Paterakis](https://www.worldcubeassociation.org/persons/2012PATE01) |
+| 109 | [Ben Stokes](https://www.worldcubeassociation.org/persons/2018STOK01) |
+| 109 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) |
+| 109 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
 | 109 | [Fabio Schwandt](https://www.worldcubeassociation.org/persons/2014SCHW02) |
 | 109 | [Erland Flodman](https://www.worldcubeassociation.org/persons/2023FLOD01) |
-| 109 | [Ben Stokes](https://www.worldcubeassociation.org/persons/2018STOK01) |
 | 108 | [Jules Desjardin](https://www.worldcubeassociation.org/persons/2010DESJ01) |
+| 107 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 107 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) |
 | 107 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
 | 106 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) |
 | 105 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
-| 105 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 105 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
 | 105 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
 | 104 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) |

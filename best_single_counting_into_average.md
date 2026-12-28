@@ -1,6 +1,6 @@
 ## Best single counting into an average of 5
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube
@@ -23,13 +23,13 @@
 | Counting | Peson | Competition |
 | ---: | :--- | :--- |
 | 0.63 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [Warsaw Cube Masters 2023](https://www.worldcubeassociation.org/competitions/WarsawCubeMasters2023/results/by_person#2021ZAJD03) |
-| 0.70 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [GAN CubingVic 2026](https://www.worldcubeassociation.org/competitions/GANCubingVic2026/results/by_person#2023LARR09) |
 | 0.70 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | [Kids America Christmas OH 2025](https://www.worldcubeassociation.org/competitions/KidsAmericaChristmasOH2025/results/by_person#2016FEIS01) |
 | 0.70 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | [Lexington Winter 2025](https://www.worldcubeassociation.org/competitions/LexingtonWinter2025/results/by_person#2016FEIS01) |
 | 0.70 | [Emanuel Schelin](https://www.worldcubeassociation.org/persons/2022SCHE13) | [Varberg Open 2026](https://www.worldcubeassociation.org/competitions/VarbergOpen2026/results/by_person#2022SCHE13) |
+| 0.70 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [GAN CubingVic 2026](https://www.worldcubeassociation.org/competitions/GANCubingVic2026/results/by_person#2023LARR09) |
 | 0.71 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | [CMT Grand Junction 2023](https://www.worldcubeassociation.org/competitions/CMTGrandJunction2023/results/by_person#2018KHAN28) |
-| 0.72 | [Emanuel Schelin](https://www.worldcubeassociation.org/persons/2022SCHE13) | [Götalandsmästerskapet 2026](https://www.worldcubeassociation.org/competitions/Gotalandsmasterskapet2026/results/by_person#2022SCHE13) |
 | 0.72 | [Sujan Feist](https://www.worldcubeassociation.org/persons/2016FEIS01) | [Gem City Triangles OH 2026](https://www.worldcubeassociation.org/competitions/GemCityTrianglesOH2026/results/by_person#2016FEIS01) |
+| 0.72 | [Emanuel Schelin](https://www.worldcubeassociation.org/persons/2022SCHE13) | [Götalandsmästerskapet 2026](https://www.worldcubeassociation.org/competitions/Gotalandsmasterskapet2026/results/by_person#2022SCHE13) |
 | 0.73 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | [Cube4fun Żyrardów 2026](https://www.worldcubeassociation.org/competitions/Cube4funZyrardow2026/results/by_person#2021ZAJD03) |
 | 0.74 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | [Missouri Championship 2026](https://www.worldcubeassociation.org/competitions/MissouriChampionship2026/results/by_person#2013JOHN10) |
 
@@ -88,8 +88,8 @@
 | 23.24 | [Ziyu Wu (吴子钰)](https://www.worldcubeassociation.org/persons/2016WUZI04) | [Xianju Special 2026](https://www.worldcubeassociation.org/competitions/XianjuSpecial2026/results/by_person#2016WUZI04) |
 | 23.28 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Chengdu Embracing Summer 2026](https://www.worldcubeassociation.org/competitions/ChengduEmbracingSummer2026/results/by_person#2019TARA09) |
 | 23.54 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Selangor Cube Open 2026](https://www.worldcubeassociation.org/competitions/SelangorCubeOpen2026/results/by_person#2019TARA09) |
-| 23.57 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Kuala Lumpur CC 2026](https://www.worldcubeassociation.org/competitions/KualaLumpurCC2026/results/by_person#2019TARA09) |
 | 23.57 | [Stephanie Rose Martin](https://www.worldcubeassociation.org/persons/2023MARA10) | [Re-Laois the Cubers 2026](https://www.worldcubeassociation.org/competitions/ReLaoistheCubers2026/results/by_person#2023MARA10) |
+| 23.57 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Kuala Lumpur CC 2026](https://www.worldcubeassociation.org/competitions/KualaLumpurCC2026/results/by_person#2019TARA09) |
 | 23.67 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Tashkent Open 2025](https://www.worldcubeassociation.org/competitions/TashkentOpen2025/results/by_person#2019TARA09) |
 | 23.69 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/by_person#2019TARA09) |
 
@@ -97,16 +97,16 @@
 
 | Counting | Peson | Competition |
 | ---: | :--- | :--- |
+| 0.96 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026/results/by_person#2019JIAN54) |
 | 0.97 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Ulanqab Small Cubes 2026](https://www.worldcubeassociation.org/competitions/UlanqabSmallCubes2026/results/by_person#2019JIAN54) |
 | 0.98 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Shenyang Spring 2025](https://www.worldcubeassociation.org/competitions/ShenyangSpring2025/results/by_person#2019JIAN54) |
 | 1.00 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/by_person#2019JIAN54) |
 | 1.01 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Nanchang Winter 2026](https://www.worldcubeassociation.org/competitions/NanchangWinter2026/results/by_person#2019JIAN54) |
 | 1.04 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Zhengzhou Zest 2025](https://www.worldcubeassociation.org/competitions/ZhengzhouZest2025/results/by_person#2019JIAN54) |
 | 1.06 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026/results/by_person#2019JIAN54) |
-| 1.07 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/by_person#2019JIAN54) |
 | 1.07 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) | [Prague Open 2024](https://www.worldcubeassociation.org/competitions/PragueOpen2024/results/by_person#2017TSVE02) |
 | 1.07 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Xuzhou Newcomers 2025](https://www.worldcubeassociation.org/competitions/XuzhouNewcomers2025/results/by_person#2019JIAN54) |
-| 1.08 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Guangdong Revival & Rival 2026](https://www.worldcubeassociation.org/competitions/GuangdongRevivalRival2026/results/by_person#2019JIAN54) |
+| 1.07 | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Beijing Autumn Rivalry 2026](https://www.worldcubeassociation.org/competitions/BeijingAutumnRivalry2026/results/by_person#2019JIAN54) |
 
 ### Rubik's Clock
 
@@ -132,8 +132,8 @@
 | 1.15 | [Dominic Redisi](https://www.worldcubeassociation.org/persons/2019REDI02) | [CubingUSA All-Stars 2025](https://www.worldcubeassociation.org/competitions/CubingUSAAllStars2025/results/by_person#2019REDI02) |
 | 1.18 | [Kaixi Guo (郭铠希)](https://www.worldcubeassociation.org/persons/2023GUOK01) | [Xi'an Summer 2026](https://www.worldcubeassociation.org/competitions/XianSummer2026/results/by_person#2023GUOK01) |
 | 1.20 | [Vojtěch Grohmann](https://www.worldcubeassociation.org/persons/2021GROH01) | [Czech Open 2026](https://www.worldcubeassociation.org/competitions/CzechOpen2026/results/by_person#2021GROH01) |
-| 1.22 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | [Cube Factory League Kalisz 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueKalisz2026/results/by_person#2018HANU02) |
 | 1.22 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | [CFL Justynów 2025](https://www.worldcubeassociation.org/competitions/CFLJustynow2025/results/by_person#2022SAMS03) |
+| 1.22 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | [Cube Factory League Kalisz 2026](https://www.worldcubeassociation.org/competitions/CubeFactoryLeagueKalisz2026/results/by_person#2018HANU02) |
 | 1.22 | [Oskar Hanuszkiewicz](https://www.worldcubeassociation.org/persons/2018HANU02) | [Pilzno Cubing Holiday 2026](https://www.worldcubeassociation.org/competitions/PilznoCubingHoliday2026/results/by_person#2018HANU02) |
 | 1.23 | [Kaixi Guo (郭铠希)](https://www.worldcubeassociation.org/persons/2023GUOK01) | [Guangzhou Special 2026](https://www.worldcubeassociation.org/competitions/GuangzhouSpecial2026/results/by_person#2023GUOK01) |
 | 1.23 | [Ignacy Samselski](https://www.worldcubeassociation.org/persons/2022SAMS03) | [Megaminx Fiesta Augustów 2025](https://www.worldcubeassociation.org/competitions/MegaminxFiestaAugustow2025/results/by_person#2022SAMS03) |
@@ -149,9 +149,9 @@
 | 4.18 | [Sameer Aggarwal](https://www.worldcubeassociation.org/persons/2017AGGA01) | [Gem City Ohio Showdown 2025](https://www.worldcubeassociation.org/competitions/GemCityOhioShowdown2025/results/by_person#2017AGGA01) |
 | 4.19 | [Sameer Aggarwal](https://www.worldcubeassociation.org/persons/2017AGGA01) | [Bellevue Squan Fest 2024](https://www.worldcubeassociation.org/competitions/BellevueSquanFest2024/results/by_person#2017AGGA01) |
 | 4.23 | [Dylan Baumbach](https://www.worldcubeassociation.org/persons/2019BAUM02) | [DFW Cubing Summer 2024](https://www.worldcubeassociation.org/competitions/DFWCubingSummer2024/results/by_person#2019BAUM02) |
+| 4.26 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) | [NoVA Winter Break 2026](https://www.worldcubeassociation.org/competitions/NoVAWinterBreak2026/results/by_person#2018KHAN26) |
 | 4.26 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) | [No Sprinting NY 2026](https://www.worldcubeassociation.org/competitions/NoSprintingNY2026/results/by_person#2018KHAN26) |
 | 4.28 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) | [Summer Cubing Szczecin 2026](https://www.worldcubeassociation.org/competitions/SummerCubingSzczecin2026/results/by_person#2014DETL01) |
-| 4.28 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) | [CMT Grand Junction 2023](https://www.worldcubeassociation.org/competitions/CMTGrandJunction2023/results/by_person#2018KHAN26) |
 
 ### 3x3x3 With Feet
 

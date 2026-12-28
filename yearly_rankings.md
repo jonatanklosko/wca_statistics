@@ -1,7 +1,7 @@
 ## Yearly rankings
 
 *Note: By definition these rankings include only results from the current year.*
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 
 ### Rubik's Cube - Single
@@ -13,11 +13,11 @@
 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **2.76** | Poland | [GLS Big Cubes Gdańsk 2026](https://www.worldcubeassociation.org/competitions/GLSBigCubesGdansk2026) | 4.99, 5.36, 5.76, 2.76, 5.34 |
 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | **2.77** | China | [Maoming Open 2026](https://www.worldcubeassociation.org/competitions/MaomingOpen2026) | 3.87, 5.63, 2.77, 4.33, 3.99 |
 | [Yize Dong (董一泽)](https://www.worldcubeassociation.org/persons/2023DONG20) | **3.15** | China | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026) | 4.06, 5.05, 3.15, 4.23, 3.92 |
+| [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | **3.16** | China | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026) | 3.16, 3.71, 4.50, 4.19, 5.70 |
 | [Zhen Chen (陈震)](https://www.worldcubeassociation.org/persons/2023CHEN30) | **3.32** | China | [Deqing Small & Special 2026](https://www.worldcubeassociation.org/competitions/DeqingSmallSpecial2026) | 5.22, 5.65, 5.21, 3.32, 7.10 |
 | [Zhaokun Li (李昭昆)](https://www.worldcubeassociation.org/persons/2024LIZH03) | **3.32** | China | [Zhanjiang Open 2026](https://www.worldcubeassociation.org/competitions/ZhanjiangOpen2026) | 4.80, 5.23, 4.79, 4.59, 3.32 |
 | [Bofan Zhang (张博藩)](https://www.worldcubeassociation.org/persons/2021ZHAN01) | **3.34** | China | [Ningbo Open 2026](https://www.worldcubeassociation.org/competitions/NingboOpen2026) | 4.86, 4.88, 3.34, 4.21, 6.02 |
 | [Aaron Jake Wong](https://www.worldcubeassociation.org/persons/2021WONG02) | **3.34** | United States | [Mid-Atlantic Warm-Up 2026](https://www.worldcubeassociation.org/competitions/MidAtlanticWarmUp2026) | 3.34, 6.23, 8.24, 6.14, 6.36 |
-| [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | **3.34** | China | [Hangzhou Open 2026](https://www.worldcubeassociation.org/competitions/HangzhouOpen2026) | 4.82, 3.34, 4.25, 6.68, 4.73 |
 
 ### Rubik's Cube - Average
 
@@ -26,10 +26,10 @@
 | [Yiheng Wang (王艺衡)](https://www.worldcubeassociation.org/persons/2019WANY36) | **3.51** | China | [Hefei Cubing League 3x3 III 2026](https://www.worldcubeassociation.org/competitions/HefeiCubingLeague3x3III2026) | 3.68, 4.61, 3.39, 3.41, 3.45 |
 | [Xuanyi Geng (耿暄一)](https://www.worldcubeassociation.org/persons/2023GENG02) | **3.67** | China | [Jiajiang Open 2026](https://www.worldcubeassociation.org/competitions/JiajiangOpen2026) | 3.85, 3.70, 3.28, 3.78, 3.52 |
 | [Yize Dong (董一泽)](https://www.worldcubeassociation.org/persons/2023DONG20) | **4.07** | China | [Guangzhou Grand Open 2026](https://www.worldcubeassociation.org/competitions/GuangzhouGrandOpen2026) | 4.06, 5.05, 3.15, 4.23, 3.92 |
+| [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | **4.13** | China | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026) | 3.16, 3.71, 4.50, 4.19, 5.70 |
 | [Yi Shen (沈懿)](https://www.worldcubeassociation.org/persons/2026SHEN01) | **4.17** | China | [Hong Kong Championship 2026](https://www.worldcubeassociation.org/competitions/HongKongChampionship2026) | 4.34, 5.84, 3.86, 3.77, 4.30 |
 | [Yunzhi Lian (连允之)](https://www.worldcubeassociation.org/persons/2025LIAN01) | **4.22** | China | [Deqing Winter 2026](https://www.worldcubeassociation.org/competitions/DeqingWinter2026) | 4.11, 3.61, 4.55, 4.63, 4.00 |
-| [Yufang Du (杜昱方)](https://www.worldcubeassociation.org/persons/2023DUYU01) | **4.24** | China | [Zibo Open 2026](https://www.worldcubeassociation.org/competitions/ZiboOpen2026) | 4.07, 7.09, 3.86, 4.16, 4.49 |
-| [Zhaokun Li (李昭昆)](https://www.worldcubeassociation.org/persons/2024LIZH03) | **4.34** | China | [Huanggang Open 2026](https://www.worldcubeassociation.org/competitions/HuanggangOpen2026) | 5.40, 3.88, 4.83, 3.72, 4.30 |
+| [Zhaokun Li (李昭昆)](https://www.worldcubeassociation.org/persons/2024LIZH03) | **4.26** | China | [Zhengzhou Open 2026](https://www.worldcubeassociation.org/competitions/ZhengzhouOpen2026) | 4.21, 5.26, 4.17, 4.28, 4.28 |
 | [Teodor Zajder](https://www.worldcubeassociation.org/persons/2021ZAJD03) | **4.37** | Poland | [GLS Gdańsk VI 2026](https://www.worldcubeassociation.org/competitions/GLSGdanskVI2026) | 3.89, 5.18, 4.11, 5.12, 3.71 |
 | [Bofan Zhang (张博藩)](https://www.worldcubeassociation.org/persons/2021ZHAN01) | **4.38** | China | [Deqing Small & Special 2026](https://www.worldcubeassociation.org/competitions/DeqingSmallSpecial2026) | 4.47, 4.86, 5.37, 3.39, 3.80 |
 | [Qixian Cao (曹岂娴)](https://www.worldcubeassociation.org/persons/2023CAOQ01) | **4.43** | China | [Ningbo Open 2026](https://www.worldcubeassociation.org/competitions/NingboOpen2026) | 4.13, 5.36, 3.99, 4.50, 4.66 |
@@ -106,8 +106,8 @@
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **31.95** | Vietnam | [Vietnam Championship 2026](https://www.worldcubeassociation.org/competitions/VietnamChampionship2026) | 31.95, 33.48, 41.16, 35.32, 35.49 |
 | [Henry Lichner](https://www.worldcubeassociation.org/persons/2018LICH05) | **31.98** | United States | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 39.35, 31.98, 44.37, 39.41, 39.52 |
 | [Danny Morgan](https://www.worldcubeassociation.org/persons/2019MORG10) | **33.50** | United Kingdom | [Leicestershire Autumn 2026](https://www.worldcubeassociation.org/competitions/LeicestershireAutumn2026) | 42.52, 33.50, 52.92, 40.92, 40.83 |
+| [Andrew Feng](https://www.worldcubeassociation.org/persons/2020FENG02) | **33.72** | New Zealand | [Taiwan Championship 2026](https://www.worldcubeassociation.org/competitions/TaiwanChampionship2026) | 45.73, 39.37, 48.78, 41.93, 33.72 |
 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | **33.82** | Malaysia | [MYHM UoSM Final Cube Open 2026](https://www.worldcubeassociation.org/competitions/MYHMUoSMFinalCubeOpen2026) | 37.69, 43.25, 33.82, 47.08, 46.60 |
-| [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **34.37** | Singapore | [Malaysia Cube Championship 2026](https://www.worldcubeassociation.org/competitions/MalaysiaCubeChampionship2026) | 40.67, 36.71, 34.37, 42.97, 46.28 |
 
 ### 5x5x5 Cube - Average
 
@@ -151,8 +151,8 @@
 | [Seung Hyuk Nahm (남승혁)](https://www.worldcubeassociation.org/persons/2013NAHM01) | **1:06.89** | Republic of Korea | [Katano Spring 2026](https://www.worldcubeassociation.org/competitions/KatanoSpring2026) | 1:07.51, 1:09.36, 1:03.81 |
 | [Emmanuel Kao](https://www.worldcubeassociation.org/persons/2022KAOE01) | **1:08.27** | Singapore | [Singapore Mega November 2026](https://www.worldcubeassociation.org/competitions/SingaporeMegaNovember2026) | 1:06.64, 1:08.18, 1:09.98 |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | **1:08.75** | Vietnam | [Hanoi Big Cubes 2026](https://www.worldcubeassociation.org/competitions/HanoiBigCubes2026) | 1:16.36, 1:07.88, 1:02.02 |
+| [Dhruv Thirumalairajan](https://www.worldcubeassociation.org/persons/2023THIR06) | **1:10.27** | India | [Vivira Winter Cube Open 2026](https://www.worldcubeassociation.org/competitions/ViviraWinterCubeOpen2026) | 1:07.64, 1:11.65, 1:11.52 |
 | [Henry Lichner](https://www.worldcubeassociation.org/persons/2018LICH05) | **1:10.63** | United States | [4x4 Off US-40 IL 2026](https://www.worldcubeassociation.org/competitions/4x4OffUS40IL2026) | 1:08.06, 1:15.09, 1:08.74 |
-| [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) | **1:11.33** | Ireland | [Rubik's Irish Championship 2026](https://www.worldcubeassociation.org/competitions/IrishChampionship2026) | 1:09.61, 1:11.28, 1:13.10 |
 
 ### 7x7x7 Cube - Single
 

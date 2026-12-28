@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -48,6 +48,7 @@
 | 4 | [Lofoten Open 2026](https://www.worldcubeassociation.org/competitions/LofotenOpen2026) |
 | 4 | [Mental Breakdown II Rzeszów 2024](https://www.worldcubeassociation.org/competitions/MentalBreakdownIIRzeszow2024) |
 | 4 | [Mini Blind Odivelas 2025](https://www.worldcubeassociation.org/competitions/MiniBlindOdivelas2025) |
+| 4 | [Paraguay Nationals FMC 2026](https://www.worldcubeassociation.org/competitions/ParaguayNationalsFMC2026) |
 | 4 | [Please Be Quiet Dhaka 2025](https://www.worldcubeassociation.org/competitions/PleaseBeQuietDhaka2025) |
 | 4 | [Please Don't DNF Kuwait 2024](https://www.worldcubeassociation.org/competitions/PleaseDontDNFKuwait2024) |
 | 4 | [Saskatchewan FMC Sandwich 2024](https://www.worldcubeassociation.org/competitions/SaskatchewanFMCSandwich2024) |
@@ -223,6 +224,7 @@
 | 8 | [Fewest Moves Bogotá X 2025](https://www.worldcubeassociation.org/competitions/FewestMovesBogotaX2025) |
 | 8 | [FMC Argentina 2024](https://www.worldcubeassociation.org/competitions/FMCArgentina2024) |
 | 8 | [FMC Kamppi 2019](https://www.worldcubeassociation.org/competitions/FMCKamppi2019) |
+| 8 | [FMC Sicily 2026](https://www.worldcubeassociation.org/competitions/FMCSicily2026) |
 | 8 | [FMC Ukraine Friendship 2022](https://www.worldcubeassociation.org/competitions/FMCUkraineFriendship2022) |
 | 8 | [FMC Ukrainian Nationals 2025](https://www.worldcubeassociation.org/competitions/FMCUkrainianNationals2025) |
 | 8 | [Gem City Airplane Mode V 2024](https://www.worldcubeassociation.org/competitions/GemCityAirplaneModeV2024) |
@@ -815,6 +817,7 @@
 | 12 | [Vaasa Open 2009](https://www.worldcubeassociation.org/competitions/VaasaOpen2009) |
 | 12 | [Valencia Summer 2018](https://www.worldcubeassociation.org/competitions/ValenciaSummer2018) |
 | 12 | [VERK XIV 2026](https://www.worldcubeassociation.org/competitions/VERKXIV2026) |
+| 12 | [VERK XXV 2026](https://www.worldcubeassociation.org/competitions/VERKXXV2026) |
 | 12 | [Very Mini-sota 2024](https://www.worldcubeassociation.org/competitions/VeryMinisota2024) |
 | 12 | [Villavicencio Open II 2018](https://www.worldcubeassociation.org/competitions/VillavicencioOpenII2018) |
 | 12 | [Waihopai Winter 2026](https://www.worldcubeassociation.org/competitions/WaihopaiWinter2026) |

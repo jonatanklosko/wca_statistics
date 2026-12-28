@@ -1,6 +1,6 @@
 ## Most podiums at a single competition
 
-*Updated on 25 December 2026*
+*Updated on 28 December 2026*
 
 | Podiums | Person |
 | ---: | :--- |
@@ -111,6 +111,7 @@
 | 14 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | [Vardagscubing II - Hive A 2022](https://www.worldcubeassociation.org/competitions/VardagscubingIIHiveA2022/results/podiums) |
 | 14 | [Elian Beguec](https://www.worldcubeassociation.org/persons/2014BEGU01) | [Greek Nationals 2025](https://www.worldcubeassociation.org/competitions/GreekNationals2025/results/podiums) |
 | 14 | [Oliver Fritz](https://www.worldcubeassociation.org/persons/2014FRIT02) | [Turkish Nationals 2024](https://www.worldcubeassociation.org/competitions/TurkishNationals2024/results/podiums) |
+| 14 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [Costa Rica Nationals 2026](https://www.worldcubeassociation.org/competitions/CostaRicaNationals2026/results/podiums) |
 | 14 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [German Open 2019](https://www.worldcubeassociation.org/competitions/GermanOpen2019/results/podiums) |
 | 14 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | [German Open 2025](https://www.worldcubeassociation.org/competitions/GermanOpen2025/results/podiums) |
 | 14 | [Oscar Nieto](https://www.worldcubeassociation.org/persons/2014NIET03) | [Sin Fronteras Ecuador 2019](https://www.worldcubeassociation.org/competitions/SinFronterasEcuador2019/results/podiums) |
@@ -938,6 +939,7 @@
 | 11 | [Dwyane Ramos](https://www.worldcubeassociation.org/persons/2019RAMO05) | [Ōtepoti Big Cubes 2024](https://www.worldcubeassociation.org/competitions/OtepotiBigCubes2024/results/podiums) |
 | 11 | [Dwyane Ramos](https://www.worldcubeassociation.org/persons/2019RAMO05) | [Waihōpai Winter 2024](https://www.worldcubeassociation.org/competitions/WaihopaiWinter2024/results/podiums) |
 | 11 | [Shalóm Melquisedec Batz Rodríguez](https://www.worldcubeassociation.org/persons/2019RODR66) | [Nacionales El Salvador 2024](https://www.worldcubeassociation.org/competitions/NacionalesElSalvador2024/results/podiums) |
+| 11 | [Shalóm Melquisedec Batz Rodríguez](https://www.worldcubeassociation.org/persons/2019RODR66) | [Nacionales El Salvador 2026](https://www.worldcubeassociation.org/competitions/NacionalesElSalvador2026/results/podiums) |
 | 11 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Tashkent Open 2025](https://www.worldcubeassociation.org/competitions/TashkentOpen2025/results/podiums) |
 | 11 | [Timofei Tarasenko](https://www.worldcubeassociation.org/persons/2019TARA09) | [Uzbekistan Nationals 2026](https://www.worldcubeassociation.org/competitions/UzbekistanNationals2026/results/podiums) |
 | 11 | [Cian-Jyun Yang (楊謙君)](https://www.worldcubeassociation.org/persons/2019YANG94) | [Visayas Championship 2023](https://www.worldcubeassociation.org/competitions/VisayasChampionship2023/results/podiums) |

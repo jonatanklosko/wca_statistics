@@ -1,6 +1,6 @@
 ## Most visited continents
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Continents | Person |
 | ---: | :--- |
@@ -216,6 +216,7 @@
 | 4 | [Hongyuan Fu (傅泓源)](https://www.worldcubeassociation.org/persons/2017FUHO01) |
 | 4 | [Yunhao Lou (娄云皓)](https://www.worldcubeassociation.org/persons/2017LOUY01) |
 | 4 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) |
+| 4 | [Nitin Kumar (நிதின் குமார்)](https://www.worldcubeassociation.org/persons/2018KUMA01) |
 | 4 | [John Cook](https://www.worldcubeassociation.org/persons/2018COOK04) |
 | 4 | [Mengfei Shen (沈梦非)](https://www.worldcubeassociation.org/persons/2018SHEN07) |
 | 4 | [Olaf Kuźmiński](https://www.worldcubeassociation.org/persons/2018KUZM02) |

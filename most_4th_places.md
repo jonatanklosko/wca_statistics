@@ -1,7 +1,7 @@
 ## Most 4th places
 
 *Note: Only finals are taken into account.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | 4th places | Person |
 | ---: | :--- |
@@ -23,7 +23,7 @@
 | 171 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
 | 170 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) |
 | 169 | [Adam Marcellus Kelly](https://www.worldcubeassociation.org/persons/2016KELL10) |
-| 162 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
+| 164 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 160 | [Helmer Ewert](https://www.worldcubeassociation.org/persons/2015EWER01) |
 | 159 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |
 | 159 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
@@ -45,15 +45,15 @@
 | 132 | [Lucas Ichiro Yunomae](https://www.worldcubeassociation.org/persons/2014YUNO01) |
 | 132 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) |
 | 130 | [Blake Thompson](https://www.worldcubeassociation.org/persons/2010THOM03) |
-| 129 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
+| 130 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
 | 129 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) |
 | 129 | [Reto Bubendorf](https://www.worldcubeassociation.org/persons/2012BUBE01) |
 | 128 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
 | 128 | [Braden Richards](https://www.worldcubeassociation.org/persons/2017RICH02) |
-| 127 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) |
 | 127 | [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) |
-| 125 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
+| 127 | [Chris Chi](https://www.worldcubeassociation.org/persons/2014CHIC01) |
 | 125 | [Cham J. Chambers](https://www.worldcubeassociation.org/persons/2017CHAM09) |
+| 125 | [Magdalena Pabisz](https://www.worldcubeassociation.org/persons/2017PABI01) |
 | 124 | [James Hildreth](https://www.worldcubeassociation.org/persons/2009HILD01) |
 | 123 | [Oliver Fritz](https://www.worldcubeassociation.org/persons/2014FRIT02) |
 | 122 | [Pedro Giuseppe Garcia Milla](https://www.worldcubeassociation.org/persons/2016MILL07) |
@@ -66,19 +66,19 @@
 | 115 | [Anthony Lafourcade](https://www.worldcubeassociation.org/persons/2014LAFO01) |
 | 113 | [Victor Valentin Glyrskov](https://www.worldcubeassociation.org/persons/2014GLYR01) |
 | 111 | [Rafael de Andrade Cinoto](https://www.worldcubeassociation.org/persons/2007CINO01) |
-| 109 | [Antonie Paterakis](https://www.worldcubeassociation.org/persons/2012PATE01) |
-| 109 | [Ben Stokes](https://www.worldcubeassociation.org/persons/2018STOK01) |
-| 109 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) |
 | 109 | [Maksymilian Kulas](https://www.worldcubeassociation.org/persons/2021KULA02) |
+| 109 | [Rasmus Stub Detlefsen](https://www.worldcubeassociation.org/persons/2014DETL01) |
+| 109 | [Antonie Paterakis](https://www.worldcubeassociation.org/persons/2012PATE01) |
 | 109 | [Fabio Schwandt](https://www.worldcubeassociation.org/persons/2014SCHW02) |
 | 109 | [Erland Flodman](https://www.worldcubeassociation.org/persons/2023FLOD01) |
+| 109 | [Ben Stokes](https://www.worldcubeassociation.org/persons/2018STOK01) |
 | 108 | [Jules Desjardin](https://www.worldcubeassociation.org/persons/2010DESJ01) |
 | 107 | [Hassan Khanani](https://www.worldcubeassociation.org/persons/2018KHAN26) |
 | 107 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) |
 | 107 | [Mats Valk](https://www.worldcubeassociation.org/persons/2007VALK01) |
 | 106 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) |
-| 105 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 105 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
+| 105 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) |
 | 105 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
 | 104 | [Daniel Sheppard](https://www.worldcubeassociation.org/persons/2009SHEP01) |
 | 104 | [Lev Golub (Лев Голуб)](https://www.worldcubeassociation.org/persons/2014HOLU01) |

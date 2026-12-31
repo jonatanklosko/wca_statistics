@@ -1,26 +1,26 @@
 ## Best medal collection from abroad by country
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Country | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
-| United States | **1708** | 1345 | 1153 | 4206 |
+| United States | **1708** | 1348 | 1154 | 4210 |
 | Hungary | **1607** | 1382 | 1177 | 4166 |
 | Russia | **1554** | 831 | 595 | 2980 |
 | Germany | **1547** | 1458 | 1416 | 4421 |
-| China | **1318** | 1229 | 1074 | 3621 |
-| France | **1201** | 1071 | 922 | 3194 |
+| China | **1318** | 1230 | 1076 | 3624 |
+| France | **1201** | 1071 | 923 | 3195 |
 | Netherlands | **1097** | 903 | 791 | 2791 |
 | Poland | **997** | 672 | 542 | 2211 |
 | Hong Kong, China | **602** | 564 | 470 | 1636 |
 | Canada | **596** | 589 | 628 | 1813 |
-| Switzerland | **568** | 581 | 462 | 1611 |
+| Switzerland | **569** | 585 | 462 | 1616 |
 | United Kingdom | **531** | 578 | 541 | 1650 |
-| Malaysia | **530** | 573 | 543 | 1646 |
-| India | **529** | 530 | 499 | 1558 |
+| Malaysia | **530** | 573 | 544 | 1647 |
+| India | **530** | 531 | 499 | 1560 |
 | Italy | **511** | 511 | 519 | 1541 |
-| Republic of Korea | **493** | 403 | 363 | 1259 |
+| Republic of Korea | **493** | 404 | 363 | 1260 |
 | Ukraine | **451** | 457 | 470 | 1378 |
 | Denmark | **422** | 364 | 315 | 1101 |
 | Sweden | **395** | 438 | 426 | 1259 |
@@ -47,8 +47,8 @@
 | Greece | **142** | 175 | 142 | 459 |
 | Slovakia | **126** | 177 | 194 | 497 |
 | Venezuela | **126** | 169 | 162 | 457 |
-| Philippines | **116** | 145 | 135 | 396 |
-| Belarus | **115** | 86 | 100 | 301 |
+| Philippines | **116** | 145 | 136 | 397 |
+| Belarus | **115** | 87 | 100 | 302 |
 | Guatemala | **112** | 71 | 69 | 252 |
 | Brazil | **111** | 127 | 103 | 341 |
 | Thailand | **111** | 124 | 77 | 312 |
@@ -73,9 +73,9 @@
 | Pakistan | **34** | 30 | 30 | 94 |
 | Palestine | **33** | 38 | 57 | 128 |
 | Turkey | **25** | 24 | 27 | 76 |
+| Nigeria | **24** | 42 | 32 | 98 |
 | Belize | **24** | 6 | 3 | 33 |
 | Bulgaria | **23** | 57 | 68 | 148 |
-| Nigeria | **23** | 42 | 32 | 97 |
 | El Salvador | **22** | 30 | 28 | 80 |
 | North Macedonia | **20** | 27 | 32 | 79 |
 | Kuwait | **18** | 17 | 38 | 73 |

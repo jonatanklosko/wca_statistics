@@ -1,15 +1,15 @@
 ## Longest competitions path
 
 *Note: Calculated as the sum of direct distance between subsequent competitions.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Person | Distance |
 | :--- | ---: |
 | [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01) | 713 737 km |
 | [Glen Goh Wee Zhuan (吴洧全)](https://www.worldcubeassociation.org/persons/2015ZHUA01) | 704 272 km |
-| [Maria Oey](https://www.worldcubeassociation.org/persons/2007OEYM01) | 558 037 km |
+| [Maria Oey](https://www.worldcubeassociation.org/persons/2007OEYM01) | 559 013 km |
 | [Feliks Zemdegs](https://www.worldcubeassociation.org/persons/2009ZEMD01) | 514 152 km |
-| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | 502 296 km |
+| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | 502 416 km |
 | [Chris Martin](https://www.worldcubeassociation.org/persons/2013MART03) | 501 669 km |
 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) | 473 449 km |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | 439 588 km |
@@ -18,7 +18,7 @@
 | [Jae Park](https://www.worldcubeassociation.org/persons/2015PARK24) | 416 931 km |
 | [Paul Mahvi](https://www.worldcubeassociation.org/persons/2012MAHV01) | 411 136 km |
 | [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) | 392 481 km |
-| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 388 822 km |
+| [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) | 387 935 km |
 | [Timothy Lawrance](https://www.worldcubeassociation.org/persons/2017LAWR04) | 386 984 km |
 | [Edward Hollingdale](https://www.worldcubeassociation.org/persons/2011HOLL04) | 378 000 km |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | 372 270 km |
@@ -39,8 +39,8 @@
 | [Patrick Kleverlaan](https://www.worldcubeassociation.org/persons/2019KLEV01) | 321 862 km |
 | [Matthew Dickman](https://www.worldcubeassociation.org/persons/2013DICK01) | 321 423 km |
 | [Finn Ickler](https://www.worldcubeassociation.org/persons/2012ICKL01) | 319 974 km |
+| [Calvin Nielson](https://www.worldcubeassociation.org/persons/2014NIEL03) | 315 337 km |
 | [Fabio Bini Graciose](https://www.worldcubeassociation.org/persons/2010GRAC02) | 313 279 km |
-| [Calvin Nielson](https://www.worldcubeassociation.org/persons/2014NIEL03) | 311 847 km |
 | [Gianfranco Huanqui](https://www.worldcubeassociation.org/persons/2013HUAN29) | 310 700 km |
 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) | 307 492 km |
 | [Jordan Crippa](https://www.worldcubeassociation.org/persons/2019CRIP01) | 306 335 km |
@@ -95,7 +95,7 @@
 | [Jasmine Lee](https://www.worldcubeassociation.org/persons/2003LEEJ01) | 228 910 km |
 | [Stephen Griggs](https://www.worldcubeassociation.org/persons/2014GRIG01) | 227 730 km |
 | [Arnaud van Galen](https://www.worldcubeassociation.org/persons/2006GALE01) | 226 730 km |
-| [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) | 226 501 km |
+| [Daniel Mullen](https://www.worldcubeassociation.org/persons/2016MULL04) | 226 683 km |
 | [Jeremy Fleischman](https://www.worldcubeassociation.org/persons/2005FLEI01) | 224 794 km |
 | [Peri Le Dain](https://www.worldcubeassociation.org/persons/2018DAIN02) | 221 786 km |
 | [Firstian Fushada (符逢城)](https://www.worldcubeassociation.org/persons/2015FUSH01) | 221 665 km |
@@ -106,7 +106,7 @@
 | [Kit Clement](https://www.worldcubeassociation.org/persons/2008CLEM01) | 219 396 km |
 | [Cornelius Dieckmann](https://www.worldcubeassociation.org/persons/2009DIEC01) | 218 403 km |
 | [Sébastien Auroux](https://www.worldcubeassociation.org/persons/2008AURO01) | 218 003 km |
-| [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01) | 217 676 km |
+| [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01) | 217 692 km |
 | [Mitchell Anderson](https://www.worldcubeassociation.org/persons/2022ANDE01) | 215 831 km |
 | [Robbie Villarica](https://www.worldcubeassociation.org/persons/2010VILL03) | 215 304 km |
 | [Zayn Khanani](https://www.worldcubeassociation.org/persons/2018KHAN28) | 214 956 km |
@@ -115,7 +115,7 @@
 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) | 210 285 km |
 | [Carmen Teo (张斌婕)](https://www.worldcubeassociation.org/persons/2012JIET01) | 209 899 km |
 | [Michael Young](https://www.worldcubeassociation.org/persons/2008YOUN02) | 209 648 km |
-| [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) | 208 185 km |
+| [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) | 209 161 km |
 | [Lars Vandenbergh](https://www.worldcubeassociation.org/persons/2003VAND01) | 207 535 km |
 | [Juliette Sébastien](https://www.worldcubeassociation.org/persons/2014SEBA01) | 206 080 km |
 | [Eva Kato (加藤映葉)](https://www.worldcubeassociation.org/persons/2013KATO01) | 205 837 km |
@@ -126,7 +126,7 @@
 | [Jeff Park](https://www.worldcubeassociation.org/persons/2015PARK08) | 199 141 km |
 | [Lim Hung (林弘)](https://www.worldcubeassociation.org/persons/2016HUNG08) | 197 543 km |
 | [Jack Cai](https://www.worldcubeassociation.org/persons/2014CAIJ02) | 196 667 km |
-| [Ge Shi (石歌)](https://www.worldcubeassociation.org/persons/2024GESH01) | 196 231 km |
+| [Ge Shi (石歌)](https://www.worldcubeassociation.org/persons/2024GESH01) | 196 252 km |
 | [Ilya Tsiareshka](https://www.worldcubeassociation.org/persons/2012TERE01) | 195 865 km |
 | [Chan Tak Chuen (陳德泉)](https://www.worldcubeassociation.org/persons/2007CHUE01) | 195 700 km |
 | [Philipp Weyer](https://www.worldcubeassociation.org/persons/2010WEYE01) | 195 582 km |
@@ -159,15 +159,15 @@
 | [Maxim Chechnev](https://www.worldcubeassociation.org/persons/2011CHEC01) | 181 021 km |
 | [Mark Boyanowski](https://www.worldcubeassociation.org/persons/2014BOYA01) | 180 635 km |
 | [Damir Zhanataev](https://www.worldcubeassociation.org/persons/2017ZHAD01) | 179 143 km |
-| [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) | 179 073 km |
+| [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) | 179 018 km |
 | [Nora Akkersdijk](https://www.worldcubeassociation.org/persons/2009CHRI03) | 178 558 km |
 | [Kate Grahame](https://www.worldcubeassociation.org/persons/2018GRAH05) | 178 472 km |
 | [Lisa Kucala](https://www.worldcubeassociation.org/persons/2019KUCA01) | 176 727 km |
 | [Tyler Williams](https://www.worldcubeassociation.org/persons/2017WILL05) | 175 763 km |
 | [William Gan Wei Ren (颜伟仁)](https://www.worldcubeassociation.org/persons/2014RENW01) | 175 745 km |
 | [Yifan Wang (王逸帆)](https://www.worldcubeassociation.org/persons/2017WANY29) | 175 413 km |
+| [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) | 174 202 km |
 | [Bhargav Narasimhan](https://www.worldcubeassociation.org/persons/2011NARA02) | 174 107 km |
-| [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) | 173 672 km |
 | [Alexander Lin](https://www.worldcubeassociation.org/persons/2007LING01) | 173 379 km |
 | [Nathaniel Berg](https://www.worldcubeassociation.org/persons/2012BERG04) | 172 823 km |
 | [Ramona Orzel](https://www.worldcubeassociation.org/persons/2019ORZE03) | 172 472 km |
@@ -177,13 +177,13 @@
 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) | 171 126 km |
 | [Luchen Zhang (张录辰)](https://www.worldcubeassociation.org/persons/2007LUCH02) | 170 787 km |
 | [Christopher Olson](https://www.worldcubeassociation.org/persons/2009OLSO01) | 169 637 km |
-| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 169 121 km |
-| [Nicolas Gertner Kilian](https://www.worldcubeassociation.org/persons/2013GERT01) | 167 564 km |
+| [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | 168 937 km |
 | [Harsha Paladugu](https://www.worldcubeassociation.org/persons/2017PALA08) | 167 021 km |
 | [Yuyang Zhen (甄禹扬)](https://www.worldcubeassociation.org/persons/2013ZHEN11) | 167 015 km |
 | [Yunqi Ouyang (欧阳韵奇)](https://www.worldcubeassociation.org/persons/2007YUNQ01) | 166 958 km |
 | [Natán Riggenbach](https://www.worldcubeassociation.org/persons/2011RIGG03) | 166 738 km |
-| [Katie Hull](https://www.worldcubeassociation.org/persons/2010HULL01) | 166 071 km |
+| [Katie Hull](https://www.worldcubeassociation.org/persons/2010HULL01) | 166 254 km |
+| [Nicolas Gertner Kilian](https://www.worldcubeassociation.org/persons/2013GERT01) | 166 076 km |
 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) | 164 675 km |
 | [Naren Ramesh](https://www.worldcubeassociation.org/persons/2015RAME02) | 164 327 km |
 | [Laura Ohrndorf](https://www.worldcubeassociation.org/persons/2009OHRN01) | 164 174 km |
@@ -195,7 +195,7 @@
 | [Thaynara Santana de Oliveira](https://www.worldcubeassociation.org/persons/2011OLIV03) | 163 414 km |
 | [Dylan Govic](https://www.worldcubeassociation.org/persons/2015GOVI01) | 163 325 km |
 | [Lorenzo Vigani Poli](https://www.worldcubeassociation.org/persons/2007POLI01) | 163 316 km |
-| [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) | 161 989 km |
+| [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) | 162 442 km |
 | [Kaijun Lin (林恺俊)](https://www.worldcubeassociation.org/persons/2013LINK01) | 161 781 km |
 | [Michael Chai (柴天方)](https://www.worldcubeassociation.org/persons/2016CHAI03) | 161 357 km |
 | [Abdel Issa (عبدالرحمن عيسى)](https://www.worldcubeassociation.org/persons/2019ISSA04) | 160 478 km |
@@ -235,14 +235,14 @@
 | [Jonah Crosby](https://www.worldcubeassociation.org/persons/2012CROS01) | 148 755 km |
 | [Akash Rupela](https://www.worldcubeassociation.org/persons/2012RUPE01) | 148 203 km |
 | [Tyson Mao (毛台勝)](https://www.worldcubeassociation.org/persons/2004MAOT02) | 147 629 km |
+| [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) | 147 440 km |
 | [Abdullah Gulab](https://www.worldcubeassociation.org/persons/2014GULA02) | 146 555 km |
 | [Simon Liang](https://www.worldcubeassociation.org/persons/2016LIAN22) | 146 445 km |
-| [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) | 146 146 km |
 | [James Wang (王俊杰)](https://www.worldcubeassociation.org/persons/2015WANG87) | 145 614 km |
 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) | 145 386 km |
 | [Wilhelm Kilders](https://www.worldcubeassociation.org/persons/2010KILD02) | 145 210 km |
 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) | 144 851 km |
-| [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) | 144 399 km |
+| [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) | 144 406 km |
 | [Simone Bentlage](https://www.worldcubeassociation.org/persons/2014OHLE01) | 144 221 km |
 | [Xuming Wang (王旭明)](https://www.worldcubeassociation.org/persons/2013WANG67) | 144 106 km |
 | [Rituraj Sohoni](https://www.worldcubeassociation.org/persons/2012SOHO01) | 143 619 km |
@@ -276,6 +276,7 @@
 | [Takuma Shirahase (白波瀬拓磨)](https://www.worldcubeassociation.org/persons/2007SHIR01) | 136 857 km |
 | [Qixian Cao (曹岂娴)](https://www.worldcubeassociation.org/persons/2023CAOQ01) | 136 129 km |
 | [Ibrahim Khanani](https://www.worldcubeassociation.org/persons/2018KHAN27) | 136 031 km |
+| [Nitin Kumar (நிதின் குமார்)](https://www.worldcubeassociation.org/persons/2018KUMA01) | 135 856 km |
 | [Nikhil Soares](https://www.worldcubeassociation.org/persons/2015SOAR01) | 135 838 km |
 | [Ben Baron](https://www.worldcubeassociation.org/persons/2016BARO04) | 134 575 km |
 | [Aniket Das](https://www.worldcubeassociation.org/persons/2015DASA02) | 133 872 km |
@@ -284,27 +285,28 @@
 | [Lina Weyer](https://www.worldcubeassociation.org/persons/2009TISS01) | 132 879 km |
 | [Jaxon Foster](https://www.worldcubeassociation.org/persons/2021FOST01) | 132 754 km |
 | [Wang Junwen (王俊文)](https://www.worldcubeassociation.org/persons/2009JUNW01) | 131 838 km |
-| [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) | 131 649 km |
+| [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) | 131 669 km |
 | [Henrik Buus Aagaard](https://www.worldcubeassociation.org/persons/2006BUUS01) | 131 482 km |
 | [Filippo Brancaleoni](https://www.worldcubeassociation.org/persons/2008BRAN01) | 130 933 km |
 | [Hari Anirudh](https://www.worldcubeassociation.org/persons/2013ANIR01) | 130 391 km |
 | [Lichi Fang (方力驰)](https://www.worldcubeassociation.org/persons/2018FANG03) | 130 236 km |
-| [Zaya Qiaolong (俏龙扎雅)](https://www.worldcubeassociation.org/persons/2024QIAO03) | 130 094 km |
+| [Zaya Qiaolong (俏龙扎雅)](https://www.worldcubeassociation.org/persons/2024QIAO03) | 130 114 km |
 | [Sarah Strong](https://www.worldcubeassociation.org/persons/2007STRO01) | 130 048 km |
 | [Livia Kleiner](https://www.worldcubeassociation.org/persons/2013KLEI03) | 129 766 km |
 | [Weixing Zhang (张炜星)](https://www.worldcubeassociation.org/persons/2009ZHAN53) | 129 639 km |
+| [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | 129 153 km |
 | [Yibo Wang (王奕博)](https://www.worldcubeassociation.org/persons/2018WANG39) | 129 126 km |
 | [Sula Mareska](https://www.worldcubeassociation.org/persons/2019MARE07) | 129 063 km |
 | [Claude Cantin](https://www.worldcubeassociation.org/persons/2012CANT01) | 128 918 km |
 | [Leung Yu Ching (梁宇正)](https://www.worldcubeassociation.org/persons/2008CHIN01) | 128 602 km |
 | [Charles Zhu (朱彦臣)](https://www.worldcubeassociation.org/persons/2017ZHUY07) | 128 142 km |
+| [Zachary Miller](https://www.worldcubeassociation.org/persons/2017MILL04) | 128 017 km |
 | [Sameer Aggarwal](https://www.worldcubeassociation.org/persons/2017AGGA01) | 127 944 km |
 | [Zachary White](https://www.worldcubeassociation.org/persons/2010WHIT05) | 127 702 km |
 | [Sean Hartman](https://www.worldcubeassociation.org/persons/2016HART02) | 127 565 km |
 | [Stefan Pochmann](https://www.worldcubeassociation.org/persons/2003POCH01) | 127 553 km |
 | [Aryan Kejriwal](https://www.worldcubeassociation.org/persons/2013KEJR01) | 127 167 km |
 | [Chao-Che Chung (鍾肇哲)](https://www.worldcubeassociation.org/persons/2012CHON03) | 127 043 km |
-| [Zachary Miller](https://www.worldcubeassociation.org/persons/2017MILL04) | 126 807 km |
 | [Pedro Henrique Maciel Ceccopieri Belo (陈昊然)](https://www.worldcubeassociation.org/persons/2015BELO02) | 126 429 km |
 | [Timothy Castle](https://www.worldcubeassociation.org/persons/2016CAST48) | 126 427 km |
 | [Zhibo Jin (金智博)](https://www.worldcubeassociation.org/persons/2018JINZ02) | 126 159 km |
@@ -316,7 +318,6 @@
 | [Dene Beardsley](https://www.worldcubeassociation.org/persons/2009BEAR01) | 124 097 km |
 | [Peter Still](https://www.worldcubeassociation.org/persons/2005STIL01) | 124 022 km |
 | [Joseph Liu (劉睿博)](https://www.worldcubeassociation.org/persons/2023LIUJ01) | 123 892 km |
-| [Nitin Kumar (நிதின் குமார்)](https://www.worldcubeassociation.org/persons/2018KUMA01) | 123 796 km |
 | [Đỗ Quang Hưng](https://www.worldcubeassociation.org/persons/2019HUNG16) | 123 735 km |
 | [Rama Temmink](https://www.worldcubeassociation.org/persons/2006TEMM01) | 123 388 km |
 | [Ming Dao Ting](https://www.worldcubeassociation.org/persons/2018TING05) | 123 290 km |
@@ -330,7 +331,6 @@
 | [Liam Wadek](https://www.worldcubeassociation.org/persons/2017WADE01) | 121 274 km |
 | [Tripp Peters](https://www.worldcubeassociation.org/persons/2017PETE04) | 120 877 km |
 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) | 119 872 km |
-| [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) | 119 765 km |
 | [Roman Strakhov](https://www.worldcubeassociation.org/persons/2012STRA02) | 119 658 km |
 | [Junqi Feng (冯骏骐)](https://www.worldcubeassociation.org/persons/2015FENG12) | 119 145 km |
 | [Weston Mizumoto](https://www.worldcubeassociation.org/persons/2008MIZU01) | 118 659 km |
@@ -383,6 +383,7 @@
 | [Rami Sbahi](https://www.worldcubeassociation.org/persons/2011SBAH01) | 109 560 km |
 | [Shuxiu Jiang (蒋束修)](https://www.worldcubeassociation.org/persons/2023JIAN21) | 109 531 km |
 | [Mitchell Chiew](https://www.worldcubeassociation.org/persons/2011CHIE01) | 109 458 km |
+| [Ricardo Olea Catalán](https://www.worldcubeassociation.org/persons/2017CATA04) | 109 394 km |
 | [AJ Smith](https://www.worldcubeassociation.org/persons/2019SMIT36) | 109 364 km |
 | [Lucas Nieuwland](https://www.worldcubeassociation.org/persons/2018NIEU01) | 109 113 km |
 | [Philippe Schwartz](https://www.worldcubeassociation.org/persons/2018SCHW02) | 109 020 km |
@@ -391,12 +392,11 @@
 | [Darren Siew Ee Yaang (蕭奕暘)](https://www.worldcubeassociation.org/persons/2009SIEW01) | 108 769 km |
 | [Tina Xiangyan Jin (金香延)](https://www.worldcubeassociation.org/persons/2015JINX01) | 108 700 km |
 | [Manfred Siew Ee Sheng (蕭奕晟)](https://www.worldcubeassociation.org/persons/2009SIEW03) | 108 348 km |
+| [Yuxuan Huang (黄宇轩)](https://www.worldcubeassociation.org/persons/2015HUAN32) | 108 112 km |
 | [Lucas Stambaugh](https://www.worldcubeassociation.org/persons/2018STAM01) | 107 956 km |
 | [Aamir Saifee](https://www.worldcubeassociation.org/persons/2015SAIF01) | 107 791 km |
 | [Jerry Chung (鍾養浩)](https://www.worldcubeassociation.org/persons/2017HOJE01) | 107 782 km |
 | [Eason Siew Ee Son (蕭奕晨)](https://www.worldcubeassociation.org/persons/2009SIEW02) | 107 609 km |
-| [Yuxuan Huang (黄宇轩)](https://www.worldcubeassociation.org/persons/2015HUAN32) | 107 597 km |
-| [Ricardo Olea Catalán](https://www.worldcubeassociation.org/persons/2017CATA04) | 107 534 km |
 | [Catherine Rush](https://www.worldcubeassociation.org/persons/2023RUSH01) | 107 468 km |
 | [Edward Lin](https://www.worldcubeassociation.org/persons/2008LINE02) | 107 392 km |
 | [Siew Hann Wen (蕭漢文)](https://www.worldcubeassociation.org/persons/2010WENS01) | 107 322 km |
@@ -413,8 +413,8 @@
 | [Nathan Dwyer](https://www.worldcubeassociation.org/persons/2011DWYE02) | 105 186 km |
 | [Rachel Smith](https://www.worldcubeassociation.org/persons/2015FERA01) | 104 696 km |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 104 610 km |
-| [Zachary Garber](https://www.worldcubeassociation.org/persons/2014GARB01) | 104 082 km |
 | [Callum Hales-Jepp](https://www.worldcubeassociation.org/persons/2012HALE01) | 104 082 km |
+| [Zachary Garber](https://www.worldcubeassociation.org/persons/2014GARB01) | 104 082 km |
 | [Ray Bai](https://www.worldcubeassociation.org/persons/2014BAIR01) | 104 046 km |
 | [Patrick Kelly](https://www.worldcubeassociation.org/persons/2007KELL02) | 103 784 km |
 | [Kenneth Lu](https://www.worldcubeassociation.org/persons/2012LUKE01) | 103 259 km |
@@ -430,9 +430,9 @@
 | [Sumanth Chandrupatla](https://www.worldcubeassociation.org/persons/2017CHAN07) | 101 081 km |
 | [Dan Cohen](https://www.worldcubeassociation.org/persons/2007COHE01) | 100 861 km |
 | [Yongtao Sun (孙永涛)](https://www.worldcubeassociation.org/persons/2013SUNY02) | 100 647 km |
+| [Will Russo](https://www.worldcubeassociation.org/persons/2015RUSS03) | 100 573 km |
 | [Andrey Che](https://www.worldcubeassociation.org/persons/2015CHEA01) | 100 455 km |
 | [Vincent Liu (刘鹤洋)](https://www.worldcubeassociation.org/persons/2015LIUH05) | 100 314 km |
-| [Will Russo](https://www.worldcubeassociation.org/persons/2015RUSS03) | 100 220 km |
 | [Oscar Luigi M. Gravador](https://www.worldcubeassociation.org/persons/2016GRAV02) | 100 192 km |
 | [Shek Ho Hin (石灝軒)](https://www.worldcubeassociation.org/persons/2016HINS02) | 100 107 km |
 | [Wei En Seet (薛玮恩)](https://www.worldcubeassociation.org/persons/2024SEET01) | 99 916 km |
@@ -475,7 +475,7 @@
 | [Michael Tripodi](https://www.worldcubeassociation.org/persons/2021TRIP01) | 95 114 km |
 | [Coral Yuxin Cai (蔡羽欣)](https://www.worldcubeassociation.org/persons/2016CAIY03) | 94 955 km |
 | [Isaac Myers](https://www.worldcubeassociation.org/persons/2015MYER02) | 94 937 km |
-| [Arttu Puttonen](https://www.worldcubeassociation.org/persons/2016PUTT01) | 94 820 km |
+| [Arttu Puttonen](https://www.worldcubeassociation.org/persons/2016PUTT01) | 94 793 km |
 | [Frank Morris](https://www.worldcubeassociation.org/persons/2003MORR01) | 94 662 km |
 | [Anatolii Turenko](https://www.worldcubeassociation.org/persons/2018TURE01) | 94 446 km |
 | [Anto Kam (甘浩東)](https://www.worldcubeassociation.org/persons/2017TUNG13) | 94 395 km |
@@ -491,7 +491,7 @@
 | [Henry Savich](https://www.worldcubeassociation.org/persons/2013SAVI01) | 93 131 km |
 | [Tatsuya Ookubo (大久保達也)](https://www.worldcubeassociation.org/persons/2006OOKU02) | 92 832 km |
 | [Yu Sajima (佐島優)](https://www.worldcubeassociation.org/persons/2008SAJI01) | 92 705 km |
-| [Tristan Patrick](https://www.worldcubeassociation.org/persons/2016PATR03) | 92 635 km |
+| [Tristan Patrick](https://www.worldcubeassociation.org/persons/2016PATR03) | 92 655 km |
 | [Alexandre Carlier](https://www.worldcubeassociation.org/persons/2012CARL03) | 92 564 km |
 | [Joyce Peh](https://www.worldcubeassociation.org/persons/2017PEHJ01) | 92 427 km |
 | [Justus Danielsen](https://www.worldcubeassociation.org/persons/2016DANI08) | 92 389 km |
@@ -530,8 +530,8 @@
 | [Mary Hennessy](https://www.worldcubeassociation.org/persons/2015HENN02) | 89 928 km |
 | [Rodrigo Zarate](https://www.worldcubeassociation.org/persons/2014ZARA01) | 89 912 km |
 | [Jonathan Esparaz](https://www.worldcubeassociation.org/persons/2013ESPA01) | 89 855 km |
-| [Calix Tang](https://www.worldcubeassociation.org/persons/2015TANG04) | 89 826 km |
 | [Chan Hay Yin (陳希言)](https://www.worldcubeassociation.org/persons/2015YINC01) | 89 699 km |
+| [Calix Tang](https://www.worldcubeassociation.org/persons/2015TANG04) | 89 650 km |
 | [Varun Mohanraj](https://www.worldcubeassociation.org/persons/2015MOHA10) | 89 637 km |
 | [Noa Arthurs](https://www.worldcubeassociation.org/persons/2012ARTH01) | 89 580 km |
 | [Bradley Sampson](https://www.worldcubeassociation.org/persons/2008SAMP01) | 89 510 km |
@@ -737,6 +737,7 @@
 | [Andres Taipe](https://www.worldcubeassociation.org/persons/2023TAIP01) | 72 324 km |
 | [Tim McMahon](https://www.worldcubeassociation.org/persons/2009MCMA01) | 72 322 km |
 | [Lachlan Stephens](https://www.worldcubeassociation.org/persons/2018STEP07) | 72 198 km |
+| [Noah Kraft](https://www.worldcubeassociation.org/persons/2016KRAF01) | 72 054 km |
 | [Cian-Jyun Yang (楊謙君)](https://www.worldcubeassociation.org/persons/2019YANG94) | 72 015 km |
 | [Zhiyuan Ma (马之元)](https://www.worldcubeassociation.org/persons/2017MAZH04) | 71 966 km |
 | [Tee Kai Long](https://www.worldcubeassociation.org/persons/2017LONG14) | 71 918 km |
@@ -744,10 +745,9 @@
 | [Daniel Cho](https://www.worldcubeassociation.org/persons/2021CHOD01) | 71 908 km |
 | [Flurin König](https://www.worldcubeassociation.org/persons/2019KONI03) | 71 782 km |
 | [Lachlan Cooke](https://www.worldcubeassociation.org/persons/2021COOK03) | 71 750 km |
-| [Damian Wilding](https://www.worldcubeassociation.org/persons/2014WILD03) | 71 715 km |
+| [Damian Wilding](https://www.worldcubeassociation.org/persons/2014WILD03) | 71 716 km |
 | [Nikhil Mande](https://www.worldcubeassociation.org/persons/2008MAND01) | 71 695 km |
 | [Oliver Fritz](https://www.worldcubeassociation.org/persons/2014FRIT02) | 71 680 km |
-| [Noah Kraft](https://www.worldcubeassociation.org/persons/2016KRAF01) | 71 662 km |
 | [Nicholas McKee](https://www.worldcubeassociation.org/persons/2015MCKE02) | 71 658 km |
 | [Abhi Gawande](https://www.worldcubeassociation.org/persons/2013GAWA01) | 71 637 km |
 | [Anjie Zhao (赵安洁)](https://www.worldcubeassociation.org/persons/2018ZHAO48) | 71 634 km |
@@ -764,16 +764,16 @@
 | [Marco Antonio Olivares Garcia](https://www.worldcubeassociation.org/persons/2016GARC32) | 71 145 km |
 | [Levi Eyou](https://www.worldcubeassociation.org/persons/2019EYOU01) | 71 040 km |
 | [Oleg Gritsenko](https://www.worldcubeassociation.org/persons/2011GRIT01) | 70 861 km |
-| [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 70 701 km |
 | [Hao Wang (王皓)](https://www.worldcubeassociation.org/persons/2009WANG43) | 70 701 km |
+| [Michał Halczuk](https://www.worldcubeassociation.org/persons/2006HALC01) | 70 701 km |
 | [Antonio Bonessi](https://www.worldcubeassociation.org/persons/2019BONE03) | 70 576 km |
 | [Ramesh Vidyasagar](https://www.worldcubeassociation.org/persons/2013VIDY01) | 70 558 km |
 | [Eddie Artze](https://www.worldcubeassociation.org/persons/2020ARTZ01) | 70 510 km |
 | [Richard Delacoste](https://www.worldcubeassociation.org/persons/2015DELA05) | 70 438 km |
 | [Jake Klassen](https://www.worldcubeassociation.org/persons/2016KLAS01) | 70 398 km |
 | [Shunei Miyauchi (宮内俊英)](https://www.worldcubeassociation.org/persons/2017MIYA07) | 70 380 km |
+| [Clay Moore](https://www.worldcubeassociation.org/persons/2017MOOR03) | 70 261 km |
 | [Yunliang Zhang (张赟量)](https://www.worldcubeassociation.org/persons/2016ZHAN45) | 70 253 km |
-| [Clay Moore](https://www.worldcubeassociation.org/persons/2017MOOR03) | 70 245 km |
 | [Liam Highducheck](https://www.worldcubeassociation.org/persons/2015HIGH01) | 70 222 km |
 | [Tomas Kristiansson](https://www.worldcubeassociation.org/persons/2007KRIS01) | 70 094 km |
 | [Sebastiano Tronto](https://www.worldcubeassociation.org/persons/2011TRON02) | 70 016 km |
@@ -784,9 +784,9 @@
 | [Lê Thành Vinh](https://www.worldcubeassociation.org/persons/2019VINH01) | 69 852 km |
 | [Jared Stinson](https://www.worldcubeassociation.org/persons/2014STIN01) | 69 819 km |
 | [Kennan LeJeune](https://www.worldcubeassociation.org/persons/2013LEJE03) | 69 727 km |
+| [Antto Pitkänen](https://www.worldcubeassociation.org/persons/2017PITK01) | 69 582 km |
 | [Sittinon Sukhaya (สิทธินนท์ สุขายะ)](https://www.worldcubeassociation.org/persons/2009SUKH01) | 69 512 km |
 | [AJ Blair](https://www.worldcubeassociation.org/persons/2009BLAI01) | 69 511 km |
-| [Antto Pitkänen](https://www.worldcubeassociation.org/persons/2017PITK01) | 69 473 km |
 | [Tijmen van der Ree](https://www.worldcubeassociation.org/persons/2016REET01) | 69 453 km |
 | [Maosheng Chen (陈茂盛)](https://www.worldcubeassociation.org/persons/2012CHEN44) | 69 431 km |
 | [Spursh Deshpande (स्पर्श देशपांडे)](https://www.worldcubeassociation.org/persons/2018DESH04) | 69 385 km |
@@ -795,7 +795,7 @@
 | [Toby Seufert](https://www.worldcubeassociation.org/persons/2021SEUF01) | 69 198 km |
 | [Dylan Hughlett](https://www.worldcubeassociation.org/persons/2012HUGH01) | 68 985 km |
 | [Ale Restrepo](https://www.worldcubeassociation.org/persons/2017ECHE04) | 68 968 km |
-| [Cade Beck](https://www.worldcubeassociation.org/persons/2018BECK05) | 68 862 km |
+| [Cade Beck](https://www.worldcubeassociation.org/persons/2018BECK05) | 68 864 km |
 | [Aneesh Sawant](https://www.worldcubeassociation.org/persons/2013SAWA01) | 68 841 km |
 | [Valeriya Gaidarly (Валерия Гайдарлы)](https://www.worldcubeassociation.org/persons/2013GAID01) | 68 828 km |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 68 781 km |
@@ -808,17 +808,17 @@
 | [Leia Jiang](https://www.worldcubeassociation.org/persons/2014JIAN10) | 68 621 km |
 | [Serhii Koksharov (Сергій Кокшаров)](https://www.worldcubeassociation.org/persons/2013KOKS01) | 68 615 km |
 | [Anael Champion](https://www.worldcubeassociation.org/persons/2017CHAM02) | 68 610 km |
+| [Alex Bohac](https://www.worldcubeassociation.org/persons/2018BOHA01) | 68 554 km |
 | [Pranav Prabhu](https://www.worldcubeassociation.org/persons/2016PRAB03) | 68 549 km |
 | [Xusheng Hong (洪旭升)](https://www.worldcubeassociation.org/persons/2010HONG07) | 68 489 km |
 | [Lam Yu Ching (林雨晴)](https://www.worldcubeassociation.org/persons/2012CHIN04) | 68 452 km |
-| [Alex Bohac](https://www.worldcubeassociation.org/persons/2018BOHA01) | 68 409 km |
 | [Yu-Hsuan Chang (張祐瑄)](https://www.worldcubeassociation.org/persons/2013CHAN09) | 68 369 km |
 | [Andreas Pohl](https://www.worldcubeassociation.org/persons/2012POHL01) | 68 287 km |
 | [Aurelien Souchet (高凡)](https://www.worldcubeassociation.org/persons/2006SOUC01) | 68 095 km |
 | [Vasily Stasyev](https://www.worldcubeassociation.org/persons/2010STAS01) | 68 079 km |
 | [Jun Sasagawa (笹川純)](https://www.worldcubeassociation.org/persons/2014SASA01) | 68 041 km |
-| [Jaspar Liu (劉尚捷)](https://www.worldcubeassociation.org/persons/2022LIUJ06) | 68 035 km |
 | [Jeremy Benik](https://www.worldcubeassociation.org/persons/2016BENI05) | 68 035 km |
+| [Jaspar Liu (劉尚捷)](https://www.worldcubeassociation.org/persons/2022LIUJ06) | 68 035 km |
 | [Donglei Li (李冬雷)](https://www.worldcubeassociation.org/persons/2009LIDO01) | 67 995 km |
 | [Sanio Kasumovic](https://www.worldcubeassociation.org/persons/2009KASU01) | 67 934 km |
 | [Kirstine Buus Aagaard](https://www.worldcubeassociation.org/persons/2006BUUS02) | 67 847 km |
@@ -916,8 +916,8 @@
 | [Arisandra Soo](https://www.worldcubeassociation.org/persons/2018SOOA01) | 63 344 km |
 | [Tomáš Nguyen](https://www.worldcubeassociation.org/persons/2014QUYN02) | 63 338 km |
 | [Kanneti Sae Han (คันธ์เนตี แซ่ห่าน)](https://www.worldcubeassociation.org/persons/2008HANK01) | 63 260 km |
+| [Kim Roger Haraldsen](https://www.worldcubeassociation.org/persons/2015LARS04) | 63 242 km |
 | [Bernhard Brodowsky](https://www.worldcubeassociation.org/persons/2016BROD01) | 63 236 km |
-| [Kim Roger Haraldsen](https://www.worldcubeassociation.org/persons/2015LARS04) | 63 235 km |
 | [Ruihang Xu (许瑞航)](https://www.worldcubeassociation.org/persons/2017XURU04) | 63 152 km |
 | [Hargun Singh Tikku](https://www.worldcubeassociation.org/persons/2017TIKK01) | 63 136 km |
 | [Ash Black](https://www.worldcubeassociation.org/persons/2017BLAC06) | 63 041 km |
@@ -980,8 +980,8 @@
 | [Hannes Müller](https://www.worldcubeassociation.org/persons/2018MULL07) | 60 011 km |
 | [Rahul Venkatesan](https://www.worldcubeassociation.org/persons/2014VENK02) | 60 008 km |
 | [Hunor Bózsing](https://www.worldcubeassociation.org/persons/2009BOZS01) | 60 005 km |
-| [Joey Day](https://www.worldcubeassociation.org/persons/2022DAYJ01) | 59 985 km |
 | [Yuichiro Kizu (木津勇一郎)](https://www.worldcubeassociation.org/persons/2014KIZU01) | 59 985 km |
+| [Joey Day](https://www.worldcubeassociation.org/persons/2022DAYJ01) | 59 960 km |
 | [Alexis Margaret Magtibay](https://www.worldcubeassociation.org/persons/2016MAGT01) | 59 950 km |
 | [Panashe Sharma](https://www.worldcubeassociation.org/persons/2022SHAR36) | 59 947 km |
 | [Drew Brads](https://www.worldcubeassociation.org/persons/2010BRAD01) | 59 918 km |

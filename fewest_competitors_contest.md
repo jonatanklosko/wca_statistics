@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -445,6 +445,7 @@
 | 10 | [DNFeandont Tijuana 2024](https://www.worldcubeassociation.org/competitions/DNFeandontTijuana2024) |
 | 10 | [Don't DNF in Tijuana 2023](https://www.worldcubeassociation.org/competitions/DontDNFinTijuana2023) |
 | 10 | [Draughons 2006](https://www.worldcubeassociation.org/competitions/Draughons2006) |
+| 10 | [Dual FMC and More Maine 2026](https://www.worldcubeassociation.org/competitions/DualFMCandMoreMaine2026) |
 | 10 | [El Coca Open 2025](https://www.worldcubeassociation.org/competitions/ElCocaOpen2025) |
 | 10 | [Estonian Open 2014](https://www.worldcubeassociation.org/competitions/EstonianOpen2014) |
 | 10 | [Eswatini Nationals 2026](https://www.worldcubeassociation.org/competitions/EswatiniNationals2026) |

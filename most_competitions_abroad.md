@@ -1,25 +1,25 @@
 ## Most competitions abroad
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Competitions | Person |
 | ---: | :--- |
 | 240 | [Callum James Goodyear-Jørgensen](https://www.worldcubeassociation.org/persons/2012GOOD02) |
-| 222 | [Maria Oey](https://www.worldcubeassociation.org/persons/2007OEYM01) |
+| 223 | [Maria Oey](https://www.worldcubeassociation.org/persons/2007OEYM01) |
 | 206 | [Glen Goh Wee Zhuan (吴洧全)](https://www.worldcubeassociation.org/persons/2015ZHUA01) |
 | 192 | [Ioannis Papadopoulos](https://www.worldcubeassociation.org/persons/2013PAPA01) |
 | 167 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |
 | 166 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
 | 162 | [István Kocza](https://www.worldcubeassociation.org/persons/2005KOCZ01) |
 | 162 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) |
-| 161 | [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) |
+| 162 | [Ton Dennenbroek](https://www.worldcubeassociation.org/persons/2003DENN01) |
 | 159 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 153 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) |
 | 153 | [Nevins Chan Pak Hoong (陈百鸿)](https://www.worldcubeassociation.org/persons/2010CHAN20) |
 | 150 | [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01) |
 | 147 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) |
+| 145 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 144 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 144 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 140 | [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) |
 | 138 | [Anto Kam (甘浩東)](https://www.worldcubeassociation.org/persons/2017TUNG13) |
 | 138 | [Anyu Zhang (张安宇)](https://www.worldcubeassociation.org/persons/2012ZHAN08) |
@@ -74,12 +74,12 @@
 | 81 | [Ethan Ekström](https://www.worldcubeassociation.org/persons/2018EKST01) |
 | 80 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 80 | [Chris Krueger](https://www.worldcubeassociation.org/persons/2006KRUE01) |
+| 79 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
 | 79 | [Ming Zheng (郑鸣)](https://www.worldcubeassociation.org/persons/2009ZHEN11) |
 | 79 | [Jedrick Remonde](https://www.worldcubeassociation.org/persons/2008REMO01) |
 | 79 | [Dorian Chan](https://www.worldcubeassociation.org/persons/2023DORI01) |
-| 78 | [Emile Compion](https://www.worldcubeassociation.org/persons/2007COMP01) |
 | 78 | [Amey Gaba](https://www.worldcubeassociation.org/persons/2016GABA02) |
-| 78 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
+| 78 | [Emile Compion](https://www.worldcubeassociation.org/persons/2007COMP01) |
 | 77 | [Muhtasim Al-Farabi](https://www.worldcubeassociation.org/persons/2017FARA06) |
 | 77 | [Burno Chak Kwan Li (李澤堃)](https://www.worldcubeassociation.org/persons/2017KWAN05) |
 | 77 | [Ivan Li Ka Leong (李嘉亮)](https://www.worldcubeassociation.org/persons/2015LEON02) |
@@ -90,10 +90,10 @@
 | 76 | [Samuel Simko](https://www.worldcubeassociation.org/persons/2016SIMK01) |
 | 76 | [Jānis Zirnis](https://www.worldcubeassociation.org/persons/2013ZIRN01) |
 | 75 | [Sebastiano Tronto](https://www.worldcubeassociation.org/persons/2011TRON02) |
-| 74 | [Ge Shi (石歌)](https://www.worldcubeassociation.org/persons/2024GESH01) |
+| 75 | [Ge Shi (石歌)](https://www.worldcubeassociation.org/persons/2024GESH01) |
+| 74 | [Kevin Matthews](https://www.worldcubeassociation.org/persons/2010MATT02) |
 | 74 | [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) |
 | 74 | [Chris Mills](https://www.worldcubeassociation.org/persons/2014MILL04) |
-| 74 | [Kevin Matthews](https://www.worldcubeassociation.org/persons/2010MATT02) |
 | 73 | [Pablo Nicolás Oshiro Mondoñedo](https://www.worldcubeassociation.org/persons/2010MOND01) |
 | 73 | [Sanio Kasumovic](https://www.worldcubeassociation.org/persons/2009KASU01) |
 | 73 | [Oscar Luigi M. Gravador](https://www.worldcubeassociation.org/persons/2016GRAV02) |

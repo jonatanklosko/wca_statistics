@@ -1,6 +1,6 @@
 ## Longest streak of world records of the same type in the given event
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Records | Event | Type | Person | Started at | Ended at | Years |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: |
@@ -45,7 +45,7 @@
 | 5 | Pyraminx | Average | [Grzegorz Łuczyna](https://www.worldcubeassociation.org/persons/2005LUCZ01) | [Polish Open 2006](https://www.worldcubeassociation.org/competitions/PolishOpen2006) | [Pabianice Open 2008](https://www.worldcubeassociation.org/competitions/PabianiceOpen2008) | 1.65 |
 | 5 | 3x3x3 With Feet | Average | [Daniel Rose-Levine](https://www.worldcubeassociation.org/persons/2015ROSE01) | [SE Champ 2018](https://www.worldcubeassociation.org/competitions/SEChamp2018) | [Medan 10th Anniversary 2019](https://www.worldcubeassociation.org/competitions/Medan10thAnniversary2019) | 1.69 |
 | 5 | Megaminx | Single | [Stefan Pochmann](https://www.worldcubeassociation.org/persons/2003POCH01) | [German Open 2005](https://www.worldcubeassociation.org/competitions/GermanOpen2005) | [World Championship 2007](https://www.worldcubeassociation.org/competitions/WC2007) | 2.45 |
-| 5 | Rubik's Magic | Single | [Yuxuan Wang (王宇轩)](https://www.worldcubeassociation.org/persons/2009WANG13) | [BUAA Open 2010](https://www.worldcubeassociation.org/competitions/BUAAOpen2010) |  | 16.64 |
+| 5 | Rubik's Magic | Single | [Yuxuan Wang (王宇轩)](https://www.worldcubeassociation.org/persons/2009WANG13) | [BUAA Open 2010](https://www.worldcubeassociation.org/competitions/BUAAOpen2010) |  | 16.65 |
 | 4 | Pyraminx | Average | [Yohei Oka (岡要平)](https://www.worldcubeassociation.org/persons/2006OKAY01) | [Tokyo Open 2008](https://www.worldcubeassociation.org/competitions/TokyoOpen2008) | [Skårup Spring 2010](https://www.worldcubeassociation.org/competitions/SkarupSpring2010) | 1.73 |
 | 4 | Megaminx | Single | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) | [World Championship 2007](https://www.worldcubeassociation.org/competitions/WC2007) | [Amagasaki Open 2009](https://www.worldcubeassociation.org/competitions/AmagasakiOpen2009) | 1.27 |
 | 4 | 3x3x3 One-Handed | Average | [Max Park](https://www.worldcubeassociation.org/persons/2012PARK03) | [WCCT Reno 2018](https://www.worldcubeassociation.org/competitions/WCCTReno2018) | [Weston-super-Mare Open 2022](https://www.worldcubeassociation.org/competitions/WestonsuperMareOpen2022) | 3.67 |
@@ -86,7 +86,7 @@
 | 3 | 3x3x3 With Feet | Average | [Anssi Vanhala](https://www.worldcubeassociation.org/persons/2005VANH01) | [Tampere Open 2008](https://www.worldcubeassociation.org/competitions/TampereOpen2008) | [Cubing Korea Xmas Eve 2011](https://www.worldcubeassociation.org/competitions/CubingKoreaXmasEve2011) | 3.16 |
 | 3 | Rubik's Clock | Single | [Stefan Pochmann](https://www.worldcubeassociation.org/persons/2003POCH01) | [German Open 2004](https://www.worldcubeassociation.org/competitions/GermanOpen2004) | [Czech Open 2007](https://www.worldcubeassociation.org/competitions/CzechOpen2007) | 3.22 |
 | 3 | Pyraminx | Average | [Lingkun Jiang (姜凌坤)](https://www.worldcubeassociation.org/persons/2019JIAN54) | [Hangzhou Spring 2024](https://www.worldcubeassociation.org/competitions/HangzhouSpring2024) | [Maitland Spring 2024](https://www.worldcubeassociation.org/competitions/MaitlandSpring2024) | 0.73 |
-| 3 | 5x5x5 Cube | Single | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [DuPage Fall 2024](https://www.worldcubeassociation.org/competitions/DuPageFall2024) |  | 2.25 |
+| 3 | 5x5x5 Cube | Single | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | [DuPage Fall 2024](https://www.worldcubeassociation.org/competitions/DuPageFall2024) |  | 2.26 |
 | 3 | 4x4x4 Blindfolded | Single | [Kaijun Lin (林恺俊)](https://www.worldcubeassociation.org/persons/2013LINK01) | [Shanghai Winter is Coming 2016](https://www.worldcubeassociation.org/competitions/ShanghaiWinterisComing2016) | [Great Lakes Championship 2018](https://www.worldcubeassociation.org/competitions/GreatLakesChampionship2018) | 1.53 |
 | 3 | Megaminx | Average | [Juan Pablo Huanqui](https://www.worldcubeassociation.org/persons/2013HUAN30) | [US Nationals 2016](https://www.worldcubeassociation.org/competitions/USNationals2016) | [Busan Winter 2016](https://www.worldcubeassociation.org/competitions/BusanWinter2016) | 0.37 |
 | 3 | 4x4x4 Cube | Average | [Feliks Zemdegs](https://www.worldcubeassociation.org/persons/2009ZEMD01) | [World Championship 2011](https://www.worldcubeassociation.org/competitions/WC2011) | [German Open 2012](https://www.worldcubeassociation.org/competitions/GermanOpen2012) | 0.50 |

@@ -1,14 +1,14 @@
 ## Best medal collection from abroad by person
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Person | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
 | [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) | **578** | 366 | 247 | 1191 |
 | [Alexey Tsvetkov](https://www.worldcubeassociation.org/persons/2017TSVE02) | **432** | 94 | 41 | 567 |
 | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) | **334** | 204 | 125 | 663 |
-| [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) | **300** | 245 | 139 | 684 |
+| [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) | **301** | 249 | 139 | 689 |
 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) | **284** | 158 | 118 | 560 |
 | [Tymon Kolasiński](https://www.worldcubeassociation.org/persons/2016KOLA02) | **280** | 37 | 14 | 331 |
 | [Sebastian Weyer](https://www.worldcubeassociation.org/persons/2010WEYE02) | **246** | 74 | 37 | 357 |

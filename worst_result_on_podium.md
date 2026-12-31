@@ -1,7 +1,7 @@
 ## Worst result providing a podium
 
 *Note: Only finals are taken into account. Results where the main statistic is DNF are ignored.*
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 
 ### Rubik's Cube
@@ -86,13 +86,13 @@
 | [Pablo Ruiz Campos](https://www.worldcubeassociation.org/persons/2008CAMP01) | 13:02.00 | **14:31.00** | [Guadalajara Open 2010](https://www.worldcubeassociation.org/competitions/GuadalajaraOpen2010/results/podiums#e777) | 3 |
 | [Juan Orozco](https://www.worldcubeassociation.org/persons/2013OROZ02) | 11:54.00 | **13:27.00** | [GuateMaya Open 2014](https://www.worldcubeassociation.org/competitions/GuateMayaOpen2014/results/podiums#e777) | 3 |
 | [Tommy Holm](https://www.worldcubeassociation.org/persons/2007HOLM02) | 12:24.00 | **13:09.00** | [Swedish Cubedays 2011](https://www.worldcubeassociation.org/competitions/SwedishCubedays2011/results/podiums#e777) | 3 |
+| [Andrew Medhat Monir](https://www.worldcubeassociation.org/persons/2024MONI01) | 9:59.02 | **12:32.00** | [Alexandria Big and Blind 2026](https://www.worldcubeassociation.org/competitions/AlexandriaBigAndBlind2026/results/podiums#e777) | 3 |
 | [Sebastián Pino Castillo](https://www.worldcubeassociation.org/persons/2009CAST02) | 10:18.00 | **11:00.00** | [Santiago Open 2009](https://www.worldcubeassociation.org/competitions/SantiagoOpen2009/results/podiums#e777) | 3 |
 | [Hugo Leonardo de Oliveira Melo](https://www.worldcubeassociation.org/persons/2008OLIV01) | 9:58.50 | **10:26.00** | [Brasília Open 2009](https://www.worldcubeassociation.org/competitions/BrasiliaOpen2009/results/podiums#e777) | 1 |
 | [Yefeng Hu (胡叶枫)](https://www.worldcubeassociation.org/persons/2010HUYE01) | 9:37.72 | **10:23.00** | [Xi'an Lucky Open 2011](https://www.worldcubeassociation.org/competitions/XianLucky2011/results/podiums#e777) | 3 |
 | [Pablo Say](https://www.worldcubeassociation.org/persons/2013SAYP01) | 9:33.87 | **10:10.00** | [GuateMaya Open 2014](https://www.worldcubeassociation.org/competitions/GuateMayaOpen2014/results/podiums#e777) | 2 |
 | [Danjick Earvin Lim](https://www.worldcubeassociation.org/persons/2009LIMD01) | 8:20.59 | **10:10.00** | [Cebu Open 2010](https://www.worldcubeassociation.org/competitions/CebuOpen2010/results/podiums#e777) | 3 |
 | [Uku Kruusamägi](https://www.worldcubeassociation.org/persons/2009KRUU01) | 8:47.43 | **10:02.00** | [Estonian Open 2010](https://www.worldcubeassociation.org/competitions/EstonianOpen2010/results/podiums#e777) | 3 |
-| [David Champagne](https://www.worldcubeassociation.org/persons/2009CHAM02) | 9:29.15 | **9:55.49** | [Cube Canada Day 2011](https://www.worldcubeassociation.org/competitions/CubeCanadaDay2011/results/podiums#e777) | 2 |
 
 ### 3x3x3 Blindfolded
 

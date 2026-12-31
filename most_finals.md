@@ -1,6 +1,6 @@
 ## Most finals
 
-*Updated on 28 December 2026*
+*Updated on 31 December 2026*
 
 | Finals | Person |
 | ---: | :--- |
@@ -13,7 +13,7 @@
 | 2152 | [Tobias Peter](https://www.worldcubeassociation.org/persons/2014PETE03) |
 | 2023 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) |
 | 1957 | [Carter Kucala](https://www.worldcubeassociation.org/persons/2015KUCA01) |
-| 1918 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
+| 1928 | [Alwin Rölz](https://www.worldcubeassociation.org/persons/2016ROLZ01) |
 | 1901 | [Martin Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA02) |
 | 1893 | [Walker Welch](https://www.worldcubeassociation.org/persons/2011WELC01) |
 | 1874 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) |
@@ -26,13 +26,13 @@
 | 1617 | [Katie Hull](https://www.worldcubeassociation.org/persons/2010HULL01) |
 | 1602 | [Fabio Bini Graciose](https://www.worldcubeassociation.org/persons/2010GRAC02) |
 | 1576 | [Łukasz Burliga](https://www.worldcubeassociation.org/persons/2013BURL01) |
-| 1565 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
+| 1575 | [Wilfrid Py](https://www.worldcubeassociation.org/persons/2016PYWI01) |
 | 1555 | [Clément Cherblanc](https://www.worldcubeassociation.org/persons/2014CHER05) |
 | 1553 | [Callum Hales-Jepp](https://www.worldcubeassociation.org/persons/2012HALE01) |
 | 1546 | [Callum James Goodyear-Jørgensen](https://www.worldcubeassociation.org/persons/2012GOOD02) |
 | 1531 | [François Courtès](https://www.worldcubeassociation.org/persons/2008COUR01) |
+| 1517 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) |
 | 1514 | [Karol Zakrzewski](https://www.worldcubeassociation.org/persons/2014ZAKR01) |
-| 1511 | [Ryan Pilat](https://www.worldcubeassociation.org/persons/2016PILA03) |
 | 1483 | [Brian Johnson](https://www.worldcubeassociation.org/persons/2013JOHN10) |
 | 1442 | [Paul Mahvi](https://www.worldcubeassociation.org/persons/2012MAHV01) |
 | 1429 | [Simon Kellum](https://www.worldcubeassociation.org/persons/2016KELL12) |
@@ -45,8 +45,8 @@
 | 1312 | [Diego Alejandro Casas Jimenez](https://www.worldcubeassociation.org/persons/2014JIME05) |
 | 1310 | [Wojciech Szatanowski](https://www.worldcubeassociation.org/persons/2011SZAT01) |
 | 1304 | [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01) |
+| 1296 | [Noah Kraft](https://www.worldcubeassociation.org/persons/2016KRAF01) |
 | 1295 | [Kacper Paweł Dworak](https://www.worldcubeassociation.org/persons/2020DWOR01) |
-| 1286 | [Noah Kraft](https://www.worldcubeassociation.org/persons/2016KRAF01) |
 | 1282 | [Konstantin Jaehne](https://www.worldcubeassociation.org/persons/2015JAEH01) |
 | 1262 | [Stanley Chapel](https://www.worldcubeassociation.org/persons/2016CHAP04) |
 | 1261 | [Jacob Ambrose](https://www.worldcubeassociation.org/persons/2010AMBR01) |
@@ -69,14 +69,14 @@
 | 1134 | [Juliette Sébastien](https://www.worldcubeassociation.org/persons/2014SEBA01) |
 | 1133 | [Alexander Botz](https://www.worldcubeassociation.org/persons/2013BOTZ01) |
 | 1128 | [Niklas Aasen Eliasson](https://www.worldcubeassociation.org/persons/2021ELIA01) |
-| 1117 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
+| 1121 | [Achim Spies](https://www.worldcubeassociation.org/persons/2021SPIE01) |
 | 1116 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 1116 | [Cham J. Chambers](https://www.worldcubeassociation.org/persons/2017CHAM09) |
 | 1110 | [Billie Hammill](https://www.worldcubeassociation.org/persons/2015HAMM01) |
 | 1106 | [Ng Jia Quan (黄佳铨)](https://www.worldcubeassociation.org/persons/2015QUAN03) |
+| 1105 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
 | 1103 | [Anthony Lafourcade](https://www.worldcubeassociation.org/persons/2014LAFO01) |
 | 1098 | [Arnaud van Galen](https://www.worldcubeassociation.org/persons/2006GALE01) |
-| 1096 | [Henri Gerber](https://www.worldcubeassociation.org/persons/2014GERB01) |
 | 1093 | [Robert Yau](https://www.worldcubeassociation.org/persons/2009YAUR01) |
 | 1088 | [Ciarán Beahan](https://www.worldcubeassociation.org/persons/2012BEAH01) |
 | 1086 | [Mattheo de Wit](https://www.worldcubeassociation.org/persons/2015WITM01) |

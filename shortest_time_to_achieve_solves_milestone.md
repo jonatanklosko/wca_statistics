@@ -1,6 +1,6 @@
 ## Shortest time to achieve solves milestone
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### 20000 Solves

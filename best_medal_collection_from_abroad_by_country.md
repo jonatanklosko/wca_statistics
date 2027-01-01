@@ -1,7 +1,7 @@
 ## Best medal collection from abroad by country
 
 *Note: Only medals got abroad are taken into account.*
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Country | Gold | Silver | Bronze | Total |
 | :--- | :--: | :--: | :--: | :--: |
@@ -22,12 +22,12 @@
 | Italy | **511** | 511 | 519 | 1541 |
 | Republic of Korea | **493** | 404 | 363 | 1260 |
 | Ukraine | **451** | 457 | 470 | 1378 |
-| Denmark | **422** | 364 | 315 | 1101 |
+| Denmark | **422** | 364 | 316 | 1102 |
 | Sweden | **395** | 438 | 426 | 1259 |
-| Finland | **340** | 280 | 256 | 876 |
+| Finland | **340** | 281 | 256 | 877 |
 | Indonesia | **334** | 312 | 233 | 879 |
 | Australia | **329** | 223 | 158 | 710 |
-| Singapore | **316** | 274 | 284 | 874 |
+| Singapore | **317** | 274 | 284 | 875 |
 | Argentina | **314** | 223 | 196 | 733 |
 | Chinese Taipei | **292** | 282 | 272 | 846 |
 | Japan | **282** | 230 | 213 | 725 |
@@ -42,7 +42,7 @@
 | Belgium | **168** | 253 | 252 | 673 |
 | Kazakhstan | **162** | 200 | 211 | 573 |
 | Lithuania | **156** | 136 | 136 | 428 |
-| Colombia | **155** | 133 | 134 | 422 |
+| Colombia | **156** | 134 | 134 | 424 |
 | Norway | **144** | 166 | 157 | 467 |
 | Greece | **142** | 175 | 142 | 459 |
 | Slovakia | **126** | 177 | 194 | 497 |
@@ -84,7 +84,7 @@
 | Nicaragua | **15** | 9 | 12 | 36 |
 | Uruguay | **14** | 11 | 18 | 43 |
 | Bangladesh | **12** | 18 | 14 | 44 |
-| Bolivia | **11** | 29 | 34 | 74 |
+| Bolivia | **11** | 31 | 34 | 76 |
 | Bosnia and Herzegovina | **10** | 24 | 16 | 50 |
 | Cyprus | **10** | 22 | 25 | 57 |
 | Panama | **10** | 13 | 16 | 39 |

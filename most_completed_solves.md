@@ -1,6 +1,6 @@
 ## Most completed solves
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### Competition
@@ -32,12 +32,12 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | **25027** | 25474 |
-| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **23682** | 25670 |
+| [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) | **25052** | 25499 |
+| [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03) | **23713** | 25705 |
 | [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02) | **22311** | 23265 |
-| [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) | **20582** | 21601 |
+| [Evan Liu](https://www.worldcubeassociation.org/persons/2009LIUE01) | **20602** | 21621 |
 | [Eduard Esteban García Domínguez](https://www.worldcubeassociation.org/persons/2011EDUA01) | **19923** | 20531 |
-| [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) | **19881** | 20447 |
+| [Bence Barát](https://www.worldcubeassociation.org/persons/2008BARA01) | **19884** | 20450 |
 | [Luke Garrett](https://www.worldcubeassociation.org/persons/2017GARR05) | **19657** | 20547 |
 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) | **19369** | 20207 |
 | [Dennis Rosero](https://www.worldcubeassociation.org/persons/2010ROSE03) | **19327** | 19943 |
@@ -51,13 +51,13 @@
 | [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01) | **15924** | 16144 |
 | [Walker Welch](https://www.worldcubeassociation.org/persons/2011WELC01) | **15530** | 16251 |
 | [Paul Mahvi](https://www.worldcubeassociation.org/persons/2012MAHV01) | **15318** | 15819 |
-| [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) | **15134** | 15582 |
+| [Dániel Varga](https://www.worldcubeassociation.org/persons/2008VARG01) | **15137** | 15585 |
 
 ### Country
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| United States | **7096774** | 7429352 |
+| United States | **7097198** | 7429798 |
 | China | **1694724** | 1774593 |
 | Poland | **1565459** | 1649673 |
 | Australia | **1236773** | 1304203 |
@@ -69,7 +69,7 @@
 | France | **835693** | 884492 |
 | Brazil | **741759** | 776801 |
 | Colombia | **698498** | 732214 |
-| Sweden | **635812** | 670022 |
+| Sweden | **636660** | 670911 |
 | Philippines | **569584** | 591425 |
 | Italy | **530460** | 557137 |
 | Mexico | **509257** | 530946 |
@@ -82,9 +82,9 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| Europe | **12178121** | 12786576 |
-| North America | **8730379** | 9133198 |
-| Asia | **6241515** | 6533718 |
+| Europe | **12178993** | 12787494 |
+| North America | **8732408** | 9135329 |
+| Asia | **6243066** | 6535362 |
 | South America | **2621179** | 2742647 |
 | Oceania | **1571582** | 1655536 |
 | Africa | **250848** | 262140 |
@@ -96,7 +96,7 @@
 | :--- | ---: | ---: |
 | 2024 | **4728904** | 4946141 |
 | 2025 | **4533055** | 4737163 |
-| 2026 | **4415865** | 4640030 |
+| 2026 | **4420317** | 4644723 |
 | 2023 | **3999170** | 4182829 |
 | 2019 | **2537001** | 2656540 |
 | 2018 | **2218482** | 2324544 |
@@ -119,20 +119,20 @@
 
 |  | Solves | Attempts |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **9498844** | 9695740 |
-| 2x2x2 Cube | **5342125** | 5477972 |
-| Pyraminx | **3485466** | 3574944 |
-| 4x4x4 Cube | **2735297** | 2834356 |
-| 3x3x3 One-Handed | **2479692** | 2558462 |
-| Skewb | **2304974** | 2360728 |
-| 5x5x5 Cube | **1455313** | 1499382 |
-| Clock | **1090305** | 1254043 |
-| Megaminx | **1043497** | 1085574 |
-| Square-1 | **908174** | 944916 |
-| 6x6x6 Cube | **367143** | 379835 |
-| 7x7x7 Cube | **299815** | 312989 |
-| 3x3x3 Blindfolded | **223733** | 607523 |
-| 3x3x3 Fewest Moves | **134792** | 181583 |
+| 3x3x3 Cube | **9500299** | 9697225 |
+| 2x2x2 Cube | **5342903** | 5478774 |
+| Pyraminx | **3485871** | 3575359 |
+| 4x4x4 Cube | **2735604** | 2834684 |
+| 3x3x3 One-Handed | **2479998** | 2558774 |
+| Skewb | **2305452** | 2361215 |
+| 5x5x5 Cube | **1455384** | 1499459 |
+| Clock | **1090524** | 1254301 |
+| Megaminx | **1043744** | 1085827 |
+| Square-1 | **908225** | 944970 |
+| 6x6x6 Cube | **367174** | 379868 |
+| 7x7x7 Cube | **299835** | 313013 |
+| 3x3x3 Blindfolded | **223754** | 607604 |
+| 3x3x3 Fewest Moves | **134855** | 181667 |
 | Magic | **78268** | 86498 |
 | 3x3x3 With Feet | **51884** | 56650 |
 | Master Magic | **39964** | 41445 |

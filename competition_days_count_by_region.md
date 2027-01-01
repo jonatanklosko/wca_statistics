@@ -1,24 +1,24 @@
 ## Competition days count by region
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 
 ### World
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.45 | World | 19429 |
+| 1.45 | World | 19435 |
 
 ### Continents
 
 | Days | Region | Competitions |
 | ---: | :--- | ---: |
-| 1.71 | Europe | 6312 |
+| 1.71 | Europe | 6314 |
 | 1.48 | Oceania | 841 |
-| 1.45 | South America | 2474 |
+| 1.45 | South America | 2475 |
 | 1.40 | Asia | 3915 |
 | 1.31 | Africa | 272 |
-| 1.21 | North America | 5615 |
+| 1.21 | North America | 5618 |
 
 ### Countries
 
@@ -27,7 +27,7 @@
 | 2.06 | Uzbekistan | 31 |
 | 2.00 | Liechtenstein | 3 |
 | 2.00 | Saudi Arabia | 1 |
-| 1.95 | Germany | 331 |
+| 1.95 | Germany | 332 |
 | 1.94 | Iceland | 18 |
 | 1.93 | Belarus | 42 |
 | 1.93 | Kyrgyzstan | 14 |
@@ -49,7 +49,7 @@
 | 1.78 | United Kingdom | 401 |
 | 1.78 | Mexico | 298 |
 | 1.78 | Slovakia | 67 |
-| 1.77 | Switzerland | 209 |
+| 1.77 | Switzerland | 210 |
 | 1.76 | Sri Lanka | 17 |
 | 1.76 | Croatia | 46 |
 | 1.75 | Ireland | 114 |
@@ -79,7 +79,7 @@
 | 1.53 | India | 828 |
 | 1.52 | Malaysia | 145 |
 | 1.52 | South Africa | 126 |
-| 1.51 | Bolivia | 200 |
+| 1.51 | Bolivia | 201 |
 | 1.50 | Laos | 2 |
 | 1.50 | Montenegro | 8 |
 | 1.48 | Sweden | 451 |
@@ -120,7 +120,7 @@
 | 1.17 | Japan | 292 |
 | 1.17 | Tunisia | 24 |
 | 1.17 | Canada | 563 |
-| 1.16 | United States | 4496 |
+| 1.16 | United States | 4499 |
 | 1.15 | Armenia | 13 |
 | 1.15 | Azerbaijan | 61 |
 | 1.14 | Cyprus | 21 |

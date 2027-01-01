@@ -1,6 +1,6 @@
 ## Fewest competitors contest
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Competitors | Competition |
 | ---: | :--- |
@@ -559,6 +559,7 @@
 | 11 | [Boards & Cubes Venteira II 2025](https://www.worldcubeassociation.org/competitions/BoardsCubesVenteiraII2025) |
 | 11 | [Bornholm Open 2026](https://www.worldcubeassociation.org/competitions/BornholmOpen2026) |
 | 11 | [Brasil 7-Squaring Open 2025](https://www.worldcubeassociation.org/competitions/Brasil7SquaringOpen2025) |
+| 11 | [Budapest FMClveszter 2026](https://www.worldcubeassociation.org/competitions/BudapestFMClveszter2026) |
 | 11 | [Burabay Open 2024](https://www.worldcubeassociation.org/competitions/BurabayOpen2024) |
 | 11 | [Chennai Mind Over Matter 2018](https://www.worldcubeassociation.org/competitions/ChennaiMindOverMatter2018) |
 | 11 | [Curaçao Open 2022](https://www.worldcubeassociation.org/competitions/CuracaoOpen2022) |

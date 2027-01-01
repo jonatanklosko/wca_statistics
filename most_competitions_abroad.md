@@ -1,6 +1,6 @@
 ## Most competitions abroad
 
-*Updated on 31 December 2026*
+*Updated on  1 January 2027*
 
 | Competitions | Person |
 | ---: | :--- |
@@ -25,7 +25,7 @@
 | 138 | [Anyu Zhang (张安宇)](https://www.worldcubeassociation.org/persons/2012ZHAN08) |
 | 137 | [Erik Akkersdijk](https://www.worldcubeassociation.org/persons/2005AKKE01) |
 | 136 | [Jan Bentlage](https://www.worldcubeassociation.org/persons/2010BENT01) |
-| 133 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
+| 134 | [Niko Ronkainen](https://www.worldcubeassociation.org/persons/2010RONK01) |
 | 129 | [Chan Tak Chuen (陳德泉)](https://www.worldcubeassociation.org/persons/2007CHUE01) |
 | 128 | [Sebastian Weyer](https://www.worldcubeassociation.org/persons/2010WEYE02) |
 | 127 | [Oleg Gritsenko](https://www.worldcubeassociation.org/persons/2011GRIT01) |
@@ -47,9 +47,9 @@
 | 103 | [Olivér Perge](https://www.worldcubeassociation.org/persons/2007PERG01) |
 | 102 | [Filip Åström](https://www.worldcubeassociation.org/persons/2023ASTR01) |
 | 102 | [Andrey Che](https://www.worldcubeassociation.org/persons/2015CHEA01) |
+| 101 | [Thomas Mæhle Schmidt](https://www.worldcubeassociation.org/persons/2013SCHM02) |
 | 101 | [Darshan Bhavanasi](https://www.worldcubeassociation.org/persons/2022BHAV01) |
 | 101 | [Vincenzo Maria Gammino](https://www.worldcubeassociation.org/persons/2016GAMM01) |
-| 100 | [Thomas Mæhle Schmidt](https://www.worldcubeassociation.org/persons/2013SCHM02) |
 | 100 | [Max Kwok U Sam (郭愉琛)](https://www.worldcubeassociation.org/persons/2018SAMK01) |
 | 99 | [Kyeongmin Choi (최경민)](https://www.worldcubeassociation.org/persons/2017CHOI07) |
 | 98 | [Zoé de Moffarts](https://www.worldcubeassociation.org/persons/2010MOFF02) |

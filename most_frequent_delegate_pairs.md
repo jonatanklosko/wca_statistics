@@ -238,6 +238,7 @@
 | [Oliver Hexter](https://www.worldcubeassociation.org/persons/2022HEXT01) & [Oliver Wheat](https://www.worldcubeassociation.org/persons/2016WHEA01) | 36 |
 | [Oliver Wheat](https://www.worldcubeassociation.org/persons/2016WHEA01) & [Rich Casey](https://www.worldcubeassociation.org/persons/2023CASE06) | 36 |
 | [AJ Nicholls](https://www.worldcubeassociation.org/persons/2015NICH04) & [Sam Spendla](https://www.worldcubeassociation.org/persons/2015SPEN01) | 35 |
+| [Akula Sai Kumar](https://www.worldcubeassociation.org/persons/2012KUMA02) & [Gaurav Bachani](https://www.worldcubeassociation.org/persons/2017BACH09) | 35 |
 | [Alex Lehman](https://www.worldcubeassociation.org/persons/2015LEHM01) & [Ruby Lu (卢红)](https://www.worldcubeassociation.org/persons/2022LURU01) | 35 |
 | [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01) & [Cailyn Sinclair](https://www.worldcubeassociation.org/persons/2016HOOV01) | 35 |
 | [Benjamin Gottschalk](https://www.worldcubeassociation.org/persons/2016GOTT01) & [Tripp Peters](https://www.worldcubeassociation.org/persons/2017PETE04) | 35 |
